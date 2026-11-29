@@ -1,17 +1,17 @@
 [Adblock Plus 2.0]
-! Checksum: wXNzcGRluSPAT5t3KkcgxQ
-! Title: Ublock filter for Via(2026-11-29 12:39:04)
-! Version: 20261129123905
+! Checksum: +gpYH09O6TYrJEAMjrfBmw
+! Title: Ublock filter for Via(2026-11-30 06:21:22)
+! Version: 20261130062122
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-11-29 12:39:05
+! Last modified: 2026-11-30 06:21:22
 ! Human Count: 1.5w
-! Blocked Filters: 15742
+! Blocked Filters: 15746
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
 
 
-! >>>>>> 通配符规则 · 1.3k (1317) <<<<<<
+! >>>>>> 通配符规则 · 1.3k (1318) <<<<<<
 $script,domain=zdnet.fr,third-party
 $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.com
 &adspot_id=*&cost=0.
@@ -1254,6 +1254,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 ://creative.*/widgets/v4/Universal?$subdocument,third-party
 ://e.*.top/video/?c=
 ://geoloc2.*/private/geo*.js
+://kaa.lt^$subdocument,~third-party
 ://loader.*.js|$script,~third-party,domain=crosswordsolver.com|gutefrage.net|kreuzwortraetsel.de|motscroises.fr|oeffnungszeitenbuch.de|oraridiapertura24.it|word-grabber.com|wort-suchen.de|woxikon.de
 ://loc.*.com/renderer/renderer.js|$script,third-party
 ://log.$image,~third-party,domain=znews.vn|zingnews.vn
@@ -1331,7 +1332,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.9k (6949) <<<<<<
+! >>>>>> 域名规则 · 7.0k (6951) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1718,6 +1719,7 @@ voz.vn/b/image.gif?p=$image
 ||amz.boy.mybluehost.me^
 ||analdinporn.com/rock-widget.php^$third-party,subdocument
 ||analytics-service.api.linkme.global^
+||analytics.aryplus.tv^
 ||analytics.fmovies4u.com^
 ||analytics.freezehost.pro^
 ||analytics.fsicomics.com^
@@ -2307,6 +2309,7 @@ voz.vn/b/image.gif?p=$image
 ||bollywoodporn.name/js/PfV5GLKSF5S5md5LwPUPY.js
 ||bom-whatsapp.com^
 ||bon-whatsapp.com^
+||bondeddarkenedswerve.com^
 ||bonzi.link^
 ||boo-whatsapp.com^
 ||boobsrealm.com/wp-content/uploads/*-banner$image,~third-party
@@ -3844,6 +3847,7 @@ voz.vn/b/image.gif?p=$image
 ||garryslist.org/s/static/web-vitals.js
 ||gateway.us.zip.co/analytics^
 ||gawavalen.fun^
+||gayforfans.com/ac.js^
 ||gaypornhot.com/wp-content/uploads/ountsvf.js
 ||gaypornrape.net/js/3LQkZfQVN7mWARVbozLgE.js
 ||gaytail.com/fancy-mode-7abe/
@@ -3895,6 +3899,7 @@ voz.vn/b/image.gif?p=$image
 ||giftia.club^
 ||giga.de/special/gutscheine/*.png$script,~third-party
 ||gigachadlitics.b-cdn.net^
+||gigaduckgo.com^
 ||gigaleecher.com/templates/plugmod/giga.js$script,~third-party
 ||gimp.es^
 ||girhub.com^
@@ -3915,8 +3920,7 @@ voz.vn/b/image.gif?p=$image
 ||gitnode-whatsapp.com^
 ||gjtech.net^
 ||gks-interiors.co.uk/js/ch.html
-||gkstreams1.click/img/ads/
-||gkstreams2.click/img/ads/
+||gkstreams*.click/img/ads/
 ||glad-uplifting.com^
 ||glashanburg.com^
 ||glaters.com^
@@ -4623,7 +4627,6 @@ voz.vn/b/image.gif?p=$image
 ||k1nk.co/videos/*/_.pagespeed.$script,~third-party
 ||k1wa.jp^
 ||ka73-urara.club^
-||kaa.lt/*.html^
 ||kaaairoo549kai.com^
 ||kadak.jp^
 ||kaguraserver.com/wp-content/uploads/*-Ad-300-
@@ -4678,6 +4681,7 @@ voz.vn/b/image.gif?p=$image
 ||kibou-no-hane.com^
 ||kick.com/datazoom/*/datazoom.js
 ||kickass-anime.ru/ad*.html
+||kiiitv.com/*/*/*/*/*/*/*?v=*-*-*-*-$~third-party
 ||kikon-link.com^
 ||kikon-match.co.jp^
 ||kimikoi8.com^
@@ -7024,8 +7028,7 @@ voz.vn/b/image.gif?p=$image
 ||streamvault.top/magic.js
 ||strimek.tv/apple.js$script,~third-party
 ||string-whatsapp.com^
-||strmfree.pk/analytics.js^
-||strmfree.st/analytics.js^
+||strmfree.*/analytics.js^
 ||strpjmp.com^
 ||strumyk.net/assets/z-
 ||student-finance-auth.firebaseapp.com^
@@ -8283,7 +8286,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5025) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (5026) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -8668,6 +8671,7 @@ art19.com##.art19-notifications-list
 artru.net##.artru-ads
 aruble.net###middle-adspace
 aruble.net###top-ads
+aryplus.tv##.col-sm-12.col-lg-3.fix-title.mobileMT-40.text-center:has(div[id^="gpt-slot-"])
 asd.pics###downloadButton
 ashemaletube.*##.fh-line
 ashemaletube.*##iframe[src*="/link/out/b/"]
@@ -10921,7 +10925,7 @@ mail.de###euccBanner
 mail.yahoo.com##[aria-labelledby^="bottom-sticky-pencil-ad-brand-name"]
 mail.yahoo.com##[data-test-id="video-container"]
 mail.yahoo.com##a[data-test-id="search-ad"]
-maimuna.to##div[id^="maimunka-ad-"]
+maimuna.ru,maimuna.to##div[id^="maimunka-ad-"]
 main-echo.de##div[id^="traffective-ad"]
 majorgeeks.com##.geekywraplight > div:not([class]) > div[style]:has(> a[href*="&utm_source"])
 majorgeeks.com##b:has(a[target^="reimage"])
@@ -14765,7 +14769,7 @@ zshort.*###showContainer,.textfk
 @@||maggotdrowning.com/forums/js/siropu/am/ads.min.js$script,~third-party
 @@||magic.prism.gg/js/script.js$xmlhttprequest,domain=discordbotlist.com
 @@||magyarhang.org^$shide
-@@||maimuna.*-probe-$image,domain=maimuna.to
+@@||maimuna.ru^$image,~third-party
 @@||maimuna.to^$image,~third-party
 @@||malwaretips.com/blogs/wp-content/uploads/*/Sponsored-Links$image,~third-party
 @@||manchestereveningnews.co.uk^$xmlhttprequest,script,~third-party
