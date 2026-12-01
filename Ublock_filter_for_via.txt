@@ -1,17 +1,17 @@
 [Adblock Plus 2.0]
-! Checksum: dqPj27QcV36N02XOmNOmlQ
-! Title: Ublock filter for Via(2026-11-30 13:09:22)
-! Version: 20261130130922
+! Checksum: r+1Jm7dYunpwUp+rIQeGkA
+! Title: Ublock filter for Via(2026-12-01 14:17:11)
+! Version: 20261201141711
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-11-30 13:09:22
+! Last modified: 2026-12-01 14:17:11
 ! Human Count: 1.5w
-! Blocked Filters: 15726
+! Blocked Filters: 15730
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
 
 
-! >>>>>> 通配符规则 · 1.3k (1318) <<<<<<
+! >>>>>> 通配符规则 · 1.3k (1319) <<<<<<
 $script,domain=zdnet.fr,third-party
 $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.com
 &adspot_id=*&cost=0.
@@ -496,7 +496,6 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /Win08ShDMeEr0887x/*
 /Win0SecurityEr0CH0700Err0rSt/index.html
 /_a_ta/s/s/*
-/_ac/s/*.js|$script,~third-party
 /a/ipn/js/*
 /a/na/js/*$third-party
 /a/pop/js/*
@@ -685,6 +684,8 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /display/items.php?$script,third-party
 /dl?op=aa&cmd=ga&_a=$xmlhttprequest,~third-party,domain=poophq.com|veev.to|doods.to
 /dl?op=player_api&cmd=*adb=$xmlhttprequest,~third-party,domain=poophq.com|veev.to|doods.to
+/do2/*/vast?
+/do2/*/vast|
 /domredirect?visitid=
 /door/?ad_campaign_id=
 /download11.png$image
@@ -1332,7 +1333,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.9k (6943) <<<<<<
+! >>>>>> 域名规则 · 6.9k (6947) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -3309,7 +3310,6 @@ voz.vn/b/image.gif?p=$image
 ||dvdgayonline.com^$third-party
 ||dvdporngay.com/wp-content/themes/*/images/loading.gif$image
 ||dvjqvdfujjvvkuyvhjqdvbjcmioljbhjmijq.s3.ap-northeast-1.amazonaws.com^
-||dvwztnx4ab3fl.cloudfront.net^$script
 ||dwf6crl4raal7.cloudfront.net^$script,third-party
 ||dwlv.xyz^
 ||dwp-yous*.top^
@@ -4499,6 +4499,7 @@ voz.vn/b/image.gif?p=$image
 ||irha.jp^
 ||iridia.me^
 ||iroha-oran24.com^
+||ironedbaloounfitly.cfd^
 ||irrigation085.com^
 ||irrigationservices.co^
 ||irs.gov-
@@ -5078,6 +5079,8 @@ voz.vn/b/image.gif?p=$image
 ||mantra-7teaching.com^
 ||mantra7.net^
 ||mantra77.jp^
+||maple-grid.quartz-meadow-cdn-*.workers.dev^
+||maple-grid.quiet-amber-cdn-*.workers.dev^
 ||mapper-whatsapp.com^
 ||mapple.uk/bundle-prod.js$script
 ||mappletv.uk/bundle-prod.js$script
@@ -5724,6 +5727,7 @@ voz.vn/b/image.gif?p=$image
 ||orange234.wixsite.com^
 ||orange53.yolasite.com^
 ||orangeclickmedia.com/api/adserver/
+||orbit-tile.ridge-linen-cdn-*.workers.dev^
 ||orbit-tile.river-pine-cdn-*.workers.dev^
 ||orca-finance.org^
 ||orca-slicer.
@@ -7996,6 +8000,7 @@ voz.vn/b/image.gif?p=$image
 ||workers.dev/index.js$script,third-party,requestheader=Cookie:*doubleclick.net*
 ||world.ex-advantage.jp^
 ||worldwide012mental.com^
+||worncalmy.cfd^
 ||worshippers.store^
 ||worthwhile-draw.com^
 ||wounofoarausooy.net^
@@ -8278,7 +8283,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5016) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (5015) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -8490,6 +8495,8 @@ agar.live##.side-banner
 aha-music.com##.home-leaderboard-reserve
 aii.sh###link-view > center
 aii.sh##[src^="https://i.imgur.com/"]
+aii.sh,clksz.com,fusevideo.net,lnbzi.com,oii.la,srnky.com,tpi.li,twing.live##a[href][target="_blank"]
+aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##.td-post-template-default.td-container, .banner-inner
 airdrieecho.com,brantfordexpositor.ca,calgaryherald.com,calgarysun.com,canoe.com,chathamdailynews.ca,chathamthisweek.com,clintonnewsrecord.com,cochranetimes.com,cochranetimespost.ca,coldlakesun.com,communitypress.ca,countymarket.ca,countyweeklynews.ca,devondispatch.ca,draytonvalleywesternreview.com,edmontonjournal.com,edmontonsun.com,elliotlakestandard.ca,fairviewpost.com,fortmcmurraytoday.com,fortsaskatchewanrecord.com,gananoquereporter.com,goderichsignalstar.com,greybrucethisweek.ca,hannaherald.com,intelligencer.ca,kenoraminerandnews.com,kincardinenews.com,kingstonthisweek.com,lakeshoreadvance.com,leaderpost.com,leducrep.com,lfpress.com,lucknowsentinel.com,mayerthorpefreelancer.com,melfortjournal.com,midnorthmonitor.com,mitchelladvocate.com,nantonnews.com,nationalpost.com,norfolkandtillsonburgnews.com,northernnews.ca,nugget.ca,ontariofarmer.com,ottawacitizen.com,ottawasun.com,owensoundsuntimes.com,parisstaronline.com,peacecountrysun.com,pembrokeobserver.com,pinchercreekecho.com,prrecordgazette.com,recorder.ca,sarniathisweek.com,saultstar.com,saultthisweek.com,seaforthhuronexpositor.com,sherwoodparknews.com,shorelinebeacon.com,simcoereformer.ca,sprucegroveexaminer.com,standard-freeholder.com,stonyplainreporter.com,stratfordbeaconherald.com,strathroyagedispatch.com,stthomastimesjournal.com,thebeaumontnews.ca,thechronicle-online.com,thecragandcanyon.ca,thegraphicleader.com,thelondoner.ca,thepost.on.ca,theprovince.com,thestarphoenix.com,thesudburystar.com,thewhig.com,timminspress.com,timminstimes.com,todaysfarmer.ca,trentonian.ca,vancouversun.com,vermilionstandard.com,vulcanadvocate.com,wallaceburgcourierpress.com,wetaskiwintimes.com,whitecourtstar.com,wiartonecho.com,windsorstar.com,winnipegsun.com,woodstocksentinelreview.com##.featured-video
 airlive.net##.custom-html-widget.textwidget > .adsbygoogle
 airlive.net##div[id^="airli-"] > .adsbygoogle
@@ -9134,8 +9141,6 @@ client.pylexnodes.net##.ad-banner-square
 clik.pw,uii.io##a[href^="https://href.li/"]
 clik.pw,uii.io##body > div[style]:has(input[type="button"])
 clik.pw,uii.io##div[style*="z-index:99999"] > div[style*="width:300px"]
-clksz.com,fusevideo.net,oii.la,srnky.com,tpi.li,twing.live##a[href][target="_blank"]
-clksz.com,tpi.li,oii.la,srnky.com##.td-post-template-default.td-container, .banner-inner
 cloubix.com##.d0a-upgrade-wrap, .cb-footer, .d0a-status-bar, .cb-hamburger, .d0a-card-head, .d0a-features-row, .d0a-speed-box, .d0a-btn-note, .d0a-ads-section, .dl1-report-btn, .dl1-actions, .dl1-codes
 club-opel.com##.side_ad_left_160
 club-opel.com##.side_ad_right_160
@@ -10780,7 +10785,6 @@ limetorrents.*##[href^="/fast.php"]
 limetorrents.*##[href^="https://affiliate.rusvpn.com/"]
 limetorrents.*##div:has(> div > a[href^="/leet/?"])
 linegee.net,intercelestial.com,teknoasian.com##.right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*="s0-greate"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption
-linegee.net,intercelestial.com,teknoasian.com,pahe.*##div:has(a[href*="antiadblockcore.com"])
 linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="adfractal.com"]
 linfoweb.com##ins.adsbygoogle-wrapper
 link-to.net##.ad-block-1
@@ -12162,7 +12166,7 @@ shrib.com##[style="display: block;"]:has(.adsbygoogle)
 shrink.icu##h3, p
 shrinkforearn.in##[class*="wp-image"]
 shrinkforearn.in##[href*="waufooke.com"], .footer, .banner-inner, .w-nav.nav-rounded-center
-shrinkme.*,shrinke.*,mrproblogger.com,themezon.net##.expop, .blog-item, footer, [src*="shrinkme."], .box-main h3, [hight="250px"], .text-left
+shrinkme.*,shrinke.*,mrproblogger.com,themezon.net,themepluginblog.com##.expop, .blog-item, footer, [src*="shrinkme."], .box-main h3, [hight="250px"], .text-left
 siamblockchain.com##.ai-viewport-1
 siamblockchain.com##.headerad-desk
 sidereel.com###netaktion_ad
@@ -13752,7 +13756,7 @@ zshort.*###showContainer,.textfk
 @@-ad3.$domain=azure.com
 @@-ad4.$domain=azure.com
 @@-ad5.$domain=azure.com
-@@.js$xmlhttprequest,domain=aii.sh|clksz.com|linegee.net|lnbzi.com|pahe.plus|srnky.com
+@@.js$xmlhttprequest,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
 @@/1.gif?$image,~third-party,domain=kanjiku.net
 @@/2.gif?$image,~third-party,domain=kanjiku.net
 @@/?scode=*&stream=$xmlhttprequest,domain=reliabletv.me
