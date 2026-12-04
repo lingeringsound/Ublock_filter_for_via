@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: uKhSq175V+rWRInfYXp9xQ
-! Title: Ublock filter for Via(2026-12-04 20:03:40)
-! Version: 20261204200340
+! Checksum: Yw8x1UaWD+RDP5JhCD5glw
+! Title: Ublock filter for Via(2026-12-05 06:53:26)
+! Version: 20261205065327
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-04 20:03:40
+! Last modified: 2026-12-05 06:53:27
 ! Human Count: 1.5w
-! Blocked Filters: 15709
+! Blocked Filters: 15715
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1333,7 +1333,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.9k (6938) <<<<<<
+! >>>>>> 域名规则 · 6.9k (6944) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1479,6 +1479,7 @@ voz.vn/b/image.gif?p=$image
 ||achang-tw.github.io^
 ||acir.postofficeweb.com/grupoacir/
 ||acortalo.*^$third-party
+||acquaintjokinglyscoring.com^
 ||action-whatsapp.com^
 ||active-achieve.com^
 ||activexsportswear.com^
@@ -3814,6 +3815,7 @@ voz.vn/b/image.gif?p=$image
 ||gabriellalovecats.com^
 ||gainskins.com^$subdocument,domain=hltv.org
 ||gajinifreedomain.fun^
+||gajukogyxywahu.com^
 ||galanzmotzjp.com^
 ||galixwallet.co.com^
 ||game02-com.ru^
@@ -5583,6 +5585,7 @@ voz.vn/b/image.gif?p=$image
 ||nutmann.club^
 ||nuviatoon.com/nuvia-api/analytics/
 ||nuvid.*/player_right_$subdocument
+||nuvorel.top/__sr_live/beat
 ||nvcleanstal.
 ||nvcleanstall.
 ||nxcli.io/pub/swissii/
@@ -7058,6 +7061,9 @@ voz.vn/b/image.gif?p=$image
 ||sukui05.com^
 ||sukuinote.jp^
 ||sulasok.*/00BANNER_
+||sulasok.mom/intro-video-webp.php
+||sulasokvid.icu/intro-video-webp.php
+||sulasokvids.icu/intro-video-webp.php
 ||sumatrapdf.org^
 ||sumatuma.com^
 ||sumo.com^$third-party,domain=~beewits.com|~dante-ri.hr
@@ -11497,8 +11503,7 @@ pikwizard.com##.sponsor-text
 pikwizard.com##[href*="tradedoubler"]
 pimpbunny.com##[rel="sponsored noopener"]
 pink-sluts.net##.modSQ-add
-pinterest.*##[role="listitem"]:has([data-test-id="pointer-events-wrapper"][style="pointer-events: auto; width: 100%;"] a[href^="/"][href$="/"]:not([href^="/pin/"]):not([data-test-id="pinrep-source-link"]))
-pinterest.*##div[role="listitem"]:has(div[data-test-id="related-pins-name"] > div[role="button"] > div + div > div[style="-webkit-line-clamp: 1;"]):not(:has(a[href*="/pin/"]))
+pinterest.com##div[role="listitem"]:has(div[data-test-id="related-pins-name"] > div[role="button"] > div + div > div[style="-webkit-line-clamp: 1;"]):not(:has(a[href*="/pin/"]))
 pirate4all.com##.e3lan-top.e3lan
 pirate4all.com##.pirat-before-content
 pirateproxy.*,thehiddenbay.com###content > div > iframe
@@ -12372,6 +12377,7 @@ sudoku-aktuell.de###ajax
 sudoku-aktuell.de###blockdiv
 sudoku-aktuell.de,www.deeplol.gg###billboard
 sukidesuost.info###custom_html-23
+sulasokvid.icu,sulasok.mom###gate-layer
 sunporno.com##.flirt
 sunporno.com##.flirt-block
 sunporno.com##.flirt-footer
