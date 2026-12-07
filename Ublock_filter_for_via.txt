@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: Ub5yvIRc1EeWmdTQlMc/ng
-! Title: Ublock filter for Via(2026-12-07 06:31:07)
-! Version: 20261207063107
+! Checksum: wbBC2FWgPeAz0+dfsZrMgg
+! Title: Ublock filter for Via(2026-12-07 13:14:23)
+! Version: 20261207131423
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-07 06:31:07
+! Last modified: 2026-12-07 13:14:23
 ! Human Count: 1.5w
-! Blocked Filters: 15722
+! Blocked Filters: 15698
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -30,7 +30,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 &tb=redirect&allb=redirect&ob=redirect&href=
 &vast=$xmlhttprequest,domain=homemoviestube.com
 &zoneid=*&rb=$xmlhttprequest,third-party
-*$domain=googleads.g.doubleclick.net|promo-visits.site|sextgem.com|shorterall.com|ytrqcxat.click
+*$domain=googleads.g.doubleclick.net|promo-visits.site|sextgem.com|shorterall.com
 *$image,third-party,domain=fc-lc.com|up-4ever.net
 *$image,~third-party,domain=biovetro.net|dailyjobposting.xyz|digiztechno.com|financefernly.com|growgritly.com|guidetechly.com|jobnoid.net|napmap.net|shrtslug.biz|stfly.me|stly.link|technons.com|tournguide.com|yrtourguide.com
 *$script,domain=c.newsnow.co.uk|c.newsnow.com
@@ -785,7 +785,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /human-captcha-v*.html^
 /human-verify-system.html^
 /huyass7.$script,~third-party
-/hy.js$script,domain=siteunblocked.info|unblocked.name|uproxy2.biz
+/hy.js$script,domain=siteunblocked.info|uproxy2.biz
 /hy.js?q22q2q2
 /iframe.php?spotID=
 /images/*/analytics.js$domain=girlsofdesire.org
@@ -1334,7 +1334,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.9k (6947) <<<<<<
+! >>>>>> 域名规则 · 6.9k (6940) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1572,7 +1572,6 @@ voz.vn/b/image.gif?p=$image
 ||affectionatestorage.com^
 ||affforce.com^
 ||affiliates.one^$third-party
-||affilixxl.de^$third-party
 ||afflatus.consulting/deutschepost/
 ||affluentarmyequator.com^
 ||after-7.net^
@@ -2630,6 +2629,7 @@ voz.vn/b/image.gif?p=$image
 ||ch-qishui-music.com.cn^
 ||ch3l.net^
 ||cha-nce.net^
+||cha2-d5cbaxdubjedcvef.a02.azurefd.net^
 ||chalkedwhiningromance.com^
 ||cham-soc-the-
 ||champagne.futurecdn.net/champagne.js
@@ -2639,7 +2639,6 @@ voz.vn/b/image.gif?p=$image
 ||chamsockhachhang-
 ||chamsocthe-
 ||chamsocthekhachang-
-||chandrabindu.net^$third-party
 ||changelly-en.at^
 ||changelly.casa^
 ||changelly.com.
@@ -3404,7 +3403,6 @@ voz.vn/b/image.gif?p=$image
 ||elements.video^
 ||elevisions.biz^
 ||elevon-payment.com^
-||elitepaysites.com/photos/*.gif$image
 ||elitepvpers.com/123/oddeven_btc_de_4x.png$image,~third-party
 ||elixx.*/popcash.js^
 ||elooksjustli.one^
@@ -3868,7 +3866,6 @@ voz.vn/b/image.gif?p=$image
 ||geofilms.net/rolls/
 ||geoflix.me^
 ||geoip.cdn.arkadiumhosted.com^$domain=bestforpuzzles.com|charlotteobserver.com|dailygazette.com|independent.co.uk|miamiherald.com|standard.co.uk|word.tips
-||german-porno-deutsch.info/*.gif$image
 ||germanytechsupport.pages.dev^
 ||gesas.it^
 ||get-express-vpn.online^
@@ -5415,7 +5412,6 @@ voz.vn/b/image.gif?p=$image
 ||myhuaweicloud.com/app/Bitchat_*.apk
 ||myjobdhl.earcu.com^
 ||mykadri.tv/preroll/
-||mylegalporno.com^$subdocument,~third-party
 ||mylust.com/*.jsx
 ||mymercy.click^
 ||mymokki.ru^
@@ -6601,7 +6597,6 @@ voz.vn/b/image.gif?p=$image
 ||securifyguard.com^
 ||sed.kjh69sa99.jp^
 ||see.xxx/nr.js
-||seed69.com/wp-content/uploads/*.gif$image
 ||seekingalpha.com/boot_data.js
 ||sefeethameel.com^
 ||sefrail.com^
@@ -7305,6 +7300,7 @@ voz.vn/b/image.gif?p=$image
 ||ticketmaster.sg/js/adblock.js$script,~third-party
 ||ticketmaster.sg/js/ads.js$script,~third-party
 ||tickets.website.com.se^
+||tidal-fern.nova-echo-cdn-34.workers.dev^
 ||tidal-fern.quartz-meadow-cdn-79.workers.dev^
 ||tienphong.vn/v*/web/js/analytics.min.js
 ||tier-whatsapp.com^
@@ -7388,7 +7384,6 @@ voz.vn/b/image.gif?p=$image
 ||touchtacchi.net^
 ||toughvariation.com^
 ||tour375.com^
-||toxicwap.us/sw.js$script,~third-party
 ||toythieves.com^
 ||tpb.*/static/custom_ads.js
 ||tpbankvn.workplace.com^
@@ -7537,7 +7532,6 @@ voz.vn/b/image.gif?p=$image
 ||umami-*.sufrah.net^
 ||umami.webtor.io^
 ||umamianal.vercel.app^$domain=willow.arlen.icu
-||unblocked.name/zpp/*$script,domain=unblocked.name
 ||unbrick.id^$third-party
 ||unclepigva.com^
 ||undoubtedlydoerdivided.com^
@@ -8253,7 +8247,6 @@ voz.vn/b/image.gif?p=$image
 ||zerodayromance.com^
 ||zerokoi.jp
 ||zetadeo.com^
-||zetporn.com/*/custom_vast/$xmlhttprequest
 ||zettaiau.com^
 ||zh-googlle-chrome.hl.cn^
 ||zhcn-googele.hl.cn^
@@ -8284,7 +8277,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5006) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (4993) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -8325,8 +8318,7 @@ voz.vn/b/image.gif?p=$image
 18tube.sex##.opt
 1apple.xyz,apkandroidhub.in,apkmaven.*,bantenexis.com,dailynew.online,dulichkhanhhoa.net,ezeviral.com,gifans.com,inbbotlist.com,iptvjournal.com,noithatmyphu.vn,pngreal.com,theusaposts.com,winlator.com,ytpng.net##div[id^="wpsafe-wait"]
 1bit.space##.active.bnsLayers.is-block-touch.is-grid
-1bit.space,mgnet.xyz##.bounceIn.animated.bnsLayers.is-block-touch.is-grid
-1bitspace.com,mgnet.xyz##.modal__overlay
+1bit.space##.bounceIn.animated.bnsLayers.is-block-touch.is-grid
 1cloudfile.com##.content-preview-wrapper
 1cloudfile.com##.preview-download-wrapper
 1ink.cc,lbprate.com##[id^="Ad"]
@@ -8381,7 +8373,7 @@ voz.vn/b/image.gif?p=$image
 5play.org##.nx-ad
 680thefan.com##.sc-ad-block
 6hiidude.gold,sabishares.com##p > a[href*="/4/"][target="_blank"]
-720pstream.*,embedsports.me,embedstream.me,reliabletv.me##.bg-dark.position-absolute
+720pstream.*,embedsports.me,embedstream.me##.bg-dark.position-absolute
 7mmtv.sx##.mvspan_2_s_k_i_p_row
 7mmtv.sx##.player_tv_pop
 7movierulzfree.*##.display\:none\;\"hd-buttons\"
@@ -8518,7 +8510,7 @@ allporncomics.co,codesnail.com,comicsvalley.com,crunchyscan.fr,dvdgayporn.com,le
 allround-pc.com##.inlineAd
 allround-pc.com##.singlePostAd
 allsmo.com##[id^="ezoic-pub-ad-placeholder"]
-alltechnerd.com,fifaultimateteam.it,jootc.com,sqlserveregitimleri.com##.ai_widget
+alltechnerd.com,fifaultimateteam.it,jootc.com##.ai_widget
 almelo1.nl##.almelo-ad
 alphaporno.com##.movies-block > div[style*="text-align:center;"]
 alphaporno.com,hellmoms.com,hellporno.*,tubewolf.com,zedporn.com##.bnnrs-player
@@ -9198,8 +9190,8 @@ cracksmid.com##div[style=""] > center > center
 crank-in.net##.wrap_general:has(> #taboola-below-article-thumbnails-mg)
 crank-in.net##article > section.block-area:has(> div#taboola-below-article-thumbnails-mg)
 crazyblog.in##.box-main > div > p
-crazyblog.in,studyuo.com##div[id*="_"][style^="min-width"]
-crazyblog.in,studyuo.com##iframe[width="300"]
+crazyblog.in##div[id*="_"][style^="min-width"]
+crazyblog.in##iframe[width="300"]
 crazyporn.xxx##.item:has(> script[src^="/ai/"])
 crazyvidup.com##.footerStickyBox
 crdroid.net##.blocker-wrapper
@@ -9367,8 +9359,6 @@ doomovie-hd.*##div[class*="banana-container"]
 doomovie-hd.*##iframe + div[style^="position: absolute;"]
 doorblog.jp,pachinkopachisro.com,blog.livedoor.jp,blog.jp,vipstyle.tokyo##.plugin-memo:has(> div.side > div.ninja-recommend-block)
 dotabuff.com##.retaliate.mana-void
-dotadostube.com,taradinhos.com##div:has(> .video-block-happy)
-dotadostube.com,watchporn4k.com##.happy-player-beside
 dottech.org###Azadify
 doujinblog.org##.wppopups-whole
 douploads.*##[href^="https://href.li/"]
@@ -9495,8 +9485,6 @@ eisamay.com,indiatimes.com,samayam.com,vijaykarnataka.com##.pwa-deals.wdt_amz
 eisamay.com,indiatimes.com,samayam.com,vijaykarnataka.com##.top-atf-enabled-wrapper
 eisamay.com,indiatimes.com,samayam.com,vijaykarnataka.com##div[class="news-card col4"]
 ekstrabladet.dk##.eb-placement
-elahmad.com###ad_asd
-elahmad.com##div[id^="ads"]
 elecdiags.com##.itc-modal
 eleconomista.es##[class^="DisplayAd"]
 electomania.es##.td-pb-row.wpb_row.tdi_73.vc_row
@@ -9550,7 +9538,7 @@ enternity.gr##.ad_02
 enternity.gr##.aent-mis
 eoreuni.com##a[href^="https://iherb.co/"]
 epidemia-koronawirus.pl###sgpb-popup-dialog-main-div-wrapper
-epidemia-koronawirus.pl,korinthostv.gr,romaniataramea.com,youwatch.*##.sgpb-popup-overlay
+epidemia-koronawirus.pl,korinthostv.gr,youwatch.*##.sgpb-popup-overlay
 eplsite.uk##[href="https://www.eplsite.uk/vm.html"]
 eporner.com##.mb:has(> .adnative-1x1)
 erinsakura.com##.herald-fa-grid
@@ -9992,7 +9980,6 @@ gendai.media##.elementSectionHeadingsWithSuffix:has(+ div[id^="taboola-below-art
 genialne.pl,jastrzabpost.pl##div[style="background: #ddd9d9; margin-bottom: 10px; width: 100%;"]
 geniussolutions.co###interstitial-container
 geosaitebi.tv##.avc-asv
-german-porno-deutsch.info##[href="/acamateure.html"]
 get-digital-help.com,mediaite.com##.adthrive-ad
 get-to.link###genesis-modal
 getexploits.com##div.self-center
@@ -10181,7 +10168,7 @@ hdhub4u.*##.hd-links
 hdhub4u.*##.watch-hd
 hdhub4u.*##[href*="?aff"], [href*="snvhost.com"]
 hdjavonline.com##.happy-inside-player
-hdmozi.hu,hds-streaming.*,onionplay.io,vumoo.cc,yabaisub.cloud###fakeplayer
+hdmozi.hu,hds-streaming.*,vumoo.cc,yabaisub.cloud###fakeplayer
 hdmp4mania2.com##.download:has(a[rel="sponsored"], a[href*="obqj2.com"])
 hdmp4mania2.com##.listing:has(a[rel="sponsored"], a[href*="obqj2.com"])
 hdmp4mania2.com,mp4mania1.net##form > a[href*="/4/"]
@@ -10583,7 +10570,7 @@ jeux.com,playhub.com,playpink.com##.ad-title-pave
 jiji.com##.RecommendPianoWrapper
 jiji.com##.RecommendUnderlayer
 jiocinema.com##ins[id^="jioads"]
-jizz.us,spycock.com,zetporn.com##.aside-itempage-col
+jizz.us,spycock.com##.aside-itempage-col
 jizzbunker.com##.banner-popup
 jizzbunker.com##.panel-body
 jizzbunker.com##.panel-rklcontent-wide
@@ -10689,7 +10676,7 @@ komonews.com##[data-slot-label^="DisplayAd"]
 kompas.id##.relative:has(> [id^="div-gpt-ad"])
 koramaup.com##[href^="http://u87yuo9ojh.world/"]
 koramaup.com##div.text-center.col-md-12:has([href*="//gjxmcla.pro/"])
-korinthostv.gr,romaniataramea.com,youwatch.*##.sgpb-popup-dialog-main-div-wrapper
+korinthostv.gr##.sgpb-popup-dialog-main-div-wrapper
 kpkuang.org###sterra-ad-onmid
 krx18.com###dynamic-image
 krx18.com##center > [src*="/ads/"]
@@ -10742,7 +10729,6 @@ letmejerk.com,letmejerk3.com##.cams-widget
 letmejerk.com,letmejerk3.com##.th:has(> span.th-ad)
 letmejerk.com,letmejerk3.com##[class^="lmj"]
 letras.mus.br,maisonbrico.com##[id^="pub"]
-letsmakeiteasy.tech###quads-myModal
 levante-emv.com,mallorcazeitung.es,regio7.cat,superdeporte.es,laopiniondezamora.es,laopiniondemurcia.es,laopiniondemalaga.es,laopinioncoruna.es,lacronicabadajoz.com,informacion.es,farodevigo.es,emporda.info,elperiodicomediterraneo.com,elperiodicoextremadura.com,epe.es,elperiodicodearagon.com,eldia.es,elcorreoweb.es,diariodemallorca.es,diariodeibiza.es,diariocordoba.com,diaridegirona.cat,elperiodico.com,laprovincia.es,lne.es##.popup-location
 lewdgames.to##a.downloadLink[data-wpel-link="external"]
 lewdgames.to,warezcrack.net,freeprosoftz.com,scracked.com,cyberspc.com,crackintopc.com,crackshere.com,crackdj.com,cracktopc.com,serialsofts.com,zscracked.com,topkeygen.com,procrackerz.com,pcfullcrack.org,downloadcracker.com,piratesfile.com,activatorwin.com,crackproduct.com,crackcan.com,crackit.org,seeratpc.com,activators4windows.com,letcracks.com,latestcracked.com,fullversionforever.com,vlsoft.net,topcracked.com,goharpc.com,freecrackdownload.com,assadpc.com,crackpcsoft.net,excrack.com,mahcrack.com,get4pcs.com,mycrackfree.com,cracksdat.com,licensekeysfree.com,freecrack4u.com,getintomac.net,crackreview.com,activatorskey.com,kuyhaa.cc,cracksmat.com,crackbros.com,pcfullversion.com,game-repack.site,dodi-repacks.download,getpcsofts.net,keystool.com,rootcracks.org,newproductkey.com,greencracks.com,macfiles.org,softzspot.com,hdlicense.org,spaxmedia.net,licensedkey.co,crackedmac.com,getprocrack.net,patchcracks.com,installcracks.com,softwarance.com,hitproversion.com,cracktube.net,abbaspc.net,keygenstore.com,pcfull.net,sjcrack.com,nkcrack.com,filepuma.org,pcsoftsfull.org,licenselink.info##div[class^="code-block code-block-"]
@@ -10998,7 +10984,6 @@ metro.co.uk##.metro__ad_area_right
 metro.style###adBlock-bottom-fix
 meuplayeronlinehd.com###popupOverlay
 mgeko.cc###hero-ad
-mgnet.xyz##.active.bnsLayers.is-block-touch.is-grid > .col_12.article-center
 mgronline.com##[href^="https://www.hotelscombined.co.th/"]
 mi-globe.com##.td-is-sticky
 milfporn8.net##.vid-ave-pl:has([src^="//spyglass.reklon.net/"])
@@ -11084,7 +11069,6 @@ movi.pk###vads
 movied.link###singleDownloadBtn
 movies123.*##.vip.server-item.le-server:first-child
 movies123.*##[href^="//himekingrow.com/"]
-movies18.net##[href*="/go/"]
 movies4u.*##[href^="https://cutt.ly/"]
 movies4u.*,movies4u3.*##.ads-btns
 moviesflix.*##[href^="https://multipledrawers.com/"]
@@ -11164,8 +11148,6 @@ myhentaigallery.com##.outstrea
 myhentaigallery.com##.pagination-image
 myhentaigallery.com##ul.comics-grid > li.item.image-block
 mykadri.tv##.avc-asvla
-mylegalporno.com##.rmedia
-mylegalporno.com##.zone
 mylivesignature.com##.topadscontainer
 mylivewallpapers.com##.group.posts > div.post
 mylondon.news##div[class^="Header_mastheadwebstrip-container"]
@@ -12420,6 +12402,7 @@ taming.io###bottom-bbb
 taming.io###left-bbb
 tapetus.pl##div[style="box-sizing: border-box; padding:0px 5px 0px 0px; text-align:center;"]
 taradinhos.com##.under-player-ad
+taradinhos.com##div:has(> .video-block-happy)
 target.com##div[class*="overlay"]:has(a[href*="health-policy"])
 tarnkappe.info##.card:has(> section > .around-desktop-ad)
 tarnkappe.info##.tarnads_general.desktop-only
@@ -12687,7 +12670,6 @@ tuwroclaw.com##.grid__col:has(> .adv)
 tv-sport-hd.com###reklama1
 tv-sport-hd.com##[src="/rcl/reclama.php"]
 tv2.no##.article-recommended
-tv247.us##.afc_popup
 tv24livestream.de###abmmx
 tvasports.ca##[data-testid="ad-container"]
 tvmd.info###crosscol-overflow
@@ -12750,10 +12732,6 @@ ultrahorny.com###hideads
 ultrahorny.com##.afs_ads
 unblocked.id,uproxy2.*,unblock2.*##[href^="https://vpnk.net/"]
 unblocked.id,uproxy2.*,unblock2.*##[onclick*="vpnk.net/?vpn"]
-unblocked.name##.cborz-bordered
-unblocked.name##.durs-bordered
-unblocked.name##[id^="cookie"]
-unblocked.name##[style*="decoration"]:not([style^="width"])
 unblockedgames.world##.font-semibold~*, p, h2, h3, li, ul, .sub-title
 unblockit.*###ni-overlay
 unblocknow.*###cookieConsentVPN666
@@ -13002,6 +12980,7 @@ watchhentai.net##.minlinks-links
 watchmygf.me##[href^="https://wct.link/click"]
 watchonlyfoolsandhorses.com##.module_single_ads
 watchporn.to##[href^="https://go.gkrtmc.com/"]
+watchporn4k.com##.happy-player-beside
 watchpornx.com###execphp-2
 watchpornx.com###overlays
 watchserie.online##.row:has(> [style="text-align: center;"] > a[rel="external nofollow ugc"])
@@ -13254,6 +13233,7 @@ youmath.it###C_1
 youmath.it###D_1
 youtubetomp3.*##a[href="/button.php"]
 youwatch.*###custom_html-65
+youwatch.*##.sgpb-popup-dialog-main-div-wrapper
 youwatch.*##[href^="https://minilink.id/"]
 youx.xxx##.thumb_banner
 ytlarge.com##.overflow-hidden.items-center.flex-col:has([id^="ezoic-pub-ad-"])
@@ -13622,7 +13602,7 @@ zshort.*###showContainer,.textfk
 ~www.wp.pl,wp.pl,pudelek.pl,kobietyhistorii.pl,przezwieki.pl,kobietypro.pl##[class]:has(> img[role="presentation"].absolute:first-child + div):has(> .h-0:empty + script:last-child)
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 2.1k (2123) <<<<<<
+! >>>>>> 放行白名单 · 2.1k (2119) <<<<<<
 #@##adContext
 #@##adContext:not(:empty)
 #@##adSpecial
@@ -13751,7 +13731,6 @@ zshort.*###showContainer,.textfk
 @@.js$xmlhttprequest,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
 @@/1.gif?$image,~third-party,domain=kanjiku.net
 @@/2.gif?$image,~third-party,domain=kanjiku.net
-@@/?scode=*&stream=$xmlhttprequest,domain=reliabletv.me
 @@/@trinitymirrordigital/withnail/*prebid$script,xmlhttprequest,~third-party,domain=~glasgowlive.co.uk
 @@/DG/DEFAULT/rest/rpc/*$script,~third-party,domain=al.com|cleveland.com|lehighvalleylive.com|masslive.com|mlive.com|nj.com|oregonlive.com|pennlive.com|silive.com|syracuse.com
 @@/VisitorAPI.js$script,domain=abc.go.com
@@ -14120,7 +14099,6 @@ zshort.*###showContainer,.textfk
 @@||cdn.cxense.com/cx.$script,domain=elconfidencial.com|journaldemontreal.com
 @@||cdn.cxense.com/cx.js$domain=itmedia.co.jp
 @@||cdn.cxense.com/cx.js$script,domain=mega.cl|tvaplus.ca
-@@||cdn.dqst.pl/assets/ads.js$xmlhttprequest,domain=tko.pl
 @@||cdn.dynamicyield.com/api/$script,domain=washingtonexaminer.com
 @@||cdn.ex.co/content/$xmlhttprequest
 @@||cdn.ex.co^$image,media,domain=independent.co.uk|standard.co.uk
@@ -14391,8 +14369,6 @@ zshort.*###showContainer,.textfk
 @@||edumail.icu/storage/js/*.js^$script,~third-party
 @@||eestatic.com/*/adsbygoogle.js$script,domain=elespanol.com
 @@||einthusan.*/prebid.js$script,~third-party
-@@||elahmad.com/tv/videojs/packages/blockadblock.min.js$script,~third-party
-@@||elahmad.com/tv/videojs/packages/videojs-analytics/videojs-analytics.min.js$script,~third-party
 @@||elektrotanya.com^$script,~third-party
 @@||elwood.io^$ehide
 @@||embed.sendtonews.com/player*/embedcode.$script,domain=usmagazine.com
@@ -14646,7 +14622,7 @@ zshort.*###showContainer,.textfk
 @@||imasdk.googleapis.com/js/sdkloader/ima3$script,domain=vmf.edge-apps.net
 @@||imasdk.googleapis.com/js/sdkloader/ima3.$script,domain=independent.co.uk
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=it.ign.com|kanalsportowy.pl|netzwelt.de|ofiii.com|sbs.com.au|si.com|usmagazine.com
-@@||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=1pack1goal.com|4strokemedia.com|abczdrowie.pl|actiongame.com|acusports.com|alaskananooks.com|amc.com|america.cgtn.com|aopathletics.org|arizonawildcats.com|arkadiumhosted.com|atarisalon.com|atlantic10.com|atlantichockeyonline.com|audycje.tokfm.pl|autocentrum.pl|bbcamerica.com|bcuathletics.com|besthdgayporn.com|big12sports.com|bigsouthnetwork.com|bigsouthsports.com|bigten.org|brain-games.co.uk|brightygames.com|broncathleticfund.com|bubraves.com|calbears.com|cameronaggies.com|chawomenshockey.com|classicgame.com|cmumavericks.com|collegefootballplayoff.com|colonist.io|columbiacougars.com|conferenceusa.com|coolgames.com|csurams.com|cuatro.com|cubuffs.com|cuse.com|dartmouthsports.com|daytonflyers.com|dbupatriots.com|dbupatriots.org|dbusports.com|dobreprogramy.pl|drakerelays.org|ecac.org|ecacsports.com|einthusan.*|elahmad.com|emueagles.com|emugameday.com|esradio.libertaddigital.com|etownbluejays.com|fduknights.com|flipboard.com|floridagators.com|floridatravellife.com|friscofighters.com|gamecocksonline.com|games-site.co.uk|games.wkb.jp|gbnews.com|gculopes.com|gentside.*|georgiadogs.com|girlgames.com|gobadgers.ca|gobearcats.com|goblackbears.com|gobobcats.com|gocreighton.com|godrakebulldog.com|godrakebulldogs.com|godrakebulldogs.net|goducks.com|goeags.com|goetbutigers.com|goheels.com|gohuskies.com|goislander.com|goislanders.com|gojacks.com|golancers.ca|golightsgo.com|golobos.com|gomacsports.com|gomcpanthers.com|gometrostate.com|goodstream.*|gophersports.com|gopsusports.com|goracers.com|goshockers.com|gostanford.com|goterriers.com|gothunderbirds.ca|gotigersgo.com|gousfbulls.com|goutsa.com|govandals.com|gowyo.com|goxavier.com|gozags.com|gozips.com|griffinathletics.com|gseagles.com|guhoyas.com|gwusports.com|hailstate.com|hamptonpirates.com|hawaiiathletics.com|hiddenobjectgames.com|hidive.com|hokiesports.com|hqq.*|html5.gamedistribution.com|hubison.com|huskers.com|icgaels.com|index.hr|insidekstatesports.com|insidekstatesports.info|insidekstatesports.net|insidekstatesports.org|iowaconference.com|ipla.tv|iuhoosiers.com|jsugamecocksports.com|k-stateathletics.com|k-statefootball.net|k-statefootball.org|k-statesports.com|k-statesports.net|k-statesports.org|k-statewomenshoops.com|k-statewomenshoops.net|k-statewomenshoops.org|kentstatesports.com|kotaku.com|krunker.io|kstateathletics.com|kstatefootball.net|kstatefootball.org|kstatesports.com|kstatewomenshoops.com|kstatewomenshoops.net|kstatewomenshoops.org|ksuathletics.com|ksuowls.com|ksusports.com|lehighsports.com|lonestarconference.org|longbeachstate.com|lopers.com|loyolaramblers.com|lrtrojans.com|lsusports.net|lycoathletics.com|lycomingathletics.com|mahjong.co.uk|mahjong.com|maraudersports.com|marieclaire.fr|mascac.org|match3.co.uk|match3games.com|mauiinvitational.com|maxisciences.com|media.oadts.com|meilleurpronostic.fr|mercerbears.com|meucdn.vip|mgoblue.com|midwestconference.org|mindgames.com|mobinozer.com|money.pl|morrisvillemustangs.com|mountaineast.org|msumavericks.com|msuspartans.com|muleriderathletics.com|mutigers.com|nauathletics.com|navysports.com|nba.com|neongames.co.uk|nevadawolfpack.com|niu-pack.com|niuhuskies.com|nkunorse.com|nueagles.com|nuhuskies.com|nulakers.ca|nusports.com|nwusports.com|nydailynews.com|oceanbreezenyc.org|ohmymag.*|okstate.com|olemisssports.com|omavs.com|osubeavers.com|oswegolakers.com|ovcdigitalnetwork.com|ovcsports.com|owlsports.com|pacersports.com|parenting.pl|patriotathleticfund.com|pik.bg|pilot.wp.pl|pirateblue.com|pirateblue.net|pirateblue.org|pittband.com|pittsburghpanthers.com|player.pl|pogo.com|polsatboxgo.pl|principiaathletics.com|purduesports.com|quinnipiacbobcats.com|radiomitre.cienradios.com|raiplay.it|redstormsports.com|richmondspiders.com|rmacsports.org|roadrunnersathletics.com|rollrivers.com|rolltide.com|rtl.it|samfordsports.com|sbs.com.au|scarletknights.com|sfajacks.com|showdownforrelief.com|shupirates.com|sidearmsocial.com|sisigames.com|siusalukis.com|smcgaels.com|smumustangs.com|snhupenmen.com|soconsports.com|solitaireonline.com|soonersports.com|spieleklassiker.com|sports.mynorthwest.com|stablerarena.com|stickgames.com|storage.oraclecloud.com|stoutbluedevils.com|sun-sentinel.com|supergames.com|suzylu.co.uk|syracusecrunch.com|telecinco.es|texassports.com|texastech.com|theacc.com|themw.com|thesundevils.com|timemanagementgame.com|toongo.io|towsontigers.com|tribeathletics.com|tribeclub.com|tulsahurricane.com|txst.com|txstatebobcats.com|ubbulls.com|ucfknights.com|ucirvinesports.com|uclabruins.com|uconnhuskies.com|uhcougars.com|uicflames.com|ukathletics.com|umterps.com|uncpbraves.com|uncwsports.com|unipanthers.com|unlvrebels.com|uoflsports.com|usctrojans.com|usdtoreros.com|usfdons.com|utahstateaggies.com|utahutes.com|utepathletics.com|utepminermaniacs.com|utepminers.com|utrockets.com|utsports.com|uvmathletics.com|uwbadgers.com|uwlathletics.com|villanova.com|viu.tv|webnovel.com|wiacsports.com|wiadomosci.wp.pl|winknews.com|witchhut.com|wkusports.com|wkutickets.com|wmubroncos.com|woffordterriers.com|wordgames.com|wp.pl|wsucougars.com|wvuathletics.com|wvusports.com|yallo.tv|yoho.games|yumacs.com|zattoo.com
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=1pack1goal.com|4strokemedia.com|abczdrowie.pl|actiongame.com|acusports.com|alaskananooks.com|amc.com|america.cgtn.com|aopathletics.org|arizonawildcats.com|arkadiumhosted.com|atarisalon.com|atlantic10.com|atlantichockeyonline.com|audycje.tokfm.pl|autocentrum.pl|bbcamerica.com|bcuathletics.com|besthdgayporn.com|big12sports.com|bigsouthnetwork.com|bigsouthsports.com|bigten.org|brain-games.co.uk|brightygames.com|broncathleticfund.com|bubraves.com|calbears.com|cameronaggies.com|chawomenshockey.com|classicgame.com|cmumavericks.com|collegefootballplayoff.com|colonist.io|columbiacougars.com|conferenceusa.com|coolgames.com|csurams.com|cuatro.com|cubuffs.com|cuse.com|dartmouthsports.com|daytonflyers.com|dbupatriots.com|dbupatriots.org|dbusports.com|dobreprogramy.pl|drakerelays.org|ecac.org|ecacsports.com|einthusan.*|emueagles.com|emugameday.com|esradio.libertaddigital.com|etownbluejays.com|fduknights.com|flipboard.com|floridagators.com|floridatravellife.com|friscofighters.com|gamecocksonline.com|games-site.co.uk|games.wkb.jp|gbnews.com|gculopes.com|gentside.*|georgiadogs.com|girlgames.com|gobadgers.ca|gobearcats.com|goblackbears.com|gobobcats.com|gocreighton.com|godrakebulldog.com|godrakebulldogs.com|godrakebulldogs.net|goducks.com|goeags.com|goetbutigers.com|goheels.com|gohuskies.com|goislander.com|goislanders.com|gojacks.com|golancers.ca|golightsgo.com|golobos.com|gomacsports.com|gomcpanthers.com|gometrostate.com|goodstream.*|gophersports.com|gopsusports.com|goracers.com|goshockers.com|gostanford.com|goterriers.com|gothunderbirds.ca|gotigersgo.com|gousfbulls.com|goutsa.com|govandals.com|gowyo.com|goxavier.com|gozags.com|gozips.com|griffinathletics.com|gseagles.com|guhoyas.com|gwusports.com|hailstate.com|hamptonpirates.com|hawaiiathletics.com|hiddenobjectgames.com|hidive.com|hokiesports.com|hqq.*|html5.gamedistribution.com|hubison.com|huskers.com|icgaels.com|index.hr|insidekstatesports.com|insidekstatesports.info|insidekstatesports.net|insidekstatesports.org|iowaconference.com|ipla.tv|iuhoosiers.com|jsugamecocksports.com|k-stateathletics.com|k-statefootball.net|k-statefootball.org|k-statesports.com|k-statesports.net|k-statesports.org|k-statewomenshoops.com|k-statewomenshoops.net|k-statewomenshoops.org|kentstatesports.com|kotaku.com|krunker.io|kstateathletics.com|kstatefootball.net|kstatefootball.org|kstatesports.com|kstatewomenshoops.com|kstatewomenshoops.net|kstatewomenshoops.org|ksuathletics.com|ksuowls.com|ksusports.com|lehighsports.com|lonestarconference.org|longbeachstate.com|lopers.com|loyolaramblers.com|lrtrojans.com|lsusports.net|lycoathletics.com|lycomingathletics.com|mahjong.co.uk|mahjong.com|maraudersports.com|marieclaire.fr|mascac.org|match3.co.uk|match3games.com|mauiinvitational.com|maxisciences.com|media.oadts.com|meilleurpronostic.fr|mercerbears.com|meucdn.vip|mgoblue.com|midwestconference.org|mindgames.com|mobinozer.com|money.pl|morrisvillemustangs.com|mountaineast.org|msumavericks.com|msuspartans.com|muleriderathletics.com|mutigers.com|nauathletics.com|navysports.com|nba.com|neongames.co.uk|nevadawolfpack.com|niu-pack.com|niuhuskies.com|nkunorse.com|nueagles.com|nuhuskies.com|nulakers.ca|nusports.com|nwusports.com|nydailynews.com|oceanbreezenyc.org|ohmymag.*|okstate.com|olemisssports.com|omavs.com|osubeavers.com|oswegolakers.com|ovcdigitalnetwork.com|ovcsports.com|owlsports.com|pacersports.com|parenting.pl|patriotathleticfund.com|pik.bg|pilot.wp.pl|pirateblue.com|pirateblue.net|pirateblue.org|pittband.com|pittsburghpanthers.com|player.pl|pogo.com|polsatboxgo.pl|principiaathletics.com|purduesports.com|quinnipiacbobcats.com|radiomitre.cienradios.com|raiplay.it|redstormsports.com|richmondspiders.com|rmacsports.org|roadrunnersathletics.com|rollrivers.com|rolltide.com|rtl.it|samfordsports.com|sbs.com.au|scarletknights.com|sfajacks.com|showdownforrelief.com|shupirates.com|sidearmsocial.com|sisigames.com|siusalukis.com|smcgaels.com|smumustangs.com|snhupenmen.com|soconsports.com|solitaireonline.com|soonersports.com|spieleklassiker.com|sports.mynorthwest.com|stablerarena.com|stickgames.com|storage.oraclecloud.com|stoutbluedevils.com|sun-sentinel.com|supergames.com|suzylu.co.uk|syracusecrunch.com|telecinco.es|texassports.com|texastech.com|theacc.com|themw.com|thesundevils.com|timemanagementgame.com|toongo.io|towsontigers.com|tribeathletics.com|tribeclub.com|tulsahurricane.com|txst.com|txstatebobcats.com|ubbulls.com|ucfknights.com|ucirvinesports.com|uclabruins.com|uconnhuskies.com|uhcougars.com|uicflames.com|ukathletics.com|umterps.com|uncpbraves.com|uncwsports.com|unipanthers.com|unlvrebels.com|uoflsports.com|usctrojans.com|usdtoreros.com|usfdons.com|utahstateaggies.com|utahutes.com|utepathletics.com|utepminermaniacs.com|utepminers.com|utrockets.com|utsports.com|uvmathletics.com|uwbadgers.com|uwlathletics.com|villanova.com|viu.tv|webnovel.com|wiacsports.com|wiadomosci.wp.pl|winknews.com|witchhut.com|wkusports.com|wkutickets.com|wmubroncos.com|woffordterriers.com|wordgames.com|wp.pl|wsucougars.com|wvuathletics.com|wvusports.com|yallo.tv|yoho.games|yumacs.com|zattoo.com
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$script,third-party,domain=ici.tou.tv
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$script,xmlhttprequest,domain=spiele.bild.de
 @@||imasdk.googleapis.com/js/sdkloader/ima3_dai.js$domain=cbsnews.com|goplay.be|play.aetv.com|play.mylifetime.com|play.tv|recordplus.com|ted.com
@@ -14904,7 +14880,7 @@ zshort.*###showContainer,.textfk
 @@||pagead2.googlesyndication.com/pagead/js/*/show_ads_impl$script,domain=pasty.*
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,domain=b00.tw|babygames.com|boo.tw|busuu.com|decrypt.day|exey.io|fansonlinehub.com|ff14angler.com|hotmediahub.com|jlaforums.com|mrnussbaum.com|pasty.*|play.aidungeon.io|premid.app|sudoku-aktuell.de|tamrieltradecentre.com|terabox.fun|teraearn.com|teralink.me|terashare.me
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,third-party,domain=fplstatistics.co.uk
-@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xmlhttprequest,domain=10.com.au|10play.com.au|95news.com|chinhnhacoban.com|coin-free.com|comidoc.net|commentpicker.com|guys01gaming.com|tremamnon.com|yhocdata.com
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xmlhttprequest,domain=10.com.au|10play.com.au|95news.com|coin-free.com|comidoc.net|commentpicker.com|guys01gaming.com|yhocdata.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?ord=$xmlhttprequest,domain=sbs.com.au
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js|$script,xmlhttprequest,domain=dogdrip.net
 @@||pagead2.googlesyndication.com/pagead/managed/js/adsense/$script,domain=exey.io|ff14angler.com|jlaforums.com
