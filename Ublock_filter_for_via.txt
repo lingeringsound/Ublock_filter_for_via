@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: 0rKo00LLc7NY/pRnihnNqg
-! Title: Ublock filter for Via(2026-12-08 12:43:18)
-! Version: 20261208124318
+! Checksum: Ah00YjvJHT1sKgyXjB15hw
+! Title: Ublock filter for Via(2026-12-09 00:23:44)
+! Version: 20261209002344
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-08 12:43:18
+! Last modified: 2026-12-09 00:23:44
 ! Human Count: 1.5w
-! Blocked Filters: 15701
+! Blocked Filters: 15699
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1334,14 +1334,13 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.9k (6943) <<<<<<
+! >>>>>> 域名规则 · 6.9k (6941) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
 ||*ontent.steamplay.*^
 ||007itshop.com^
 ||0120999900.net^
-||01net.com/telecharger/
 ||0281.jp^
 ||04tips.com^
 ||07c225f3.online^$domain=hometownstation.com|isplus.com|tenasia.hankyung.com
@@ -4395,7 +4394,6 @@ voz.vn/b/image.gif?p=$image
 ||iirrrrrrii.wixsite.com^
 ||ija.xwi.mybluehost.me^
 ||ik-v60jh3j.com^
-||ikeymate.co.nz^
 ||ilyvo.com^
 ||im-excellent.com^
 ||imacdn.com/apics/*.gif
@@ -8456,7 +8454,7 @@ adcrypto.net,admediaflex.com,aduzz.com,bitcrypto.info,cdrab.com,datacheap.io,sav
 additudemag.com##.primary-sidebar-ad
 adhs-zentrum.de##div.box:has(.adsbygoogle)
 adhs-zentrum.de,appnee.com,arrowos.net,myuploadedpremium.de###babasbmsgx
-adhs-zentrum.de,custommapposter.com,dirrty.remix.es,emailregex.com,freex2line.online,gledaitv.*,hax.co.id,iplookup.flagfox.net,jelonka.com,leechpremium.net,mnya.tw,rangerboard.com,wallpaperplay.com##.adsbygoogle
+adhs-zentrum.de,custommapposter.com,dirrty.remix.es,emailregex.com,freex2line.online,gledaitv.*,hax.co.id,iplookup.flagfox.net,jelonka.com,leechpremium.net,mnya.tw,rangerboard.com,wallpaperplay.com,yellowbridge.com##.adsbygoogle
 adshnk.com##a.item[href^="https://plarium.com/"]
 adshnk.com,mixrootmod.com##.custom-modal
 adshort.*##a[href$=".html"][rel="nofollow norefferer noopener"]
@@ -10712,7 +10710,7 @@ lazytranslations.com##.ad-after-postend
 lazytranslations.com##.lazyt-adlabel
 lcpdfr.com##.adSpacing
 lcpdfr.com##div.ipsMargin_bottom.ipsAreaBackground.ipsPadding\:half
-league-funny.com##[id^="div-gpt-ad-"]
+league-funny.com,yellowbridge.com##[id^="div-gpt-ad-"]
 leagueofgraphs.com##.adbox
 leak.sx,paste.bin.sx##.tw_float_ads_main_Wrap_Both
 leakgallery.com##app-page-lead
