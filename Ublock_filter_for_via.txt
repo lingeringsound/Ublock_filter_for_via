@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: wbBC2FWgPeAz0+dfsZrMgg
-! Title: Ublock filter for Via(2026-12-07 13:14:23)
-! Version: 20261207131423
+! Checksum: 0rKo00LLc7NY/pRnihnNqg
+! Title: Ublock filter for Via(2026-12-08 12:43:18)
+! Version: 20261208124318
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-07 13:14:23
+! Last modified: 2026-12-08 12:43:18
 ! Human Count: 1.5w
-! Blocked Filters: 15698
+! Blocked Filters: 15701
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1334,7 +1334,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.9k (6940) <<<<<<
+! >>>>>> 域名规则 · 6.9k (6943) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1880,6 +1880,7 @@ voz.vn/b/image.gif?p=$image
 ||aram.zone/pageview
 ||arclk.net^
 ||arcticlobe.com^
+||ardance.org^
 ||arduinodroid.com^
 ||areallrea.com^
 ||arealrea.com^
@@ -6266,6 +6267,7 @@ voz.vn/b/image.gif?p=$image
 ||quizlookup.com^
 ||quiztoolbox.com^
 ||quota-whatsapp.com^
+||qzzfaxvnzi.com^
 ||r18hub.com/assets/vast/videos/*$xmlhttprequest,~third-party
 ||r2.dev/CAptcha-Verifications-
 ||r2.dev/INV-CHKCOPY-Remittance-Overpayment%20Refund
@@ -7730,6 +7732,7 @@ voz.vn/b/image.gif?p=$image
 ||vivid-whatsapp.com^
 ||vixii.co^
 ||vjkyw.vip^
+||vjopuvukfukqub.com^
 ||vkcs.cloud/owa.html^
 ||vladan.fr/*skin$image
 ||vlc.de^
