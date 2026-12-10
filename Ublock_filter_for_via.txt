@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: bEAICStkEZkrkB3T+mf3fQ
-! Title: Ublock filter for Via(2026-12-09 09:31:04)
-! Version: 20261209093104
+! Checksum: Zz/DKwlrtBM1qI0uzFd/5g
+! Title: Ublock filter for Via(2026-12-10 14:00:00)
+! Version: 20261210140000
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-09 09:31:04
+! Last modified: 2026-12-10 14:00:00
 ! Human Count: 1.5w
-! Blocked Filters: 15702
+! Blocked Filters: 15707
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1334,7 +1334,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.9k (6941) <<<<<<
+! >>>>>> 域名规则 · 6.9k (6943) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -3720,6 +3720,7 @@ voz.vn/b/image.gif?p=$image
 ||forum.ge/trash/ads_
 ||forwardrb.bid^
 ||foryouswk.jp^
+||fostergrantstore.com^
 ||foundinggulfsaturate.com^
 ||foxload.com^
 ||fp.msedge.net/conf/v*/asgw/fpconfig.min.json?monitorId=asgw$script
@@ -4394,6 +4395,7 @@ voz.vn/b/image.gif?p=$image
 ||iirrrrrrii.wixsite.com^
 ||ija.xwi.mybluehost.me^
 ||ik-v60jh3j.com^
+||ilforumdeibrutti.is/js/site-core.js
 ||ilyvo.com^
 ||im-excellent.com^
 ||imacdn.com/apics/*.gif
@@ -8278,7 +8280,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (4996) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (5000) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -8487,8 +8489,8 @@ aha-music.com##.home-leaderboard-reserve
 aii.sh###link-view > center
 aii.sh##[src^="https://i.imgur.com/"]
 aii.sh,clksz.com,fusevideo.net,lnbzi.com,oii.la,srnky.com,tpi.li,twing.live##a[href][target="_blank"]
+aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##*:not(html, body):has(button[style*="border"][style*="gradient"])
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##.td-post-template-default.td-container, .banner-inner
-aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##section:has(button[style*="border-radius"][style*="transition"])
 airdrieecho.com,brantfordexpositor.ca,calgaryherald.com,calgarysun.com,canoe.com,chathamdailynews.ca,chathamthisweek.com,clintonnewsrecord.com,cochranetimes.com,cochranetimespost.ca,coldlakesun.com,communitypress.ca,countymarket.ca,countyweeklynews.ca,devondispatch.ca,draytonvalleywesternreview.com,edmontonjournal.com,edmontonsun.com,elliotlakestandard.ca,fairviewpost.com,fortmcmurraytoday.com,fortsaskatchewanrecord.com,gananoquereporter.com,goderichsignalstar.com,greybrucethisweek.ca,hannaherald.com,intelligencer.ca,kenoraminerandnews.com,kincardinenews.com,kingstonthisweek.com,lakeshoreadvance.com,leaderpost.com,leducrep.com,lfpress.com,lucknowsentinel.com,mayerthorpefreelancer.com,melfortjournal.com,midnorthmonitor.com,mitchelladvocate.com,nantonnews.com,nationalpost.com,norfolkandtillsonburgnews.com,northernnews.ca,nugget.ca,ontariofarmer.com,ottawacitizen.com,ottawasun.com,owensoundsuntimes.com,parisstaronline.com,peacecountrysun.com,pembrokeobserver.com,pinchercreekecho.com,prrecordgazette.com,recorder.ca,sarniathisweek.com,saultstar.com,saultthisweek.com,seaforthhuronexpositor.com,sherwoodparknews.com,shorelinebeacon.com,simcoereformer.ca,sprucegroveexaminer.com,standard-freeholder.com,stonyplainreporter.com,stratfordbeaconherald.com,strathroyagedispatch.com,stthomastimesjournal.com,thebeaumontnews.ca,thechronicle-online.com,thecragandcanyon.ca,thegraphicleader.com,thelondoner.ca,thepost.on.ca,theprovince.com,thestarphoenix.com,thesudburystar.com,thewhig.com,timminspress.com,timminstimes.com,todaysfarmer.ca,trentonian.ca,vancouversun.com,vermilionstandard.com,vulcanadvocate.com,wallaceburgcourierpress.com,wetaskiwintimes.com,whitecourtstar.com,wiartonecho.com,windsorstar.com,winnipegsun.com,woodstocksentinelreview.com##.featured-video
 airlive.net##.custom-html-widget.textwidget > .adsbygoogle
 airlive.net##div[id^="airli-"] > .adsbygoogle
@@ -9155,8 +9157,8 @@ comichara.com,javhoho.com,movient.net,nekomeowmeow.com###text-6
 comidoc.net##div[style="text-align: center; margin-left: auto; margin-right: auto; min-height: 266px; max-width: 100vw;"]
 comidoc.net##div[style="text-align:center;margin-left:auto;margin-right:auto;min-height:266px;max-width:90vw"]
 comidoc.net,tricksplit.io##div:has(> .adsbygoogle)
+comix.li,comix.st,comix.to,comix.ws,robofight.io##.home-banner
 comix.to,mangafire.to,ymix.to##a[href][target="_blank"][style*="z-index: 99999"]
-comix.to,robofight.io##.home-banner
 comousarzararadio.blogspot.com###HTML10, #HTML9
 compucalitv.com##.botondescarga
 compucalitv.com,designmodo.com,hackstore.*,hitproversion.com,megawarez.org##.onp-sl-social-locker
@@ -10401,6 +10403,7 @@ iir.ai##form > a[href][target]
 iklandb.com##.black-overlay
 iklandb.com##.whitecontent
 ikuhentai.net##div[style="position: fixed; display: block; width: 100%; height: 100%; inset: 0px; background-color: rgba(0, 0, 0, 0); z-index: 300000;"]
+ilforumdeibrutti.is###sc-loading
 ilgeniodellostreaming.*##.alert-warning
 ilgeniodellostreaming.*##.opbtn.bnnr1
 ilgeniodellostreaming.*##.opbtn.bnnr2
@@ -11697,6 +11700,8 @@ pornxs.com##[data-ad-index-parent]
 pornxs.com##[id^="div_theAd"]
 pornzog.com###ntv_a
 pornzog.com##.video-ntv-list
+portable4pc.com###block-8
+portable4pc.com##.prefix-modal:has([href="#"])
 portail-assurance.ca##.eja-ad
 portalridice.cz##.bz-branding
 portevergladeswebcam.com###partnerad1div
@@ -12912,6 +12917,7 @@ vlr.gg###wrapper > .col-container > .col > div[class]:has(> a.botd-n)
 vlr.gg##a.botd-n
 vnexpress.net##.wrap-hd-adblock
 vnjpclub.com##.vnjp-ad-slot
+voembed.net###uix_99_1
 voirfilms.*##.lefermeur
 voirseries.*###playerOver
 voirseries.*##.report-pub
@@ -13606,7 +13612,7 @@ zshort.*###showContainer,.textfk
 ~www.wp.pl,wp.pl,pudelek.pl,kobietyhistorii.pl,przezwieki.pl,kobietypro.pl##[class]:has(> img[role="presentation"].absolute:first-child + div):has(> .h-0:empty + script:last-child)
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 2.1k (2119) <<<<<<
+! >>>>>> 放行白名单 · 2.1k (2118) <<<<<<
 #@##adContext
 #@##adContext:not(:empty)
 #@##adSpecial
@@ -14306,7 +14312,6 @@ zshort.*###showContainer,.textfk
 @@||datadome.co/|$domain=paypal.com
 @@||dcbbwymp1bhlf.cloudfront.net^$script,domain=uploadmall.com
 @@||dcode.fr^$xmlhttprequest,~third-party
-@@||dd.auspost.com.au/js/$xmlhttprequest,~third-party
 @@||ddzswov1e84sp.cloudfront.net^$script,domain=free-content.pro
 @@||de-config.sensic.net/sui-connector.js$script,domain=sportschau.de
 @@||decrypt.day^$xmlhttprequest,~third-party
