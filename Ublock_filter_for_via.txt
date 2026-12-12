@@ -1,17 +1,17 @@
 [Adblock Plus 2.0]
-! Checksum: 0LaIWgRvDz9+W7koImDKAw
-! Title: Ublock filter for Via(2026-12-11 15:51:23)
-! Version: 20261211155124
+! Checksum: EiSeXnRlg+2AtkwaX1Nlfg
+! Title: Ublock filter for Via(2026-12-12 15:56:22)
+! Version: 20261212155622
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-11 15:51:24
+! Last modified: 2026-12-12 15:56:22
 ! Human Count: 1.5w
-! Blocked Filters: 15568
+! Blocked Filters: 15574
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
 
 
-! >>>>>> 通配符规则 · 1.3k (1320) <<<<<<
+! >>>>>> 通配符规则 · 1.3k (1321) <<<<<<
 $script,domain=zdnet.fr,third-party
 $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.com
 &adspot_id=*&cost=0.
@@ -272,6 +272,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 .com/1?z=$script,third-party
 .com/2?z=$script,third-party
 .com/?news&s|
+.com/_default~widgets/$script,third-party,domain=nicovideo.jp
 .com/add.php^$xmlhttprequest,third-party
 .com/af?o=
 .com/afu.php?zoneid=
@@ -1334,7 +1335,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.8k (6800) <<<<<<
+! >>>>>> 域名规则 · 6.8k (6804) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1786,6 +1787,7 @@ voz.vn/b/image.gif?p=$image
 ||api.baomoi.com/a465/
 ||api.bilibili.com/x/internal/gaia-gateway/ExClimbWuzhi$xmlhttprequest,~third-party
 ||api.bilibili.com/x/web-frontend/data/collector^
+||api.browser.lol/v7/client/logs
 ||api.busuu.com/ads/
 ||api.cryptorank.io/v0/banners^
 ||api.flipkart.com/4/data/collector/business
@@ -2906,6 +2908,7 @@ voz.vn/b/image.gif?p=$image
 ||cra-ttine.site^
 ||cra-ttine.tech^
 ||crackdo.online^
+||cracked-games.org/js/rt.js
 ||crackingpatching.com^
 ||cracksway.com^
 ||cractica.xyz^
@@ -3288,6 +3291,7 @@ voz.vn/b/image.gif?p=$image
 ||e-stata.ru/track/1/
 ||e-tax-nta.web.app^
 ||e-zpass.com-
+||e.browser.lol^
 ||e.revenue.cat^
 ||e261.net^
 ||e621.bet^
@@ -5482,6 +5486,7 @@ voz.vn/b/image.gif?p=$image
 ||npaw1.rtl.fr^
 ||nqxweb-whatsapp.com^
 ||nsfwr34.com/ad_schedule/
+||nsouciwheres.org^
 ||ntc69oia.com^
 ||ntischoolpune.org/*.php?
 ||ntv.io^$third-party,domain=~teslarati.com
@@ -8137,7 +8142,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5004) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (5006) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -8561,7 +8566,7 @@ auto-swiat.pl,businessinsider.com.pl,fakt.pl,forbes.pl,jakdojade.pl,komputerswia
 auto.am##.azd-top
 auto.am##.bncont
 auto.am##.toggle-adv-search
-autoembed.app,vidbox.dev,vidbox.vc##section[aria-label="Sponsored content"]
+autoembed.app,vidbox.ac,vidbox.dev,vidbox.vc##section[aria-label="Sponsored content"]
 autofaucet.dutchycorp.space##.show-on-medium
 autofaucet.dutchycorp.space,pcgamestorrents.com##[href*="banner"]
 autokult.pl,komorkomania.pl,fotoblogia.pl,kafeteria.pl,smaczneblogi.pl##div[class]:has(> div[class]:empty + img[src^="https://i.wpimg.pl/"])
@@ -11565,6 +11570,8 @@ portable4pc.com##.prefix-modal:has([href="#"])
 portail-assurance.ca##.eja-ad
 portalridice.cz##.bz-branding
 portevergladeswebcam.com###partnerad1div
+portwatch-vi.xyz##.hero-copy > div:has(> div > a[rel~="sponsored"])
+portwatch-vi.xyz##main > section.wrap.section:not([id]):has(a[rel~="sponsored"])
 positive-feedback.com##.ad-row-horizontal
 positive-feedback.com##.archive_ad_block
 positive-feedback.com##.banner-right
@@ -12692,8 +12699,8 @@ vibehubs.com##.code-block-4.code-block > [href]
 vibehubs.com##[href^="https://www.star-clicks.com/"]
 vid4up.*###aoverlay
 vidara.so,vidara.to,vidavra.com##div.max-w-3xl.mx-auto > div.relative.mb-5.rounded-xl.p-7.text-center
-vidbox.dev,vidbox.vc##.dark\:bg-black.pt-20.bg-white.w-full.z-10.relative > .lg\:px-8.md\:px-6.px-4.max-w-\[1440px\].mx-auto:has(#ad-container)
-vidbox.dev,vidbox.vc##button[aria-label="Continue to player"]
+vidbox.dev,vidbox.vc,vidbox.ac##.dark\:bg-black.pt-20.bg-white.w-full.z-10.relative > .lg\:px-8.md\:px-6.px-4.max-w-\[1440px\].mx-auto:has(#ad-container)
+vidbox.dev,vidbox.vc,vidbox.ac##button[aria-label="Continue to player"]
 vidcloud.*###overlay-center
 vide-greniers.org###mnfDetail_adSenseHead
 videonode.de##body > a[target="_blank"]
@@ -13473,7 +13480,7 @@ zshort.*###showContainer,.textfk
 ~www.wp.pl,wp.pl,pudelek.pl,kobietyhistorii.pl,przezwieki.pl,kobietypro.pl##[class]:has(> img[role="presentation"].absolute:first-child + div):has(> .h-0:empty + script:last-child)
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 2.1k (2118) <<<<<<
+! >>>>>> 放行白名单 · 2.1k (2117) <<<<<<
 #@##adContext
 #@##adContext:not(:empty)
 #@##adSpecial
@@ -15485,7 +15492,6 @@ mail.google.com#@#div[aria-label="Ads"]
 majorgeeks.com#@#.navigation-light
 majorgeeks.com#@#[style]:has([href*="&utm_source"])
 meijer.com#@#.product-grid__product:has(.product-tile__sponsored)
-momon-ga.com#@#.pop--excl:has(div[id*="_ad"])
 money.pl#@##app > div[class^="sc-"] > div[class]:not([class*=" "]):has(:scope > div[class*=" "]:only-child > img[src^="https://v.wpimg.pl/"][src$="=="][alt])
 msn.com#@#.intra-article-module
 musmus.main.jp,streetinsider.com#@##ad_space:not([style^="position: absolute; left: -5000px"])
