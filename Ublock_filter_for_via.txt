@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: wml+7wL5VZEvpp7UPeyjBg
-! Title: Ublock filter for Via(2026-12-15 20:18:39)
-! Version: 20261215201839
+! Checksum: 05l072WODGDRWVMB6qvuYQ
+! Title: Ublock filter for Via(2026-12-16 15:33:50)
+! Version: 20261216153350
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-15 20:18:39
+! Last modified: 2026-12-16 15:33:50
 ! Human Count: 1.5w
-! Blocked Filters: 15596
+! Blocked Filters: 15597
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -8145,7 +8145,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5016) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (5018) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -12105,8 +12105,9 @@ sms24.*##.ado-header
 sms24.*##body > div[style^="position: fixed; z-index: 1000"]
 snapinsta.to###dlModal
 so1.asia##.pietimer
-socialxup.com##a:has([data-track])
-socialxup.com##div[role="complementary"] > div > div > div:not([class="flex items-center gap-2.5 rounded-lg p-2 hover:bg-gray-50 transition-colors"])
+socialxup.com##[data-track] a
+socialxup.com##div[role="complementary"] > div > div > div:not(:has(> a))
+socialxup.com##p:has(a[href*="xdepot.link"])
 socigames.com##.socig-target
 socks24.org##[href^="http://www.linkev.com/"]
 sofaflix.icu##[aria-label*="Quảng cáo"]
@@ -12198,6 +12199,7 @@ sreality.cz##div[data-e2e="banner.projektu-container"]
 sreality.cz##div[data-e2e="detail.banner.projektu-container"]
 sreality.cz##div[data-e2e="leaderboard-container"]
 sreality.cz##div[data-e2e="middle-container"]
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body > :not(iframe)[style*="z-index: calc("]
 srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##iframe:is([aria-label="Notice"], [style*="2147483647"])
 stagatv.com##.ad-banner
 startpage.com###main > div[data-bvs][data-identifier]
@@ -13492,7 +13494,7 @@ zshort.*###showContainer,.textfk
 ~www.wp.pl,wp.pl,pudelek.pl,kobietyhistorii.pl,przezwieki.pl,kobietypro.pl##[class]:has(> img[role="presentation"].absolute:first-child + div):has(> .h-0:empty + script:last-child)
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 2.1k (2127) <<<<<<
+! >>>>>> 放行白名单 · 2.1k (2126) <<<<<<
 #@##adContext
 #@##adContext:not(:empty)
 #@##adSpecial
@@ -15584,7 +15586,6 @@ sports.yahoo.com#@#.H\(400px\).Pos\(r\)
 spotifydown.com#@#.semi-transparent
 stamfordmercury.co.uk#@#.MPU
 strikeout.im#@#.Ad-Container:not(.adsbygoogle)
-sulpanaro.net#@#div[class^="sulpa-"]
 tamin.ir#@#.ads2
 techradar.com#@#a[href^="https://amazon."][href*="tag="]
 thequint.com#@#._4xQrn
