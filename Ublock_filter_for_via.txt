@@ -1,17 +1,17 @@
 [Adblock Plus 2.0]
-! Checksum: wQmWO0zL50eDFDVaJj5YrA
-! Title: Ublock filter for Via(2026-12-20 10:51:38)
-! Version: 20261220105138
+! Checksum: CIUZpoc9hu6XAzMHRIsxsg
+! Title: Ublock filter for Via(2026-12-21 03:41:42)
+! Version: 20261221034142
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-20 10:51:38
+! Last modified: 2026-12-21 03:41:42
 ! Human Count: 1.5w
-! Blocked Filters: 15618
+! Blocked Filters: 15622
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
 
 
-! >>>>>> 通配符规则 · 1.3k (1322) <<<<<<
+! >>>>>> 通配符规则 · 1.3k (1323) <<<<<<
 $script,domain=zdnet.fr,third-party
 $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.com
 &adspot_id=*&cost=0.
@@ -746,6 +746,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /files/news/image$image,domain=tourbobit.com|tourbobit.net|turbobeet.net|turbobi.pw|turbobif.com|turbobit.net|turbobita.net|turbobits.cc
 /final-step-to-continue.html^
 /firebase-analytics.js$script,domain=zefoy.com
+/flags/?v=*&compression=
 /flr.js$domain=8boobs.com|angelgals.com|babesexy.com|babesinporn.com|fooxybabes.com|hotbabeswanted.com|hotstunners.com|mainbabes.com|nakedbabes.club|nakedgirlsroom.com|nudebabes.sexy|pleasuregirl.net|rabbitsfun.com|sexybabes.club|sexybabesart.com|silkengirl.*|wantedbabes.com
 /fox/plugins/aoa/js/aoa-functions.js^
 /fp-interstitial.js
@@ -1336,7 +1337,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.8k (6817) <<<<<<
+! >>>>>> 域名规则 · 6.8k (6820) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1969,6 +1970,7 @@ voz.vn/b/image.gif?p=$image
 ||auth--sso-trust.webflow.io^
 ||auth-code-verif.beer^
 ||auth.av1core.de5.net/health$xmlhttprequest
+||auth.freecode.sh/api/auth/freecode/analytics/
 ||authapi-whatsapp.com^
 ||authcdn-whatsapp.com^
 ||authnode-whatsapp.com^
@@ -4330,6 +4332,7 @@ voz.vn/b/image.gif?p=$image
 ||iirrrrrrii.wixsite.com^
 ||ija.xwi.mybluehost.me^
 ||ik-v60jh3j.com^
+||ilforumdeibrutti.is/js/fdb-ui.js
 ||ilforumdeibrutti.is/js/site-core.js
 ||ilyvo.com^
 ||im-excellent.com^
@@ -5265,6 +5268,7 @@ voz.vn/b/image.gif?p=$image
 ||my.optikservers.com/assets/AdsenseInit.$script,~third-party
 ||my7love.xyz^
 ||myanalytic.net^$third-party
+||myandroid.org/newjs/afi.js
 ||myanimelist.net/ux/
 ||myapiplay.top^$script
 ||mybach.xyz^
@@ -10342,9 +10346,9 @@ interactivemap.app###streamers
 interactivemap.app##.footer
 intercelestial.com##a[target="_blank"][style*="position"][rel]
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##* > style:first-child + template + style + div[style*="position"]
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body > :not([id]):not([class]):has(> style:first-child)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html *:not(iframe)[class]:not([id])[style*="z-index:"][style*="position:"]:not(:has(iframe))
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html :is(dialog, [popover], object, embed)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html :not(:defined)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > :not(head):not(body)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html iframe:not([src^="https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/"][sandbox][style="border: medium; overflow: hidden; width: 300px; height: 65px; max-width: 100%;"]:not([srcdoc], [referrerpolicy]), [src^="https://newassets.hcaptcha.com/captcha/v"][title]:not([srcdoc], [referrerpolicy]))
 internetretailing.com.au##.textwidget:has(> div > div[id^="IRN_Homepage_300x250"])
