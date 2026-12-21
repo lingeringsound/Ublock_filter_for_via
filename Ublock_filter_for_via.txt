@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: X1H1hUiyfUdTVXvYojZG0w
-! Title: Ublock filter for Via(2026-12-21 11:08:44)
-! Version: 20261221110844
+! Checksum: fIRwSxum/osUdzAJm1Jt0A
+! Title: Ublock filter for Via(2026-12-22 06:46:56)
+! Version: 20261222064656
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-21 11:08:44
+! Last modified: 2026-12-22 06:46:56
 ! Human Count: 1.5w
-! Blocked Filters: 15622
+! Blocked Filters: 15625
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1337,7 +1337,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.8k (6820) <<<<<<
+! >>>>>> 域名规则 · 6.8k (6823) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1564,6 +1564,7 @@ voz.vn/b/image.gif?p=$image
 ||advertising.civitai.com^$xmlhttprequest
 ||advertising.com^$third-party
 ||advidates.com^
+||adwell.app/sdk.js
 ||adxcel.com^
 ||aeru.tv^
 ||aeru365.jp^
@@ -2956,6 +2957,7 @@ voz.vn/b/image.gif?p=$image
 ||cskhtructuyen-
 ||csrf-whatsapp.com^
 ||css-load.com^$~stylesheet,domain=dogdrip.net
+||csst.at/assets/local/v*/banners/
 ||cta-service-cms*.hubspot.com/web-interactives/public/v1/embed/combinedConfigs
 ||ctrl.blog/ac/rba$subdocument,~third-party
 ||cumshots.com^
@@ -3856,7 +3858,6 @@ voz.vn/b/image.gif?p=$image
 ||gitconnect-online.web.app^
 ||github.com/_private/browser/errors
 ||github.com/linarweloper/Blumfarmbot^
-||github.io/*/before.js
 ||github.io/*/fullscreen.js
 ||github.io/*/js/esc.js
 ||github.io/*/js/flscn.js
@@ -5607,6 +5608,7 @@ voz.vn/b/image.gif?p=$image
 ||onlyfreelesbianporn.com^
 ||onlygatas.com^$subdocument,third-party
 ||onlyhotdgirl.com^
+||onlymilfporn.com/static/js/breakingbad.js
 ||onvid.*/sw.js$script
 ||oolontya.com^
 ||oortech.com/loginfromSignIn.pdf-shtml^
@@ -6631,6 +6633,7 @@ voz.vn/b/image.gif?p=$image
 ||simpleswap.to^
 ||simpletraffic.co^$third-party
 ||simplswap.org^
+||simpmusic.org/api/adblock-rules
 ||simptown.su/api/juice/all
 ||sinder8.com^
 ||singles50.jp^
@@ -9115,7 +9118,7 @@ curseforge.com##:is(.project-description,div.project-detail__content) p > img[al
 curvyfemales.com##.im-show
 cutearn.net##[src^="https://i.ibb.co/"]
 cutearn.net##section.short
-cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##.steps-to-earn, .flex.share-icons-container, .register-banner, fieldset, .partners-container, .actions, .earning-steps, article:has(p), footer, header
+cuttty.com,exeygo.com##.steps-to-earn, .flex.share-icons-container, .register-banner, fieldset, .partners-container, .actions, .earning-steps, article:has(p), footer, header
 cybar.to##.hbu-banner,.ad-button-container
 cyberdefensemagazine.com###bsaIframe
 cyberdefensemagazine.com##[href^="https://www.coresecurity.com/"]
@@ -12671,8 +12674,8 @@ unsplash.com##div[data-test="SearchInFeedAd-AffiliateFallback-Container"]
 unsplash.com##div[data-test^="masonry-grid"] > div[style^="--row"] > div:not([itemprop="image"])
 uol.com.br##.bg-banner
 up-4ever.net##.u4dl-spotcol.u4dl-choice
-upfilesgo.com,upfiles.app,upfiles-urls.com##.content:has(h2)
-upfilesgo.com,upfiles.app,upfiles-urls.com##fieldset, .faqs, footer, .features
+upfilesgo.com,upfiles-urls.com##.content:has(h2)
+upfilesgo.com,upfiles-urls.com##fieldset, .faqs, footer, .features
 uploadao.com.dl0-ad-row
 uploadhub.*##[src^="https://blogger.googleusercontent.com/"]
 uploadraja.com##a[href^="https://so-gr3at3.com/"]
@@ -15274,7 +15277,7 @@ zshort.*###showContainer,.textfk
 @@||veekyforums.com/js/adcash.js$xmlhttprequest,~third-party
 @@||venatusmedia-d.openx.net/w/1.0/arj$xmlhttprequest,domain=aternos.org
 @@||vendorlist.consensu.org/vendorlist.json$xmlhttprequest,domain=tf1.fr
-@@||vhit.io/scripts/vhit.js$script,domain=cutlink.net|cutnet.net|cuttty.com|exe-urls.com|exeygo.com|exnion.com|upfiles-urls.com|upfiles.app|upfilesgo.com
+@@||vhit.io/scripts/vhit.js$script,domain=cuttty.com|exeygo.com|upfiles-urls.com|upfilesgo.com
 @@||viafoura.*^$script,domain=20minutes.fr
 @@||viafoura.co^$domain=masslive.com
 @@||vice.com/*/AdobeAnalyticsSDK$script,~third-party
@@ -15554,10 +15557,10 @@ nijie.info/ad_log.php#@#._banner_view
 nybooks.com#@#.top-ad-wrapper
 nypost.com,pagesix.com#@#.recirc
 offmoto.com#@#.reklama:not(.ads)
+onlymilfporn.com,outletarredamento.it#@#.ad-link:not(.adsbox)
 open.fm,pudelek.pl#@#style + div[class]
 orange.fr#@##o_carrepub
 order-order.com#@#.tag-sponsored
-outletarredamento.it#@#.ad-link:not(.adsbox)
 pcgamer.com#@#.hawk-widget
 pcwelt.de#@#a[href^="https://pvn.mediamarkt.de/"]
 pcwelt.de#@#a[href^="https://pvn.saturn.de/"]
