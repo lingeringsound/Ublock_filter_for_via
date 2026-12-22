@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: fIRwSxum/osUdzAJm1Jt0A
-! Title: Ublock filter for Via(2026-12-22 06:46:56)
-! Version: 20261222064656
+! Checksum: 1e/LeZmbR7LHyyD7n2JC0g
+! Title: Ublock filter for Via(2026-12-22 12:52:55)
+! Version: 20261222125255
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-22 06:46:56
+! Last modified: 2026-12-22 12:52:55
 ! Human Count: 1.5w
 ! Blocked Filters: 15625
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
