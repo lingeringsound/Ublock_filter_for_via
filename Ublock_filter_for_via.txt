@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: 1e/LeZmbR7LHyyD7n2JC0g
-! Title: Ublock filter for Via(2026-12-22 12:52:55)
-! Version: 20261222125255
+! Checksum: GCZTdanMcPg/PSK/QkXYhQ
+! Title: Ublock filter for Via(2026-12-22 23:42:02)
+! Version: 20261222234202
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-22 12:52:55
+! Last modified: 2026-12-22 23:42:02
 ! Human Count: 1.5w
-! Blocked Filters: 15625
+! Blocked Filters: 15627
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1337,7 +1337,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.8k (6823) <<<<<<
+! >>>>>> 域名规则 · 6.8k (6825) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -4480,6 +4480,7 @@ voz.vn/b/image.gif?p=$image
 ||javfindx.com/sw.js
 ||javhd.com/*/300x250.html?
 ||javhd.icu/ads/
+||javideo.net/*.php|$script
 ||javmenu.com/api/v1/get_rendered_ads^
 ||javopen.co/wp-content/uploads/2020/05/brave.png
 ||javrave.club/ads/
@@ -5618,6 +5619,7 @@ voz.vn/b/image.gif?p=$image
 ||openai-backup.one^
 ||openlive.chat^
 ||openoffice.de^
+||openorder.pro^
 ||openwebmp.com^
 ||opera.com/de/partner/chipde?utm_source=chipde
 ||opgg.beer^
@@ -9103,7 +9105,7 @@ cryptowin.io##.hidden-xs
 cryptowin.io##.panel-body > p[style=" color:#818181; background-color: #fffdc4; text-align: center; font-size: 14px; border-radius: 2px; width: 320px; max-width: 100%; margin: auto; margin-top: 15px; "]
 csrevo.com,escapegames24.com###HTML3
 csst.at##a[href^="https:"] > [alt*="banner"]
-csst.at,leakgallery.com##a[rel~="sponsored"]
+csst.at,emailnator.com,leakgallery.com##a[rel~="sponsored"]
 cstalking.tv##.blockhead
 ctrl.blog##.boxa
 cuevana8.com##.advpl
