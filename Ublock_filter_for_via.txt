@@ -1,17 +1,17 @@
 [Adblock Plus 2.0]
-! Checksum: GCZTdanMcPg/PSK/QkXYhQ
-! Title: Ublock filter for Via(2026-12-22 23:42:02)
-! Version: 20261222234202
+! Checksum: YpzVrPVoAT7dfqPQtHBmnA
+! Title: Ublock filter for Via(2026-12-23 05:10:23)
+! Version: 20261223051023
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-22 23:42:02
+! Last modified: 2026-12-23 05:10:23
 ! Human Count: 1.5w
-! Blocked Filters: 15627
+! Blocked Filters: 15629
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
 
 
-! >>>>>> 通配符规则 · 1.3k (1323) <<<<<<
+! >>>>>> 通配符规则 · 1.3k (1322) <<<<<<
 $script,domain=zdnet.fr,third-party
 $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.com
 &adspot_id=*&cost=0.
@@ -746,7 +746,6 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /files/news/image$image,domain=tourbobit.com|tourbobit.net|turbobeet.net|turbobi.pw|turbobif.com|turbobit.net|turbobita.net|turbobits.cc
 /final-step-to-continue.html^
 /firebase-analytics.js$script,domain=zefoy.com
-/flags/?v=*&compression=
 /flr.js$domain=8boobs.com|angelgals.com|babesexy.com|babesinporn.com|fooxybabes.com|hotbabeswanted.com|hotstunners.com|mainbabes.com|nakedbabes.club|nakedgirlsroom.com|nudebabes.sexy|pleasuregirl.net|rabbitsfun.com|sexybabes.club|sexybabesart.com|silkengirl.*|wantedbabes.com
 /fox/plugins/aoa/js/aoa-functions.js^
 /fp-interstitial.js
@@ -1337,7 +1336,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.8k (6825) <<<<<<
+! >>>>>> 域名规则 · 6.8k (6827) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -2135,6 +2134,7 @@ voz.vn/b/image.gif?p=$image
 ||bilbocine.com^
 ||bilet.com/gtmcf/
 ||bing.com/api/*/mediation/clientauction
+||bing.com/web/xlsc.aspx
 ||bingkasprogram-*.xdbng.com^
 ||binhchoncuocthivetranhsinhvien2024.weebly.com^
 ||binomo.com/en/promo/*
@@ -6171,6 +6171,7 @@ voz.vn/b/image.gif?p=$image
 ||quiztoolbox.com^
 ||quota-whatsapp.com^
 ||qzzfaxvnzi.com^
+||r.freecode.sh^
 ||r18hub.com/assets/vast/videos/*$xmlhttprequest,~third-party
 ||r2.dev/CAptcha-Verifications-
 ||r2.dev/INV-CHKCOPY-Remittance-Overpayment%20Refund
@@ -8165,7 +8166,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5026) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (5027) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -8744,7 +8745,7 @@ bigwank.com###mobile_pop
 bigwarp.*###blk1
 bikemania.org##[id^="blocker-modal-"]
 bild.de##aside[data-type="ad"]
-bing.com##.b_adTop + li[style="display: inline-block;"][data-bm]
+bing.com##.b_adTop + li[data-bm]
 bing.com##.b_algo:has(.rms_img[src*="/th?id=OADD2."][src$="21.2"])
 bing.com##.b_algo:has(.rms_img[src*="=AdsPlus"])
 bing.com##.b_ans:has([class^="xm_"][class*="_ansCont"])
@@ -10350,6 +10351,7 @@ insider.com##.in-post-sticky:has(> .ad-wrapper)
 interactivemap.app###streamers
 interactivemap.app##.footer
 intercelestial.com##a[target="_blank"][style*="position"][rel]
+intercelestial.com##body > #soledad_wrapper > .penci-header-wrap > center[class] > :is(h4, button, br), body > #soledad_wrapper > center > form#xxc[method]:has(> input[name="ll_ct"] + input[name="ll_pop"]), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > center > :is(button, h4), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > div[id^="attachment_"] > center > button:others
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##* > style:first-child + template + style + div[style*="position"]
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html *:not(iframe)[class]:not([id])[style*="z-index:"][style*="position:"]:not(:has(iframe))
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html :is(dialog, [popover], object, embed)
