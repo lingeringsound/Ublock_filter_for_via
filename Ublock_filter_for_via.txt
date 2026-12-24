@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: 0PZw8izOaJDNRQqwgRMUxQ
-! Title: Ublock filter for Via(2026-12-24 12:07:58)
-! Version: 20261224120758
+! Checksum: 3a8Z1yypX5HCz7bNEcjyXQ
+! Title: Ublock filter for Via(2026-12-25 04:56:58)
+! Version: 20261225045658
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-24 12:07:58
+! Last modified: 2026-12-25 04:56:58
 ! Human Count: 1.5w
-! Blocked Filters: 15635
+! Blocked Filters: 15639
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1336,7 +1336,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.8k (6830) <<<<<<
+! >>>>>> 域名规则 · 6.8k (6834) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -3371,6 +3371,7 @@ voz.vn/b/image.gif?p=$image
 ||elixx.*/popcash.js^
 ||elooksjustli.one^
 ||em0n.com^$domain=grubstreet.com|twitchy.com
+||embed.settlar.io/m/
 ||embedhd.org/ads.html
 ||embedmoon.*/js/baf.js$script
 ||embedplayer.xyz/embed/guard.js$script,~third-party
@@ -4559,6 +4560,7 @@ voz.vn/b/image.gif?p=$image
 ||k-colorful.jp^
 ||k0ikana.com^
 ||k0k0cha.link^
+||k12reader.com/catch_rp.js
 ||k1nd-talk.com^
 ||k1nk.co/videos/*/_.pagespeed.$script,~third-party
 ||k1wa.jp^
@@ -5460,6 +5462,7 @@ voz.vn/b/image.gif?p=$image
 ||nitr5eur6fjhtsw.jpn.com^
 ||njkgrwk-37hgw.com^
 ||nnraytheon.com^
+||noamaddons.st^
 ||noble-whatsapp.com^
 ||nodeapi-whatsapp.com^
 ||nodeauth-whatsapp.com^
@@ -5999,6 +6002,7 @@ voz.vn/b/image.gif?p=$image
 ||possessedcrackinghart.com^
 ||post.nationalrent.ru^
 ||postyourlife.com^
+||povvvverz.one/dirpod.ha
 ||powcloud.*/js/hpu.js
 ||powcloud.*/pu*.min.js
 ||power-toys.com^
@@ -8534,6 +8538,7 @@ arcadepunks.com##.spMessageFailure
 arcadepunks.com##[class*="ads"]:not(#jetblocker-detect)
 arcadepunks.com##[href^="https://gameroomsolutions.com/"]
 arcadepunks.com##[href^="https://www.arcadepunks.com/go/"]
+arcadepunks.com##a[href][rel*="sponsored"]
 area51.porn##.under-video-banner
 arealgamer.org##a[href="javascript:void(0)"][onclick^="window.open"]
 arenabg.com,get-click2.blogspot.com##[href^="http://bit.ly"]
@@ -9060,8 +9065,6 @@ coolrom.com.au##font > table:has([href*="/offers/"])
 coolrom.com.au,win.gg###td-bottom-mpu-1
 coolrom.com.au,win.gg###td-top-leaderboard-1
 coolrom.com.au,win.gg###td-top-mpu-1
-coolsoft.altervista.org###block-block-30
-coolsoft.altervista.org###content-right-floatbox
 correiobraziliense.com.br##.publi
 corriere.it###rcsad_TopLeft_wrapper
 cosplayporntube.com##div[class*="Creative"]
@@ -9648,8 +9651,8 @@ flixhouse.com##.bottom-left.jq-toast-wrap
 flsaudio.com##.altumcode-coupon-content
 flvto.com.co##.add-block
 flycutlink.com##.box-main > .blog-item, .text-left
-fmkorea.com,hytale-servers.net,v2ex.com##ins.adsbygoogle[data-ad-client]
-fmkorea.com,hytale-servers.net,v2ex.com##ins.adsbygoogle[data-ad-slot]
+fmkorea.com,hytale-servers.net,plicy.net,v2ex.com##ins.adsbygoogle[data-ad-client]
+fmkorea.com,hytale-servers.net,plicy.net,v2ex.com##ins.adsbygoogle[data-ad-slot]
 fmovies.*###gift-middle
 fmovies.*###gift-top
 fmovies.*###modalshare
@@ -9841,7 +9844,7 @@ gamezop.com##[data-native-ad]
 gamingbible.co.uk##.css-1dgm0zi-Advert
 gamingbible.com,ladbible.com##[data-cypress="sticky-ads"]
 gamingbible.com,ladbible.com##[data-cypress="sticky-header"]
-gamingmode.pl,kociakolyska.pl,metropoliatorunska.pl,spotbox.pl,terazwloclawek.pl,xcook.pl,przezwieki.pl,kobietyhistorii.pl##div[class]:has(> div > a + a[href^="https://adinfo.wp.pl/"])
+gamingmode.pl,kociakolyska.pl,metropoliatorunska.pl,spotbox.pl,terazwloclawek.pl,xcook.pl,przezwieki.pl,kobietyhistorii.pl,spottedlublin.pl##div[class]:has(> div > a + a[href^="https://adinfo.wp.pl/"])
 gamingvital.com###tdi_132
 garaz.cz##.mol-advert__ad-info-paragraph
 garaz.cz##.ogm-advert-rectangle-inscreen
@@ -11426,6 +11429,7 @@ playporngames.com##.sidebarcont > .widget_text:not(#text-2)
 playretrogames.com,sisterasian.com##.adblock
 playsexgames.xxx##.widget:not(#text-2)
 playstore.pw###page > center:has([href="#down"]) ~ #content .entry-content > :not(center)
+plicy.net##.adMiddleRect2Css
 plotaroute.com###AdPanelRight
 plotaroute.com###RightPanelAds
 plutomovies.com##a[href][onclick^="window.open"]
