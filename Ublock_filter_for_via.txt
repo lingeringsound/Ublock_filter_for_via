@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: zn826Mv+muo/b4vAnFH+ZA
-! Title: Ublock filter for Via(2026-12-24 04:58:25)
-! Version: 20261224045825
+! Checksum: 0PZw8izOaJDNRQqwgRMUxQ
+! Title: Ublock filter for Via(2026-12-24 12:07:58)
+! Version: 20261224120758
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-24 04:58:25
+! Last modified: 2026-12-24 12:07:58
 ! Human Count: 1.5w
-! Blocked Filters: 15634
+! Blocked Filters: 15635
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1336,7 +1336,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.8k (6829) <<<<<<
+! >>>>>> 域名规则 · 6.8k (6830) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -3064,6 +3064,7 @@ voz.vn/b/image.gif?p=$image
 ||dbloader.leboncoin.info^
 ||dbs.applerewardsstore.com^
 ||dc.tensgpt.com^
+||dcbbwymp1bhlf.cloudfront.net^
 ||dclsrv.com^
 ||dcrtb-pixel.com^
 ||dcs-mcdn.mp.lura.live/prod/*$xmlhttprequest,third-party
