@@ -1,17 +1,17 @@
 [Adblock Plus 2.0]
-! Checksum: seEUeeYx3OBsov256ph/4Q
-! Title: Ublock filter for Via(2026-12-25 11:53:31)
-! Version: 20261225115331
+! Checksum: 89+EWCYW7WaIoWzDfod+hg
+! Title: Ublock filter for Via(2026-12-26 04:59:54)
+! Version: 20261226045954
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-25 11:53:31
+! Last modified: 2026-12-26 04:59:54
 ! Human Count: 1.5w
-! Blocked Filters: 15639
+! Blocked Filters: 15649
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
 
 
-! >>>>>> 通配符规则 · 1.3k (1322) <<<<<<
+! >>>>>> 通配符规则 · 1.3k (1321) <<<<<<
 $script,domain=zdnet.fr,third-party
 $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.com
 &adspot_id=*&cost=0.
@@ -30,7 +30,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 &tb=redirect&allb=redirect&ob=redirect&href=
 &vast=$xmlhttprequest,domain=homemoviestube.com
 &zoneid=*&rb=$xmlhttprequest,third-party
-*$domain=googleads.g.doubleclick.net|promo-visits.site|sextgem.com|shorterall.com
+*$domain=googleads.g.doubleclick.net|intercelestial.com|pahe.plus|promo-visits.site|sextgem.com|shorterall.com
 *$image,third-party,domain=fc-lc.com|up-4ever.net
 *$image,~third-party,domain=biovetro.net|dailyjobposting.xyz|digiztechno.com|financefernly.com|growgritly.com|guidetechly.com|jobnoid.net|napmap.net|shrtslug.biz|stfly.me|stly.link|technons.com|tournguide.com|yrtourguide.com
 *$script,domain=c.newsnow.co.uk|c.newsnow.com
@@ -1034,7 +1034,6 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /script/ncsu.js$third-party
 /script/ndsu.js$third-party
 /script/su.js$script,third-party
-/scripts/delayed.js|$script,~third-party,domain=~lilly.com
 /scripts/monetag-special.js
 /security-challenge-captcha.html^
 /sendy.clyp.it/t/*$image
@@ -1336,7 +1335,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.8k (6834) <<<<<<
+! >>>>>> 域名规则 · 6.8k (6841) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -3463,6 +3462,9 @@ voz.vn/b/image.gif?p=$image
 ||exodus-wallets.io^
 ||exodus.com.ag^
 ||exoduwallet.io^
+||exopanda.com/js/ads.js
+||exopanda.com/js/antiadblock.js
+||exopanda.com/js/telemetry.js
 ||experience.tinypass.com/xbuilder/experience/execute$xmlhttprequest,domain=fastcompany.com
 ||exploitenterprise.com^
 ||exponea.com^$third-party
@@ -4191,6 +4193,7 @@ voz.vn/b/image.gif?p=$image
 ||hostly-whatsapp.com^
 ||hostpush-whatsapp.com^
 ||hostt.link^
+||hostwaves.com^
 ||hotabis.com/*/ads$image
 ||hotdeals360.com^$third-party
 ||hotdebrid.com^
@@ -4586,6 +4589,7 @@ voz.vn/b/image.gif?p=$image
 ||karistudio.com/wp-content/plugins/wp-statistics/assets/js/tracker.js^
 ||karistudio.com/wp-content/themes/blogarise-child/check2.js
 ||kas6mjgmxhn5.com^
+||kastropolites.com^
 ||kataprius.com^
 ||katerionews.com/hot-news/addon.php$subdocument
 ||katestube.com/js/g-ads.js
@@ -7160,6 +7164,7 @@ voz.vn/b/image.gif?p=$image
 ||testra*-covid.weebly.com^
 ||testsieger.de/native-retail-media/pdp/brand-banner/
 ||testsieger.de/native-retail-media/pdp/brand-showcase/
+||tetra-cube.com/bundle/dgxlu/
 ||textmatchcut.app/ad-gate.js
 ||texto.click^$third-party
 ||tfjg-rjgu-eeti-zjti-ordg-rfgj.netlify.app^
@@ -7612,6 +7617,7 @@ voz.vn/b/image.gif?p=$image
 ||view.mngusr.com^$domain=chapmanganato.to|manganato.com
 ||viewer-howdy.com^
 ||viiukuhe.com^
+||villagernewsmod.net^
 ||villasmbuva.co.mz^
 ||vinaurl.*/*png
 ||vincomplaza.*.top^
@@ -8173,7 +8179,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5030) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (5033) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -8403,6 +8409,7 @@ allmusic.com,katestube.com,tubsexer.*##.advertising
 allporncomic.com##[href^="https://s.zlink0.com/"], [href^="https://s.zline0.com/"]
 allporncomic.com,barstoolsports.com,chip.de,eurosport.*,familyhandyman.com,hardwarezone.com.sg,heise.de,lovetoknow.com,manytoon.com,nhl.com,penize.cz,spiele.spiegel.de,steamplay.*,steanplay.*,straemplay.org,stre4mpay.one,stre4mplay.*,tio.ch,urlaubspartner.net,waploaded.com,xxmovz.com,zipi.com##.ad
 allporncomics.co,codesnail.com,comicsvalley.com,crunchyscan.fr,dvdgayporn.com,lewdstars.com,maxedtech.com,novelcrow.com,sampledrive.org,studydhaba.com,taradinhos.com,thedigitaltheater.com,toursetlist.com##.widget_custom_html
+allpornflix.com##.ad-thumbnail-container
 allround-pc.com##.inlineAd
 allround-pc.com##.singlePostAd
 allsmo.com##[id^="ezoic-pub-ad-placeholder"]
@@ -10358,7 +10365,7 @@ interactivemap.app###streamers
 interactivemap.app##.footer
 intercelestial.com##a[target="_blank"][style*="position"][rel]
 intercelestial.com##body > #soledad_wrapper > .penci-header-wrap > center[class] > :is(h4, button, br), body > #soledad_wrapper > center > form#xxc[method]:has(> input[name="ll_ct"] + input[name="ll_pop"]), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > center > :is(button, h4), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > div[id^="attachment_"] > center > button:others
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##* > style:first-child + template + style + div[style*="position"]
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##[aria-label]:has(h2)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html *:not(iframe)[class]:not([id])[style*="z-index:"][style*="position:"]:not(:has(iframe))
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html :is(dialog, [popover], object, embed)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html :not(:defined)
@@ -12922,6 +12929,8 @@ wcoforever.net###sidebar_r1
 wcoforever.net##.anti-ad
 wcofun.*##.anti-ad
 wcofun.*##.reklam_kapat
+wcyb.com##[class^="DisplayAd_"]
+wcyb.com##div[class^="StoryPage_taboolaDeeperDive"]
 weather.us##.dkpw-abp
 weatherzone.com.au##.bswIsy
 weatherzone.com.au##div[height="270px"]:has(> .publift-ad-wrapper)
@@ -13535,7 +13544,7 @@ zshort.*###showContainer,.textfk
 ~www.wp.pl,wp.pl,pudelek.pl,kobietyhistorii.pl,przezwieki.pl,kobietypro.pl##[class]:has(> img[role="presentation"].absolute:first-child + div):has(> .h-0:empty + script:last-child)
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 2.1k (2127) <<<<<<
+! >>>>>> 放行白名单 · 2.1k (2128) <<<<<<
 #@##adContext
 #@##adContext:not(:empty)
 #@##adSpecial
@@ -15275,6 +15284,7 @@ zshort.*###showContainer,.textfk
 @@||userload.*/ad-banner.js
 @@||userscloud.com/js/vendor/core/bootstrap.js$script,~third-party
 @@||usopen.org/AppMeasurement.js$script,~third-party
+@@||usrpubtrck.com/ut/hb.php$xmlhttprequest,domain=seirsanduk.*|seir-sanduk.com|seirsanduk.com|seirsanduk.net|seirsanduk.online
 @@||ustream.*^$script,~third-party
 @@||utility.rogersmedia.com/utility.js$domain=todaysparent.com
 @@||v.fwmrm.net/ad/$script,domain=fxnetworks.com
