@@ -1,17 +1,17 @@
 [Adblock Plus 2.0]
-! Checksum: ZhpSQ0PJkIKYqXHkSO1SjA
-! Title: Ublock filter for Via(2026-12-26 11:50:59)
-! Version: 20261226115059
+! Checksum: bcRhcbNceHxm9juPhBdraw
+! Title: Ublock filter for Via(2026-12-27 03:48:25)
+! Version: 20261227034825
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-26 11:50:59
+! Last modified: 2026-12-27 03:48:25
 ! Human Count: 1.5w
-! Blocked Filters: 15649
+! Blocked Filters: 15633
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
 
 
-! >>>>>> 通配符规则 · 1.3k (1321) <<<<<<
+! >>>>>> 通配符规则 · 1.3k (1324) <<<<<<
 $script,domain=zdnet.fr,third-party
 $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.com
 &adspot_id=*&cost=0.
@@ -268,6 +268,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 .cmail19.com/t/$image
 .co.in/01/?cid=
 .co.in/a0x1/?cid=
+.co.in/redirect/?lpname=
 .co/?mlk=
 .com/1?z=$script,third-party
 .com/2?z=$script,third-party
@@ -1136,6 +1137,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /vast.php?idzone=
 /vast/*.php?nocache=
 /vast/?zid=$xmlhttprequest,third-party
+/vast/vast.php^$xmlhttprequest
 /vast?$xmlhttprequest,domain=fullxh.com|megaxh.com|seexh.com|unlockxh4.com|xhaccess.com|xhadult2.com|xhadult3.com|xhamster.*|xhamster10.*|xhamster11.*|xhamster12.*|xhamster13.*|xhamster14.*|xhamster15.*|xhamster16.*|xhamster17.*|xhamster18.*|xhamster19.*|xhamster20.*|xhamster2.*|xhamster3.*|xhamster4.*|xhamster42.*|xhamster46.*|xhamster5.*|xhamster7.*|xhamster8.*|xhamsterporno.mx|xhbig.com|xhbranch5.com|xhchannel.com|xhdate.world|xhlease.world|xhmoon5.com|xhofficial.com|xhopen.com|xhplanet1.com|xhplanet2.com|xhreal2.com|xhreal3.com|xhspot.com|xhtotal.com|xhtree.com|xhvictory.com|xhwebsite.com|xhwebsite5.com|xhwide5.com
 /vast?*&subid_$xmlhttprequest
 /vast?spot=$xmlhttprequest
@@ -1169,6 +1171,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /wl.spotify.com/ss/o/*.gif$image
 /wp-assets-optimizer.html^
 /wp-content/cache/min/*/pubadx-ad.js
+/wp-content/cache/min/1/wp-content/themes/*/assets/js/vast-player.js
 /wp-content/client-mu-plugins/pmd-ads/*
 /wp-content/client-mu-plugins/src/Paywall/static/js/connext-paywall-analytics.min.js
 /wp-content/plugins/adblock-detector/*$script
@@ -2902,6 +2905,7 @@ voz.vn/b/image.gif?p=$image
 ||coursera.org/*/eventing/
 ||coverapi.space/*.js?_=$script
 ||cowardprotest.com^
+||cozygelato.com^
 ||cpa.8na4zpze.com^
 ||cpanel12wh.bkk1.cloud.z.com^
 ||cpeciadogfoods.com^
@@ -4421,7 +4425,6 @@ voz.vn/b/image.gif?p=$image
 ||instant-gaming.com/api/banner/
 ||int-minint.com^
 ||interactivemap.app/admin/api/sidebarframeleft/$subdocument,~third-party
-||intercelestial.com^$~beacon
 ||interest.co.nz/modules/custom/presspatron/js/pp-ablock-banner.js$script
 ||interface-git-parallel-cypress-uniswap.vercel.app^
 ||internal-api.prolific.com/api/v1/statistics/
@@ -4766,6 +4769,7 @@ voz.vn/b/image.gif?p=$image
 ||letsporn.com/abrk/
 ||letsporn.com/npadm/
 ||level-whatsapp.com^
+||lewdsteam.com/wp-content/themes/lewdsteam/ads.js^
 ||lewdzone.com/wp-content/themes/lz/assets/affiliate/$image
 ||lexer-whatsapp.com^
 ||lexozfldkklgvc.com^$third-party
@@ -5738,7 +5742,6 @@ voz.vn/b/image.gif?p=$image
 ||pages.dev/webs.mp4
 ||pages.dev/yaketsuku.mp3
 ||pages.dev^$script,domain=1shows.ru|enma.lol|rgshows.ru
-||pahe.plus^
 ||painaltube.com/min/747b35c9/painaltube/p/
 ||painaltube.com/widget/chaturbate_cam.php?
 ||paintnet.es^
@@ -5940,6 +5943,7 @@ voz.vn/b/image.gif?p=$image
 ||poison-idea.com^
 ||poke10ve.com^
 ||pol.azureedge.net^$domain=usersdrive.com
+||polarjulysnow.com^
 ||policycenter-auth-check.vercel.app^
 ||politicallygreek.com^
 ||polufredsoa.2mydns.net^
@@ -6810,7 +6814,6 @@ voz.vn/b/image.gif?p=$image
 ||spycock.com/coco/$script
 ||sqrt-5041.de^$xmlhttprequest,domain=joyn.at|joyn.de
 ||sreality.cz/api/v*/mortgage/offers
-||srnky.com/u1710i/polyfill.
 ||srt.am/sw.js$script,~third-party
 ||srv.ui-wp.dev^
 ||srvgl.com^
@@ -7691,6 +7694,7 @@ voz.vn/b/image.gif?p=$image
 ||wakabairo.net^
 ||wakayoyo.tokyo^
 ||waldnet.nl/assets/js/abd.js
+||wallabooks.com^
 ||wanderlust.rocks^
 ||wannads.com/api/track/fingerprint^
 ||wantubad.com^
@@ -8161,7 +8165,6 @@ voz.vn/b/image.gif?p=$image
 ||zlut.com/_ad$subdocument
 ||zlut.com/jss/external_pop.js
 ||zmaka.net^
-||zmfcxr.srnky.com^
 ||zodertracker.com^
 ||zomap.de/*&expires=$script,domain=kabeleins.de|kabeleinsdoku.de|prosieben.at|prosieben.de|prosiebenmaxx.de|ran.de|sat1gold.de|sixx.de|the-voice-of-germany.*
 ||zone-telechargement.*/main.js?v=$script,~third-party
@@ -8179,7 +8182,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5033) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (5028) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -10365,12 +10368,6 @@ interactivemap.app###streamers
 interactivemap.app##.footer
 intercelestial.com##a[target="_blank"][style*="position"][rel]
 intercelestial.com##body > #soledad_wrapper > .penci-header-wrap > center[class] > :is(h4, button, br), body > #soledad_wrapper > center > form#xxc[method]:has(> input[name="ll_ct"] + input[name="ll_pop"]), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > center > :is(button, h4), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > div[id^="attachment_"] > center > button:others
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##[aria-label]:has(h2)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html *:not(iframe)[class]:not([id])[style*="z-index:"][style*="position:"]:not(:has(iframe))
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html :is(dialog, [popover], object, embed)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html :not(:defined)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > :not(head):not(body)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html iframe:not([src^="https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/"][sandbox][style="border: medium; overflow: hidden; width: 300px; height: 65px; max-width: 100%;"]:not([srcdoc], [referrerpolicy]), [src^="https://newassets.hcaptcha.com/captcha/v"][title]:not([srcdoc], [referrerpolicy]))
 internetretailing.com.au##.textwidget:has(> div > div[id^="IRN_Homepage_300x250"])
 interracial.com##[src^="https://www.interracial.com/player/html.php"]
 inverse.com##article .adWrapper
@@ -10650,6 +10647,7 @@ lewdgames.to,warezcrack.net,freeprosoftz.com,scracked.com,cyberspc.com,crackinto
 lewdninja.com,new.lewd.ninja##a.navbar-item.is-hidden-desktop-only
 lewdstars.com##.ads-muted-control
 lewdsteam.com###vs-floating-ad, .is-ad-loading
+lewdsteam.com##.ls-slider-item:has(> .appitem > a:not([class]))
 lewdsteam.com##.xpop
 lewdsteam.com##[href^="https://join.hentaisex3d.com"]
 lewdzone.com###ad_vid
@@ -13215,7 +13213,7 @@ zpaste.net,pixeldrain.com###sponsors
 zshort.*###showContainer,.textfk
 ! >>>>>> 网站单独规则 结束 <<<<<<
 
-! >>>>>> 通用Css规则 · 326 <<<<<<
+! >>>>>> 通用Css规则 · 325 <<<<<<
 ###TapatalkFooterDesktopAds
 ###adContext:not(:empty)
 ###adSpecial:not(:empty)
@@ -13482,7 +13480,6 @@ zshort.*###showContainer,.textfk
 ##div[id][style^="position: fixed; inset: 0px; z-index: 2147483647; background: black"][style*="opacity: 0.01"]
 ##div[style="position: fixed; display: block; width: 100%; height: 100%; inset: 0px; background-color: rgba(0, 0, 0, 0); z-index: 300000;"]
 ##div[style="position: fixed; inset: 0px; z-index: 2147483647; pointer-events: auto;"]
-##div[style="text-align:center;"]:has(> a[href="#"][onclick^="var t=document.getElementById('installCode');"], > a[href="#"][onclick^="var t=document.getElementById('crackCode');"])
 ##div[style="top: 0px; left: 0px; width: 1287px; height: 500px; position: fixed; z-index: 2147483647;"]
 ##div[style^="position: fixed; inset: 0px; z-index: 2147483647; background: black; opacity: 0.01"]
 ##div[style^="position:fixed;inset:0px;z-index:2147483647;background:black;opacity:0.01"]
@@ -13544,7 +13541,7 @@ zshort.*###showContainer,.textfk
 ~www.wp.pl,wp.pl,pudelek.pl,kobietyhistorii.pl,przezwieki.pl,kobietypro.pl##[class]:has(> img[role="presentation"].absolute:first-child + div):has(> .h-0:empty + script:last-child)
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 2.1k (2128) <<<<<<
+! >>>>>> 放行白名单 · 2.1k (2115) <<<<<<
 #@##adContext
 #@##adContext:not(:empty)
 #@##adSpecial
@@ -13714,6 +13711,7 @@ zshort.*###showContainer,.textfk
 @@/wp-content/plugins/popup-builder-$image,stylesheet,script,~third-party
 @@/wp-content/plugins/woocommerce-google-adwords-conversion-tracking-tag/*/admin$~third-party
 @@/wp-content/themes/mts_ad_sense/*$~third-party
+@@?$xmlhttprequest,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 @@_advertisement_$domain=splatoonwiki.org,script,image,stylesheet
 @@_advertisement_$image,domain=jennifer-lawrence.com
 @@_advertisment.$image,domain=gorgeouspfeiffer.com
@@ -14373,6 +14371,7 @@ zshort.*###showContainer,.textfk
 @@||footprint.net^$xmlhttprequest,domain=prod-player.tf1.fr
 @@||formulatv.com/js/cmp2.js$script,~third-party
 @@||forum.iptvkalite.com^$script,~third-party
+@@||fp.antiadblockcore.com^$domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 @@||fpjscdn.net/*/loader_$script,domain=boomy.com
 @@||fpnpmcdn.net/v*/loader$script,domain=app.writesonic.com
 @@||fpnpmcdn.net/v3/*/loader_$script,domain=member.neofinancial.com
@@ -14508,6 +14507,7 @@ zshort.*###showContainer,.textfk
 @@||h-usps.online-metrix.net^$script,domain=ips.usps.com
 @@||h-visa2.online-metrix.net^$subdocument,domain=src.visa.com
 @@||h.imedia.cz/js/cmp2/scmp.js$domain=seznam.cz
+@@||h8ww9.clksz.com^
 @@||hanimesubth.com/assets/js/ads.core.js$script,~third-party
 @@||hb.improvedigital.com/pbw/headerlift.min.js$script,domain=html5.gamedistribution.com
 @@||hb.improvedigital.com/pbw/prebid/*$script,domain=html5.gamedistribution.com
@@ -14588,8 +14588,6 @@ zshort.*###showContainer,.textfk
 @@||inside-graph.com^$domain=bergdorfgoodman.com|horchow.com|lastcall.com|lenovo.com|neimanmarcus.com
 @@||insights-collector.newrelic.com/*/events$xmlhttprequest,domain=diariosur.es|diariovasco.com|elcorreo.com
 @@||instagram.com^$domain=msn.com
-@@||intercelestial.com/wp-content/themes/sore/main.css?ver=8.4.2|$stylesheet,~third-party
-@@||intercelestial.com/wp-content/uploads/2023/04/ic.png|$image,~third-party
 @@||iocnt.net^$script,domain=rtl.de
 @@||ipapi.co^*json$xmlhttprequest
 @@||ipm.corel.com/static/common/scripts/omni-tracking/omni-tracking.min.js$script,~third-party
@@ -14828,21 +14826,6 @@ zshort.*###showContainer,.textfk
 @@||pagead2.googlesyndication.com^$script,domain=bg-gledai.*|bg-gledai.video|chromeactions.com|gledaitv.*|gledaitv.fan|gledaitv.live|mixesoft.com|mycinema.pro|next-episode.net
 @@||pagead2.googlesyndication.com^$xmlhttprequest,domain=acorta-enlace.com|finanzasdomesticas.com|krunker.io
 @@||pagead2.googlesyndication.com^*/show_ads_impl.js$script,domain=extremereportbot.com
-@@||pahe.plus/assets/methods/paypal.png|$image,~third-party
-@@||pahe.plus/assets/methods/webmoney.png|$image,~third-party
-@@||pahe.plus/build/css/dashboard.min.css?ver=6.6.3|$stylesheet,~third-party
-@@||pahe.plus/build/js/dashboard.min.js?ver=6.6.3|$script,~third-party
-@@||pahe.plus/cloud_theme/build/css/styles.min.css?ver=6.6.3|$stylesheet,~third-party
-@@||pahe.plus/cloud_theme/build/img/chart.png|$image,~third-party
-@@||pahe.plus/cloud_theme/build/img/cloud.png|$image,~third-party
-@@||pahe.plus/cloud_theme/build/img/footer.jpg|$image,~third-party
-@@||pahe.plus/cloud_theme/build/img/header.jpg|$image,~third-party
-@@||pahe.plus/cloud_theme/build/img/spritesheet.png|$image,~third-party
-@@||pahe.plus/cloud_theme/build/img/world-map.png|$image,~third-party
-@@||pahe.plus/cloud_theme/build/js/script.min.js?ver=6.6.3|$script,~third-party
-@@||pahe.plus/cloud_theme/img/right-arrow.png|$image,~third-party
-@@||pahe.plus/favicon.ico|$image,~third-party
-@@||pahe.plus/links/go|$xmlhttprequest,~third-party
 @@||pandora.com/web-version/*.json$xmlhttprequest,~third-party
 @@||pandora.com/web-version/*_comscore.$script,~third-party
 @@||pandora.com/web-version/*_googleAnalytics.$script,~third-party
@@ -15424,6 +15407,7 @@ zshort.*###showContainer,.textfk
 @@||zefoy.com/cdnjs$script,~third-party
 @@||zigforums.com/js/*$xmlhttprequest,~third-party
 @@||ziyu.net^$domain=tenki-yoho.com
+@@||zmfcxr.srnky.com^
 @@||zqtk.net^$script,domain=wsj.com
 abczdrowie.pl#@#.article__textbox
 abczdrowie.pl#@#[class^="content-aside__"], div[class^="article "], div[class^="article__textbox "]
