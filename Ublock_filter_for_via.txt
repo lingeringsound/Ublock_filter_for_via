@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: bcRhcbNceHxm9juPhBdraw
-! Title: Ublock filter for Via(2026-12-27 03:48:25)
-! Version: 20261227034825
+! Checksum: sVUo5imcf1gvhMX9f3t58Q
+! Title: Ublock filter for Via(2026-12-27 11:27:50)
+! Version: 20261227112750
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-27 03:48:25
+! Last modified: 2026-12-27 11:27:50
 ! Human Count: 1.5w
-! Blocked Filters: 15633
+! Blocked Filters: 15629
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -35,7 +35,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 *$image,~third-party,domain=biovetro.net|dailyjobposting.xyz|digiztechno.com|financefernly.com|growgritly.com|guidetechly.com|jobnoid.net|napmap.net|shrtslug.biz|stfly.me|stly.link|technons.com|tournguide.com|yrtourguide.com
 *$script,domain=c.newsnow.co.uk|c.newsnow.com
 *$script,subdocument,third-party,domain=dropmms.*|freeadultcomix.com|xxxwebdlxxx.top
-*$script,third-party,domain=2filmy4web.com.in|aiblog.tv|airflix1.com|amateurblog.tv|classicpornbest.com|deltabit.co|dvdplay.*|easyvidplayer.com|embedseek.online|eromanga-show.com|gravureblog.tv|hentai-one.com|hentaipaw.com|imgdawgknuttz.com|imgsen.com|imgsto.*|javdoe.to|javtc.*|khatrimazafull.makeup|latinblog.tv|links.filmymeet.wiki|mangovideo.*|moviehaxx.pro|movietp.com|nukibooks.com|onlyjerk.net|pics4upload.com|player.videasy.net|player4me.online|pornxp.com|senmanga.com|silverblog.tv|socialblog.tv|songsio.com|starblog.tv|streamgoto.*|tanix.net|topwwnews.com|ukrainesmodels.com|uproxy2.biz|watchluna.com|x-x-x.video|xblog.tv|zinchanmanga.com
+*$script,third-party,domain=2filmy4web.com.in|aiblog.tv|airflix1.com|amateurblog.tv|classicpornbest.com|deltabit.co|dvdplay.*|easyvidplayer.com|embedseek.online|eromanga-show.com|gravureblog.tv|hentai-one.com|hentaipaw.com|imgdawgknuttz.com|imgsen.com|imgsto.*|javdoe.to|javtc.*|khatrimazafull.makeup|latinblog.tv|links.filmymeet.wiki|mangovideo.*|moviehaxx.pro|movietp.com|nukibooks.com|onlyjerk.net|pics4upload.com|player.videasy.net|player4me.online|pornxp.com|senmanga.com|silverblog.tv|songsio.com|starblog.tv|streamgoto.*|tanix.net|topwwnews.com|ukrainesmodels.com|uproxy2.biz|watchluna.com|x-x-x.video|xblog.tv|zinchanmanga.com
 *$script,xmlhttprequest,third-party,domain=lovelynudez.com
 *$script,~third-party,domain=bigkickass.*|kat.*|kat2.*|katbay.*|katfreak.*|kathydra.*|katkickass.*|kattracker.*|kick4ss.*|kickass-usa.*|kickass.*|kickass2.*|kickassaustralia.*|kickassbay.*|kickassdb.*|kickassfull.*|kickassgo.*|kickasshydra.*|kickassindia.*|kickasskat.*|kickassminds.*|kickassmovies.*|kickasspk.*|kickasst.*|kickasstorrents.*|kickasstorrents2.*|kickasstracker.*|kickasstrusty.*|kickassuk.*|kickassunlocked.*|kickassz.*|kkat.*|kkickass.*|thekat.*|thekickass.*|topkickass.*|torrentkat.*|torrentproject2.*|torrentskickass.*|~kat.ai|~kat.am|~kat.at|~kat.ax|~kat.computer|~kat.directory|~kat.pink|~kat.rip|~kat.software|~kat.studio|~kickass.codes|~kickass.website
 *$script,~third-party,third-party,domain=bentomanga.top|brmangas.top|cmoa1.top|janime.top|jpraw.xyz|kakuyomu.in|kkraw.com|lectormanga.top|lermanga.top|manga1000.top|manga1001.win|manga1001.xyz|mangajp.top|mangakl.su|mangaraw.bid|mangavy.com|mangaz.win|scanita.top|shinigami-id.top|sushiscan.top|syosetu.gs
@@ -937,7 +937,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /nt.js$domain=fc-lc.*|jobzhub.store|fitdynamos.com|labgame.io|fc.lc
 /o?id=$image
 /o?id=*emailTracking$image
-/oho.js$script,domain=androidapks.biz|androidsite.net|animesite.net|computercrack.com|crackedsoftware.biz|crackfree.org|downloadgames.info|downloadsite.org|ebooksite.org|emulatorsite.com|freeflix.info|freemoviesu4.com|freesoccer.net|fseries.org|gamefast.org|gamesite.info|gostreamon.net|hindisite.net|isosite.org|macsite.info|mangasite.org|megamovies.org|moviefree2.com|moviesite.app|moviesx.org|musicsite.biz|patchsite.net|pdfsite.net|play1002.com|productkeysite.com|romsite.org|seriesite.net|siteapk.net|siteflix.org|sitegames.net|sitekeys.net|sitepdf.com|sitesunblocked.*|sitetorrent.com|softwaresite.net|superapk.org|tvonlinesports.com|warezsite.net|watchmovies2.com|watchsite.net|youapk.net
+/oho.js$script,domain=androidapks.biz|computercrack.com|crackedsoftware.biz|crackfree.org|freeflix.info|freesoccer.net|gamefast.org|gamesite.info|isosite.org|mangasite.org|megamovies.org|moviefree2.com|moviesite.app|musicsite.biz|patchsite.net|play1002.com|seriesite.net|sitegames.net|sitekeys.net|sitepdf.com|sitesunblocked.*|sitetorrent.com|watchmovies2.com
 /one-alnk.com/*$image
 /open.convertkit-mail2.com/*$image
 /open.html?$image
@@ -1070,7 +1070,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /strip_ngn_2020_august$script,domain=porcore.com
 /sum.js?i=*&v=
 /sw-vodlocker.to.js$script
-/sw.js$script,domain=all3do.com|androidapks.biz|androidsite.net|animesite.net|computercrack.com|crackedsoftware.biz|crackfree.org|d0000d.com|d000d.com|d0o0d.com|do0od.com|do7go.com|dood.*|doods.*|dooodster.com|dooood.*|doply.net|downloadgames.info|downloadsite.org|ds2play.com|ds2video.com|ebooksite.org|emulatorsite.com|filechan.org|freeflix.info|freemoviesu4.com|freesoccer.net|fseries.org|gamefast.org|gamesite.info|gostreamon.net|hindisite.net|hotfile.io|isosite.org|lolabits.se|macsite.info|mangasite.org|megamovies.org|megaupload.nz|miruro.*|miruro.bz|miruro.online|miruro.to|miruro.tv|moviefree2.com|moviesite.app|moviesx.org|musicsite.biz|openload.cc|patchsite.net|pdfsite.net|play1002.com|playmogo.com|productkeysite.com|rapidshare.nu|romsite.org|seriesite.net|siteapk.net|siteflix.org|sitegames.net|sitekeys.net|sitepdf.com|sitesunblocked.*|sitetorrent.com|softwaresite.net|superapk.org|tvonlinesports.com|vide0.net|vidply.com|vvide0.com|warezsite.net|watchmovies2.com|watchsite.net|youapk.net
+/sw.js$script,domain=all3do.com|androidapks.biz|computercrack.com|crackedsoftware.biz|crackfree.org|d0000d.com|d000d.com|d0o0d.com|do0od.com|do7go.com|dood.*|doods.*|dooodster.com|dooood.*|doply.net|ds2play.com|ds2video.com|filechan.org|freeflix.info|freesoccer.net|gamefast.org|gamesite.info|hotfile.io|isosite.org|lolabits.se|mangasite.org|megamovies.org|megaupload.nz|miruro.*|miruro.bz|miruro.online|miruro.to|miruro.tv|moviefree2.com|moviesite.app|musicsite.biz|openload.cc|patchsite.net|play1002.com|playmogo.com|rapidshare.nu|seriesite.net|sitegames.net|sitekeys.net|sitepdf.com|sitesunblocked.*|sitetorrent.com|vide0.net|vidply.com|vvide0.com|watchmovies2.com
 /sw.js$script,~third-party,domain=eio.io|exe.app|strcloud.*|streamta.*|streamtape.*|strtape.*|strtapeadblock.*|strtpe.*
 /sw.js?puid=$script,~third-party
 /systemerror-mac/?
@@ -1338,7 +1338,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.8k (6841) <<<<<<
+! >>>>>> 域名规则 · 6.8k (6837) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1437,7 +1437,6 @@ voz.vn/b/image.gif?p=$image
 ||7zip.it^
 ||8219.mobi^
 ||88btbtt.com^
-||8q7tvj34.xyz^
 ||8senjya.jp^
 ||90003cfd.cfd^
 ||91.241.60.117^
@@ -3071,6 +3070,7 @@ voz.vn/b/image.gif?p=$image
 ||dclsrv.com^
 ||dcrtb-pixel.com^
 ||dcs-mcdn.mp.lura.live/prod/*$xmlhttprequest,third-party
+||dd133.com/vignette.min.js|$script,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 ||ddacn6pr5v0tl.cloudfront.net^
 ||deal-defeat.com^
 ||dealspakki.com^$subdocument,domain=eisamay.com|iamgujarat.com|indiatimes.com|maharashtratimes.com|samayam.com|vijaykarnataka.com
@@ -3197,7 +3197,6 @@ voz.vn/b/image.gif?p=$image
 ||dnspy.org^
 ||dntds.shop^
 ||do2512.com^
-||doaipomer.com^
 ||doathair.com^
 ||doc*-order*adobe.glitch.me^
 ||docs.google.com/forms/d/e/1FAIpQLSfQK0eGG1JJ2vRS267yFjTI4vAwJLQsM5rNhmMA0ks31luMtQ/formResponse?usp=pp_url&entry.670406098=*&submit=Submit$subdocument,third-party,domain=scenexe2.io
@@ -3563,7 +3562,6 @@ voz.vn/b/image.gif?p=$image
 ||ff-excharge.cyou^
 ||ff-io.cc^
 ||ffb7df5a878b59e42e257c042f54bed2.com^
-||fflink.net^$third-party
 ||ffmovies.lol/jss/dectector-
 ||ffr548tyfhe.jp^
 ||fgt.ive.mybluehost.me^
@@ -3579,8 +3577,6 @@ voz.vn/b/image.gif?p=$image
 ||filehippo.*/revamp.js$script,~third-party
 ||fileisready.com^
 ||filemoon.*/player/jw8/vast.js$script,~third-party
-||filemoon.in/dl
-||filemoon.in/js/custom_pop.js
 ||files-cdn.jpopsingles.eu/devtools-detect.js$script
 ||files.brocardi.it/js-adv/guard_min.js
 ||files.im/ppa
@@ -7459,7 +7455,7 @@ voz.vn/b/image.gif?p=$image
 ||unmei-shinpi.jp^
 ||unnajd.com^
 ||unpkg.com/redirect-*/beamglea.js$script
-||unpkg.com/videojs-vast-vpaid@2.0.2/bin/videojs_5.vast.vpaid.min.js$script,domain=peliculas8k.com|playfmovies.*|vvtplayer.*
+||unpkg.com/videojs-vast-vpaid@2.0.2/bin/videojs_5.vast.vpaid.min.js$script,domain=playfmovies.*|vvtplayer.*
 ||unsp1ash.net^
 ||unspalsh.net^
 ||unsplach.net^
@@ -8182,7 +8178,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5028) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (5026) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -8374,7 +8370,7 @@ adultasianporn.com##[class^="abra"]
 adultasianporn.com##[href^="http://adultasianporn.com/out.php"]
 adultasianporn.com##[src*=".php"]
 adultcomixxx.com##.adsnative
-adultcomixxx.com,apk-gamers.com,appsmodz.com,isekaipalace.com,skiplinks.xyz###timer
+adultcomixxx.com,apk-gamers.com,isekaipalace.com,skiplinks.xyz###timer
 advertape.net,advtpe.com,strcloud.in,streamta.site,streamtape.*,tapepops.com,watchadsontape.com##.play-overlay
 advertiserandtimes.co.uk###nagBG
 advertiserandtimes.co.uk##.TaboolaSide
@@ -8530,7 +8526,6 @@ applescoop.org##.story-content .ad
 appnee.com##[href^="https://appnee.com/advertising/"] > [src^="https://img.appnee.com/other/"][alt="Ads Place"]
 appnee.com##div[class][id]:has(div.aao_box)
 appnee.com##div[id*="overlay"]
-appsmodz.com##.sticky-ads
 appuals.com##.appua-reimage-top
 appuals.com##.info.box
 appvn.com##.downloadtitle
@@ -12726,7 +12721,6 @@ userstyles.org##[class^="GoogleAd"]
 userupload.*##a[href*="hotstar"]
 utakmice.net###rcorners2bottom
 utakmice.net###rcorners2top
-utreon.com##.ad-banner-static
 uwatchfree.*##.hd-links
 uwatchfree.*##[href*="deceittoured.com"]
 v1.safevideo.click###custom-video
@@ -13541,7 +13535,7 @@ zshort.*###showContainer,.textfk
 ~www.wp.pl,wp.pl,pudelek.pl,kobietyhistorii.pl,przezwieki.pl,kobietypro.pl##[class]:has(> img[role="presentation"].absolute:first-child + div):has(> .h-0:empty + script:last-child)
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 2.1k (2115) <<<<<<
+! >>>>>> 放行白名单 · 2.1k (2117) <<<<<<
 #@##adContext
 #@##adContext:not(:empty)
 #@##adSpecial
@@ -13648,6 +13642,7 @@ zshort.*###showContainer,.textfk
 @@*$image,xmlhttprequest,domain=bg-gledai.*|gledaitv.*|cdn.gledaitv.*|bg-gledai.video|gledaitv.fan|gledaitv.live
 @@*$media,domain=camvideos.org|camwhores.tv
 @@*$script,domain=decompiler.com
+@@*$script,image,xmlhttprequest,subdocument,stylesheet,other,~third-party,domain=intercelestial.com|pahe.plus
 @@*$script,xmlhttprequest,image,subdocument,~third-party,domain=devuploads.com|smartfeecalculator.com
 @@*$script,xmlhttprequest,~third-party,domain=digikey.co.za|digikey.cn|digikey.ee|digikey.at|digikey.be|digikey.bg|digikey.cz|digikey.dk|digikey.fi|digikey.fr|digikey.de|digikey.gr|digikey.hu|digikey.ie|digikey.it|digikey.lv|digikey.lt|digikey.lu|digikey.nl|digikey.no|digikey.pl|digikey.pt|digikey.ro|digikey.sk|digikey.si|digikey.es|digikey.se|digikey.ch|digikey.co.uk|digikey.co.il|digikey.com.mx|digikey.ca|digikey.com.br|digikey.co.nz|digikey.com.au|digikey.co.th|digikey.tw|digikey.kr|digikey.sg|digikey.ph|digikey.my|digikey.jp|digikey.in|digikey.hk|digikey.com
 @@*$script,~third-party,domain=45er.de|antonimos.de|blackwoodacademy.org|btv.bg|btvnovinite.bg|btvplus.bg|btvsport.bg|c-ix.de|cool-domains.de|cool-web.de|cooldns.de|coolsoftware.de|cryptednews.space|fun-seiten.de|gps-cache.de|hardware-entwicklung.de|hilfen.de|kryptografie.de|mailtool.de|maxstream.video|net-tools.de|net-tours.de|photo-alben.de|promo-visits.site|quesignifi.ca|qul.de|satoshi-win.xyz|sinonimos.de|softwareengineer.de|starkroboticsfrc.com|such-maschine.de|svetatnazdraveto.bg|tiktokcounter.net|tiktokrealtime.com|tpayr.xyz|web-spiele.de|wetter-vorhersage.de
@@ -13665,6 +13660,7 @@ zshort.*###showContainer,.textfk
 @@-ad4.$domain=azure.com
 @@-ad5.$domain=azure.com
 @@.js$xmlhttprequest,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
+@@.js|$script,third-party,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 @@/1.gif?$image,~third-party,domain=kanjiku.net
 @@/2.gif?$image,~third-party,domain=kanjiku.net
 @@/@trinitymirrordigital/withnail/*prebid$script,xmlhttprequest,~third-party,domain=~glasgowlive.co.uk
@@ -13784,7 +13780,7 @@ zshort.*###showContainer,.textfk
 @@||ads.pubmatic.com/AdServer/js/pwt$script,domain=zeenews.india.com
 @@||ads.pubmatic.com/AdServer/js/pwt/$script,domain=cdn.thepublive.com
 @@||ads.pubmatic.com/AdServer/js/pwt/*/3021/pwt.js$script,domain=comingsoon.it
-@@||ads.pubmatic.com/AdServer/js/pwt/*/pwt.js$script,domain=cloud-computing-central.com|cloudcomputingtopics.net|wionews.com
+@@||ads.pubmatic.com/AdServer/js/pwt/*/pwt.js$script,domain=wionews.com
 @@||ads.reddit.com/ads.js$script,~third-party
 @@||ads.rogersmedia.com/cbc$subdocument,domain=cbc.ca
 @@||ads.rubiconproject.com/prebid/$script,domain=tvaplus.ca
@@ -13853,7 +13849,6 @@ zshort.*###showContainer,.textfk
 @@||animetake*.*^$script,~third-party
 @@||aniview.com/api/$script,xmlhttprequest,domain=gamingbible.co.uk
 @@||aniview.com/api/adserver/spt?$script,domain=sportbible.com
-@@||anonigviewer.com/assets/js/peelad.js$script,~third-party
 @@||anyporn.com/key.jsx$script,~third-party
 @@||api-*.datadome.co^$subdocument,xmlhttprequest,domain=venmo.com
 @@||api-2-0.spot.im$xmlhttprequest,domain=electrek.co
@@ -15124,7 +15119,7 @@ zshort.*###showContainer,.textfk
 @@||static.webshark.pl/$script,domain=doci.pl|adk.freedisc.pl|docer.pl
 @@||static.webshark.pl/static/js/library/aserver/helper.js$script,domain=adk.musody.com|docero.de
 @@||static.wellsfargo.com/tracking/main/utag.js^$script,domain=wellsfargo.com
-@@||static.yieldmo.com/ym.adv.min.js$script,domain=cloud-computing-central.com|cloudcomputingtopics.net|okdebrid.com|youdebrid.com
+@@||static.yieldmo.com/ym.adv.min.js$script,domain=okdebrid.com|youdebrid.com
 @@||static.ziffdavis.com/sitenotice/*/translations/$script,domain=allestoringen.*|downdetector.*|xn--allestrungen-9ib.*
 @@||static.ziffdavis.com/sitenotice/evidon-barrier.js$script,domain=allestoringen.*|downdetector.*|xn--allestrungen-9ib.*
 @@||static1.dmcdn.net/playerv5/*$script,domain=laprovence.com
@@ -15422,6 +15417,7 @@ ads.flytant.com,browser.lol,h-flash.com,rakuten.com#@#.google-ads
 ads.snapchat.com,porntn.com#@#.banner_ad
 adsrt.*#@#div[id*="ScriptRoot"]
 advertisertape.com,tapeadsenjoyer.com,tapeadvertisement.com,tapeantiads.com,tapelovesads.org,tapenoads.com,watchadsontape.com#@#.skyscraper.ad
+aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#a[href][target="_blank"]
 allround-pc.com#@#a[rel="noopener external"] > img[src^="/"]
 alltransistors.com#@##reklama
 aman-dn.blogspot.com#@#.ads-ad
