@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: l+tOfg7PBOV+hKbV5CD3Yg
-! Title: Ublock filter for Via(2026-12-28 04:15:53)
-! Version: 20261228041553
+! Checksum: bfW7X0V46bliLgbSJonhFw
+! Title: Ublock filter for Via(2026-12-28 11:55:01)
+! Version: 20261228115501
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-28 04:15:53
+! Last modified: 2026-12-28 11:55:01
 ! Human Count: 1.5w
-! Blocked Filters: 15633
+! Blocked Filters: 15640
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1341,7 +1341,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.8k (6837) <<<<<<
+! >>>>>> 域名规则 · 6.8k (6840) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -2482,6 +2482,7 @@ voz.vn/b/image.gif?p=$image
 ||ccleaner.mom^
 ||ccnsad.com^
 ||cda-online.pl/wp-content/uploads/*.js$script
+||cdburnerxp.com^
 ||cdclub.net^
 ||cdi.ofiii.com/*/video/ad_urls
 ||cdn-n.net^
@@ -3072,7 +3073,7 @@ voz.vn/b/image.gif?p=$image
 ||dclsrv.com^
 ||dcrtb-pixel.com^
 ||dcs-mcdn.mp.lura.live/prod/*$xmlhttprequest,third-party
-||dd133.com/vignette.min.js|$script,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
+||dd133.com/vignette.min.js$domain=intercelestial.com|pahe.plus
 ||ddacn6pr5v0tl.cloudfront.net^
 ||deal-defeat.com^
 ||dealspakki.com^$subdocument,domain=eisamay.com|iamgujarat.com|indiatimes.com|maharashtratimes.com|samayam.com|vijaykarnataka.com
@@ -3952,6 +3953,7 @@ voz.vn/b/image.gif?p=$image
 ||googlesyndication.com^$script,domain=autobild.de|incredibox.com|indiatoday.in|intoday.in|metal-hammer.de|musikexpress.de|mypapercraft.net|rollingstone.de|thefreedictionary.com
 ||googletagmanager.com/gtag/js$domain=17track.net|starblast.io
 ||googletagmanager.com/gtag/js$script,domain=decompiler.com
+||googletagmanager.com/gtag/js?$domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 ||googletagmanager.com/gtm.js$domain=dmax.de|fandom.com|plaion.com
 ||googletagmanager.com/gtm.js$script,domain=oxylabs.io
 ||googletagmanager.com^$domain=9to5google.com|9to5mac.com
@@ -4274,6 +4276,7 @@ voz.vn/b/image.gif?p=$image
 ||idhnochalter.wixsite.com^
 ||idlixku.com/*/ads/
 ||ids-whatsapp.com^
+||if.chrismtilbury.com^$domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 ||iflirts.com^
 ||iframe.chefkoch.de/amp/online-food-trade/rewe/$subdocument
 ||igazre.com^
@@ -13539,7 +13542,7 @@ zshort.*###showContainer,.textfk
 ~www.wp.pl,wp.pl,pudelek.pl,kobietyhistorii.pl,przezwieki.pl,kobietypro.pl##[class]:has(> img[role="presentation"].absolute:first-child + div):has(> .h-0:empty + script:last-child)
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 2.1k (2117) <<<<<<
+! >>>>>> 放行白名单 · 2.1k (2121) <<<<<<
 #@##adContext
 #@##adContext:not(:empty)
 #@##adSpecial
@@ -13646,6 +13649,7 @@ zshort.*###showContainer,.textfk
 @@*$image,xmlhttprequest,domain=bg-gledai.*|gledaitv.*|cdn.gledaitv.*|bg-gledai.video|gledaitv.fan|gledaitv.live
 @@*$media,domain=camvideos.org|camwhores.tv
 @@*$script,domain=decompiler.com
+@@*$script,image,stylesheet,third-party,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 @@*$script,image,xmlhttprequest,subdocument,stylesheet,other,~third-party,domain=intercelestial.com|pahe.plus
 @@*$script,xmlhttprequest,image,subdocument,~third-party,domain=devuploads.com|smartfeecalculator.com
 @@*$script,xmlhttprequest,~third-party,domain=digikey.co.za|digikey.cn|digikey.ee|digikey.at|digikey.be|digikey.bg|digikey.cz|digikey.dk|digikey.fi|digikey.fr|digikey.de|digikey.gr|digikey.hu|digikey.ie|digikey.it|digikey.lv|digikey.lt|digikey.lu|digikey.nl|digikey.no|digikey.pl|digikey.pt|digikey.ro|digikey.sk|digikey.si|digikey.es|digikey.se|digikey.ch|digikey.co.uk|digikey.co.il|digikey.com.mx|digikey.ca|digikey.com.br|digikey.co.nz|digikey.com.au|digikey.co.th|digikey.tw|digikey.kr|digikey.sg|digikey.ph|digikey.my|digikey.jp|digikey.in|digikey.hk|digikey.com
@@ -13663,8 +13667,9 @@ zshort.*###showContainer,.textfk
 @@-ad3.$domain=azure.com
 @@-ad4.$domain=azure.com
 @@-ad5.$domain=azure.com
+@@.html|$subdocument,xmlhttprequest,domain=intercelestial.com|pahe.plus
 @@.js$xmlhttprequest,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
-@@.js|$script,third-party,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
+@@.js|$subdocument,domain=intercelestial.com|pahe.plus
 @@/1.gif?$image,~third-party,domain=kanjiku.net
 @@/2.gif?$image,~third-party,domain=kanjiku.net
 @@/@trinitymirrordigital/withnail/*prebid$script,xmlhttprequest,~third-party,domain=~glasgowlive.co.uk
@@ -13757,6 +13762,7 @@ zshort.*###showContainer,.textfk
 @@||adinplay.com/libs/aiptag/assets/adsbygoogle.js^$xmlhttprequest,domain=devast.io
 @@||adition.com/1x1.gif$xmlhttprequest,domain=joyn.de
 @@||adk.docer.pl/asrv/$subdocument,~third-party
+@@||admediacore.com/r/$subdocument,domain=intercelestial.com|pahe.plus
 @@||admin.thexyz.com/javascript/services/analytics.js$script,domain=admin.thexyz.com
 @@||adobedtm.com/*/satelliteLib-$script,domain=kia.ca|manage.linkt.com.au
 @@||adobedtm.com^*/satelliteLib-$script,domain=costco.*
@@ -15421,6 +15427,7 @@ ads.flytant.com,browser.lol,h-flash.com,rakuten.com#@#.google-ads
 ads.snapchat.com,porntn.com#@#.banner_ad
 adsrt.*#@#div[id*="ScriptRoot"]
 advertisertape.com,tapeadsenjoyer.com,tapeadvertisement.com,tapeantiads.com,tapelovesads.org,tapenoads.com,watchadsontape.com#@#.skyscraper.ad
+aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#.td-post-template-default.td-container, .banner-inner
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#a[href][target="_blank"]
 allround-pc.com#@#a[rel="noopener external"] > img[src^="/"]
 alltransistors.com#@##reklama
