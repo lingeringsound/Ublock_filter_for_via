@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: bfW7X0V46bliLgbSJonhFw
-! Title: Ublock filter for Via(2026-12-28 11:55:01)
-! Version: 20261228115501
+! Checksum: dfvx8yK0GONqlCtDTDVG2Q
+! Title: Ublock filter for Via(2026-12-29 08:21:05)
+! Version: 20261229082105
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-28 11:55:01
+! Last modified: 2026-12-29 08:21:05
 ! Human Count: 1.5w
-! Blocked Filters: 15640
+! Blocked Filters: 15653
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1341,7 +1341,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.8k (6840) <<<<<<
+! >>>>>> 域名规则 · 6.9k (6851) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1820,6 +1820,7 @@ voz.vn/b/image.gif?p=$image
 ||apichat-whatsapp.com^
 ||apicloud-whatsapp.com^
 ||apiedge-whatsapp.com^
+||apiguinee.org^
 ||apihost-whatsapp.com^
 ||apihub-whatsapp.com^
 ||apilab-whatsapp.com^
@@ -5691,6 +5692,7 @@ voz.vn/b/image.gif?p=$image
 ||outloksupport*.glitch.me^
 ||outloksupportbuzoningreso.glitch.me^
 ||output-whatsapp.com^
+||outsidergaming.com/js/raptive-detection.js
 ||overplantovervaluetwine.com^
 ||oversizedsixtieswiry.com^
 ||ovid.*/sw.js$script,~third-party
@@ -5744,6 +5746,8 @@ voz.vn/b/image.gif?p=$image
 ||pages.dev/webs.mp4
 ||pages.dev/yaketsuku.mp3
 ||pages.dev^$script,domain=1shows.ru|enma.lol|rgshows.ru
+||pahe.plus/js/footer-touch.js$script,~third-party
+||pahe.plus/js/gallery-fields.js$script,~third-party
 ||painaltube.com/min/747b35c9/painaltube/p/
 ||painaltube.com/widget/chaturbate_cam.php?
 ||paintnet.es^
@@ -6039,6 +6043,7 @@ voz.vn/b/image.gif?p=$image
 ||primeos.in/wp-content/uploads/*/Sidebar-Ad*$image
 ||primepropertynow.com^$domain=linkjust.com
 ||printablecreative.com/wp-content/uploads/pixel.gif
+||prism-cdn.space^
 ||privage.club^
 ||private-offer.com^
 ||privatelife.jp^
@@ -6262,6 +6267,7 @@ voz.vn/b/image.gif?p=$image
 ||reddit.com/api/jail^$xmlhttprequest,~third-party
 ||redditsoccerstreams.watch/wp-content/uploads/2024/10/watch-live-stream.gif$image
 ||redhdtube.xxx/tmp/
+||redirectthisclick.buzz^
 ||redirecttoplace.online^
 ||redirekted.com^
 ||redisex.*/player3/dt.api$xmlhttprequest,domain=redisex.*
@@ -6852,6 +6858,7 @@ voz.vn/b/image.gif?p=$image
 ||state-whatsapp.com^
 ||static-cloudflare.workers.dev^$third-party
 ||static-lib.dev^
+||static-onyx.space^
 ||static-rmr.reworldmediafactory.com^
 ||static.accesstrade.vn/js/atsmarttag.min.js
 ||static.accesstrade.vn^$third-party
@@ -7169,6 +7176,7 @@ voz.vn/b/image.gif?p=$image
 ||testra*-covid.weebly.com^
 ||testsieger.de/native-retail-media/pdp/brand-banner/
 ||testsieger.de/native-retail-media/pdp/brand-showcase/
+||tetra-cube.com/app-*.js?a=
 ||tetra-cube.com/bundle/dgxlu/
 ||textmatchcut.app/ad-gate.js
 ||texto.click^$third-party
@@ -7216,6 +7224,7 @@ voz.vn/b/image.gif?p=$image
 ||tickets.website.com.se^
 ||tidal-fern.nova-echo-cdn-34.workers.dev^
 ||tidal-fern.quartz-meadow-cdn-79.workers.dev^
+||tidal-lumen.marble-quartz-cdn-72.workers.dev^
 ||tienphong.vn/v*/web/js/analytics.min.js
 ||tier-whatsapp.com^
 ||tikifreeship.
@@ -7364,6 +7373,7 @@ voz.vn/b/image.gif?p=$image
 ||truyen-hentai.com/nb/
 ||trwl1.com^
 ||try.abtasty.com/shared/analytics$script,domain=reuters.com
+||tryedesign.com^
 ||tryvaga.com/wp-content/themes/retrotube/assets/img/banners$image
 ||ts-group.com^
 ||tsukiyomian.com^
@@ -7588,6 +7598,7 @@ voz.vn/b/image.gif?p=$image
 ||vf5rkgirsir8ska.jpn.com^
 ||vi.violleet.com^
 ||vid-adblocker.com^
+||vid.comvid.website^
 ||vidads.gr^$third-party
 ||vidapi.expepp.de/files/*$media,domain=moviepilot.de
 ||vidara.to/api/heartbeat
@@ -8184,7 +8195,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5027) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (5028) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -8392,8 +8403,6 @@ agar.live##.side-banner
 aha-music.com##.home-leaderboard-reserve
 aii.sh###link-view > center
 aii.sh##[src^="https://i.imgur.com/"]
-aii.sh,clksz.com,fusevideo.net,lnbzi.com,oii.la,srnky.com,tpi.li,twing.live##a[href][target="_blank"]
-aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##.td-post-template-default.td-container, .banner-inner
 airdrieecho.com,brantfordexpositor.ca,calgaryherald.com,calgarysun.com,canoe.com,chathamdailynews.ca,chathamthisweek.com,clintonnewsrecord.com,cochranetimes.com,cochranetimespost.ca,coldlakesun.com,communitypress.ca,countymarket.ca,countyweeklynews.ca,devondispatch.ca,draytonvalleywesternreview.com,edmontonjournal.com,edmontonsun.com,elliotlakestandard.ca,fairviewpost.com,fortmcmurraytoday.com,fortsaskatchewanrecord.com,gananoquereporter.com,goderichsignalstar.com,greybrucethisweek.ca,hannaherald.com,intelligencer.ca,kenoraminerandnews.com,kincardinenews.com,kingstonthisweek.com,lakeshoreadvance.com,leaderpost.com,leducrep.com,lfpress.com,lucknowsentinel.com,mayerthorpefreelancer.com,melfortjournal.com,midnorthmonitor.com,mitchelladvocate.com,nantonnews.com,nationalpost.com,norfolkandtillsonburgnews.com,northernnews.ca,nugget.ca,ontariofarmer.com,ottawacitizen.com,ottawasun.com,owensoundsuntimes.com,parisstaronline.com,peacecountrysun.com,pembrokeobserver.com,pinchercreekecho.com,prrecordgazette.com,recorder.ca,sarniathisweek.com,saultstar.com,saultthisweek.com,seaforthhuronexpositor.com,sherwoodparknews.com,shorelinebeacon.com,simcoereformer.ca,sprucegroveexaminer.com,standard-freeholder.com,stonyplainreporter.com,stratfordbeaconherald.com,strathroyagedispatch.com,stthomastimesjournal.com,thebeaumontnews.ca,thechronicle-online.com,thecragandcanyon.ca,thegraphicleader.com,thelondoner.ca,thepost.on.ca,theprovince.com,thestarphoenix.com,thesudburystar.com,thewhig.com,timminspress.com,timminstimes.com,todaysfarmer.ca,trentonian.ca,vancouversun.com,vermilionstandard.com,vulcanadvocate.com,wallaceburgcourierpress.com,wetaskiwintimes.com,whitecourtstar.com,wiartonecho.com,windsorstar.com,winnipegsun.com,woodstocksentinelreview.com##.featured-video
 airlive.net##.custom-html-widget.textwidget > .adsbygoogle
 airlive.net##div[id^="airli-"] > .adsbygoogle
@@ -9809,6 +9818,7 @@ fullxh.com,megaxh.com,seexh.com,unlockxh4.com,xhaccess.com,xhadult2.com,xhadult3
 fullxh.com,megaxh.com,seexh.com,unlockxh4.com,xhaccess.com,xhadult2.com,xhadult3.com,xhamster.*,xhamster1.*,xhamster10.*,xhamster11.*,xhamster12.*,xhamster13.*,xhamster14.*,xhamster15.*,xhamster16.*,xhamster17.*,xhamster18.*,xhamster19.*,xhamster20.*,xhamster2.*,xhamster3.*,xhamster4.*,xhamster42.*,xhamster46.*,xhamster5.*,xhamster7.*,xhamster8.*,xhamsterporno.mx,xhbig.com,xhbranch5.com,xhchannel.com,xhdate.world,xhlease.world,xhmoon5.com,xhofficial.com,xhopen.com,xhplanet1.com,xhplanet2.com,xhreal2.com,xhreal3.com,xhspot.com,xhtotal.com,xhtree.com,xhvictory.com,xhwebsite.com,xhwebsite5.com,xhwide5.com##ul.thumb-list-mobile > :not(.thumb-list-mobile-item--type-video)
 funnyand.com##.ad-unit-desktop
 fuqer.com##.right > .text
+fusevideo.net,twing.live##a[href][target="_blank"]
 fux.com##.autonextAd
 fwcdn.pl###clickArea
 fwcdn.pl###link-container-all
@@ -10368,7 +10378,8 @@ insider.com##.in-post-sticky:has(> .ad-wrapper)
 interactivemap.app###streamers
 interactivemap.app##.footer
 intercelestial.com##a[target="_blank"][style*="position"][rel]
-intercelestial.com##body > #soledad_wrapper > .penci-header-wrap > center[class] > :is(h4, button, br), body > #soledad_wrapper > center > form#xxc[method]:has(> input[name="ll_ct"] + input[name="ll_pop"]), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > center > :is(button, h4), body > #soledad_wrapper > .penci-single-wrapper > .penci-single-block > .penci-single-smore > #main > .theiaStickySidebar > article[id^="post"].type-post > .post-entry > #penci-post-entry-inner > div[id^="attachment_"] > center > button:others
+intercelestial.com,pahe.plus##a[href^="about:"]
+intercelestial.com,pahe.plus##html > *:not(body)
 internetretailing.com.au##.textwidget:has(> div > div[id^="IRN_Homepage_300x250"])
 interracial.com##[src^="https://www.interracial.com/player/html.php"]
 inverse.com##article .adWrapper
@@ -13081,6 +13092,7 @@ www.wp.pl##div[data-bdc="section-celebrities"] > .wp-inner-content > div:has(> d
 www.yahoo.com##.sticky[class*="top-"]:has(style)
 www.yahoo.com##div[id]:has(> div[id^="top_center-frontpage_"])
 www.youtube.com###toast:has(> #text-container > yt-formatted-string#text.yt-notification-action-renderer)
+x.com##[data-href^="/search"][data-href*="src=promoted_trend_click"]
 x.com##article[data-testid="tweet"] a[href^="https://linkneverdiel.com"]
 xanimu.com##.alrt-ver2
 xbabe.com##.bnnrs-bottom
@@ -13542,7 +13554,7 @@ zshort.*###showContainer,.textfk
 ~www.wp.pl,wp.pl,pudelek.pl,kobietyhistorii.pl,przezwieki.pl,kobietypro.pl##[class]:has(> img[role="presentation"].absolute:first-child + div):has(> .h-0:empty + script:last-child)
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 2.1k (2121) <<<<<<
+! >>>>>> 放行白名单 · 2.1k (2122) <<<<<<
 #@##adContext
 #@##adContext:not(:empty)
 #@##adSpecial
@@ -13667,9 +13679,7 @@ zshort.*###showContainer,.textfk
 @@-ad3.$domain=azure.com
 @@-ad4.$domain=azure.com
 @@-ad5.$domain=azure.com
-@@.html|$subdocument,xmlhttprequest,domain=intercelestial.com|pahe.plus
 @@.js$xmlhttprequest,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
-@@.js|$subdocument,domain=intercelestial.com|pahe.plus
 @@/1.gif?$image,~third-party,domain=kanjiku.net
 @@/2.gif?$image,~third-party,domain=kanjiku.net
 @@/@trinitymirrordigital/withnail/*prebid$script,xmlhttprequest,~third-party,domain=~glasgowlive.co.uk
@@ -13762,7 +13772,6 @@ zshort.*###showContainer,.textfk
 @@||adinplay.com/libs/aiptag/assets/adsbygoogle.js^$xmlhttprequest,domain=devast.io
 @@||adition.com/1x1.gif$xmlhttprequest,domain=joyn.de
 @@||adk.docer.pl/asrv/$subdocument,~third-party
-@@||admediacore.com/r/$subdocument,domain=intercelestial.com|pahe.plus
 @@||admin.thexyz.com/javascript/services/analytics.js$script,domain=admin.thexyz.com
 @@||adobedtm.com/*/satelliteLib-$script,domain=kia.ca|manage.linkt.com.au
 @@||adobedtm.com^*/satelliteLib-$script,domain=costco.*
@@ -14830,7 +14839,7 @@ zshort.*###showContainer,.textfk
 @@||pagead2.googlesyndication.com/pagead/managed/js/adsense/*/show_ads_impl$script,domain=busuu.com|cpu-world.com|decrypt.day|play.aidungeon.io
 @@||pagead2.googlesyndication.com/pagead/managed/js/adsense^$script,third-party,domain=fplstatistics.co.uk
 @@||pagead2.googlesyndication.com^$script,domain=bg-gledai.*|bg-gledai.video|chromeactions.com|gledaitv.*|gledaitv.fan|gledaitv.live|mixesoft.com|mycinema.pro|next-episode.net
-@@||pagead2.googlesyndication.com^$xmlhttprequest,domain=acorta-enlace.com|finanzasdomesticas.com|krunker.io
+@@||pagead2.googlesyndication.com^$xmlhttprequest,domain=acorta-enlace.com|aii.sh|clksz.com|finanzasdomesticas.com|krunker.io|lnbzi.com|oii.la|srnky.com|tpi.li
 @@||pagead2.googlesyndication.com^*/show_ads_impl.js$script,domain=extremereportbot.com
 @@||pandora.com/web-version/*.json$xmlhttprequest,~third-party
 @@||pandora.com/web-version/*_comscore.$script,~third-party
@@ -15025,6 +15034,8 @@ zshort.*###showContainer,.textfk
 @@||securepubads.g.doubleclick.net^$xmlhttprequest,domain=krunker.io
 @@||seekingalpha.com/*/captcha/$script,~third-party
 @@||seelen.io^$script,~third-party
+@@||seen.st/scripts/tr2.min.js$script,~third-party
+@@||seen.st/x/bait/$image,~third-party
 @@||segmentify.com^$domain=puma.com
 @@||seir-sanduk.com^$script,~third-party
 @@||seirsanduk.*/$script,~third-party
@@ -15603,6 +15614,8 @@ rpgbot.net,wnynewsnow.com#@#.ez-video-wrap
 saltspringexchange.com#@#.single-ad
 sankakucomplex.com#@#.scad
 scan-manga.com#@##carouselTOPContainer
+seen.st#@#._ap_adrecover_ad
+seen.st#@#.ad--p2
 sextb.*#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 sexviacam.com#@#a[href^="https://chaturbate.com/affiliates/"]
 shiropro-re.net#@##ad_link
