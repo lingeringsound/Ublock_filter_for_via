@@ -1,17 +1,17 @@
 [Adblock Plus 2.0]
-! Checksum: dfvx8yK0GONqlCtDTDVG2Q
-! Title: Ublock filter for Via(2026-12-29 08:21:05)
-! Version: 20261229082105
+! Checksum: wEdzY4rqMGLpSQFx5gb4Gw
+! Title: Ublock filter for Via(2026-12-30 05:57:54)
+! Version: 20261230055754
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-29 08:21:05
+! Last modified: 2026-12-30 05:57:54
 ! Human Count: 1.5w
-! Blocked Filters: 15653
+! Blocked Filters: 15707
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
 
 
-! >>>>>> 通配符规则 · 1.3k (1327) <<<<<<
+! >>>>>> 通配符规则 · 1.3k (1329) <<<<<<
 $script,domain=zdnet.fr,third-party
 $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.com
 &adspot_id=*&cost=0.
@@ -1165,7 +1165,9 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /watchbutton11.png$image
 /watchnew?shu=$subdocument,third-party
 /wcm/?sh=$script,third-party
+/webroot/modern_theme/img/$image,~third-party,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 /webroot/modern_theme/img/dwndbnr*$image,~third-party
+/webroot/rvpaste728.png$image,~third-party,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 /webtracking.min.js
 /werrx01/^
 /werrx01/index.html
@@ -1341,7 +1343,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.9k (6851) <<<<<<
+! >>>>>> 域名规则 · 6.9k (6903) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1478,6 +1480,7 @@ voz.vn/b/image.gif?p=$image
 ||accessaccent.com^
 ||acconsult.info/*/CHFINAL/
 ||accordo.it/cloud-assets/x/sfondi/
+||accountut.com^
 ||accuradio.com/sweeper/json/fetch/$xmlhttprequest
 ||accuradio.com/vast
 ||achang-tw.github.io^
@@ -1577,6 +1580,7 @@ voz.vn/b/image.gif?p=$image
 ||affiliates.one^$third-party
 ||afflatus.consulting/deutschepost/
 ||affluentarmyequator.com^
+||afmy-yhfy.com^
 ||after-7.net^
 ||after-noon.jp^
 ||aftop10.com^
@@ -1615,6 +1619,7 @@ voz.vn/b/image.gif?p=$image
 ||aisipc.net^
 ||aisyncad.com^
 ||aitai.biz^
+||aitaine.jp^
 ||aitimaforou.web.app^
 ||aitoolnet.com^$image,domain=novelhall.com
 ||aj2403.online^
@@ -2044,6 +2049,7 @@ voz.vn/b/image.gif?p=$image
 ||bacchuss.net^
 ||backblazeb2.com/securescriptindustriusfinanceprivate99.HTML^
 ||backend.store.eset.co.il/pub/*/ESETUnleashed_*.zip^
+||backgrounddownload.com^
 ||baeldung.com/*recovery.min.js^$script,~third-party
 ||bafybeidzp4sgidm4rvsc32fofkhbz5bdotbekov4mnwzejakvnzhhohysa.ipfs.dweb.link^
 ||bafybeiexjty7qmufu5jvbyln5ce5mue2lqw2htafc3api4wwsefxet5k54.ipfs.dweb.link^
@@ -2075,6 +2081,8 @@ voz.vn/b/image.gif?p=$image
 ||bblck.me^
 ||bblivecams.com^$subdocument,third-party
 ||bbs-7.jp^
+||bbs-glisten.com^
+||bbs-jubilant.com^
 ||bbsdx.jp^
 ||bbvaar.zeabur.app^
 ||bc.vc/mload.gif$image
@@ -2237,6 +2245,7 @@ voz.vn/b/image.gif?p=$image
 ||bm-bluemoon.com^
 ||bma-whatsapp.com^
 ||bmb-whatsapp.com^
+||bmieoahe.click^
 ||bmk-whatsapp.com^
 ||bml-whatsapp.com^
 ||bmm-whatsapp.com^
@@ -2452,6 +2461,7 @@ voz.vn/b/image.gif?p=$image
 ||camwhores.tv/contents/*/preroll$media,~third-party
 ||can2025.click^
 ||canadacentral-01.azurewebsites.net/index1.html
+||cancel2026.click^
 ||cancelaciondeseguros-*.azurewebsites.net^
 ||candycandypop.com^
 ||canpost.id-
@@ -2478,6 +2488,7 @@ voz.vn/b/image.gif?p=$image
 ||cc.ashemaletube.com/*/header-black.jpg$image
 ||ccappuccinno.com^
 ||ccd-15846.com^
+||ccer-xwfs.com^
 ||ccleaner.lat^
 ||ccleaner.lol^
 ||ccleaner.mom^
@@ -2817,6 +2828,7 @@ voz.vn/b/image.gif?p=$image
 ||colorfulromance.com^
 ||colorone.jp^
 ||column-whatsapp.com^
+||com/*-*/*.js?a=$script,~third-party,domain=learncpp.com|tetra-cube.com
 ||com/*.js|$script,third-party,domain=pornhoarder.tv|pornhoarder.tw
 ||com/*/ModalEngage|$script,third-party
 ||com/*/Sticky2,ModalEngage|$script,third-party
@@ -2846,6 +2858,7 @@ voz.vn/b/image.gif?p=$image
 ||config.fp.measure.office.com/conf/v*/*/fpconfig.min.json$script
 ||connatix.com^$script,domain=rmweb.co.uk
 ||connatix.com^$third-party
+||connect-sp.org^
 ||conohawing.com/*/outlook-
 ||consent.preference-center.com/v2/edge
 ||consent.wegotthiscovered.com^
@@ -3104,6 +3117,7 @@ voz.vn/b/image.gif?p=$image
 ||demolishwrestconclusions.com^
 ||demonhunterz.com^
 ||demonicscans.org/img/wsup.gif
+||demper.org^
 ||dendreonlawsuit.com^
 ||departdelivery.com^
 ||deploy-whatsapp.com^
@@ -3201,6 +3215,7 @@ voz.vn/b/image.gif?p=$image
 ||dnspy.org^
 ||dntds.shop^
 ||do2512.com^
+||do2601.com^
 ||doathair.com^
 ||doc*-order*adobe.glitch.me^
 ||docs.google.com/forms/d/e/1FAIpQLSfQK0eGG1JJ2vRS267yFjTI4vAwJLQsM5rNhmMA0ks31luMtQ/formResponse?usp=pp_url&entry.670406098=*&submit=Submit$subdocument,third-party,domain=scenexe2.io
@@ -3447,6 +3462,7 @@ voz.vn/b/image.gif?p=$image
 ||ets2.gr^
 ||eurostream.*/pmirror.js
 ||ev-upstart.com^
+||eve.eve--eve-dear.com^
 ||event-experiment.com^
 ||every-blanched.com^
 ||every-dark.com^
@@ -3552,6 +3568,7 @@ voz.vn/b/image.gif?p=$image
 ||fc.lc/*.html$subdocument,~third-party
 ||fc.lc/sw.js$script,~third-party
 ||fc.lc^$third-party,script
+||fearlessepic.net^
 ||featherswallet.org^
 ||febdd.info^
 ||fecebook.com^
@@ -3727,6 +3744,7 @@ voz.vn/b/image.gif?p=$image
 ||freewheelofnames.com^
 ||freyr.futurecdn.net/freyr.js
 ||friend-match.net^
+||frost-thatch.com^
 ||ft-flower.com^
 ||ftuapps.dev^
 ||ftuapps.io^
@@ -3912,6 +3930,7 @@ voz.vn/b/image.gif?p=$image
 ||go.portail-assurance.ca^
 ||go4kora.tv/assets/js/script_antiAdBlock_*.js$script,~third-party
 ||goal.starsites.fun/prisnetajne.js
+||goalworship.net^
 ||gocheck.pages.dev^
 ||gofun.jp^
 ||gog.com/productcard/users/activity/log
@@ -3924,8 +3943,11 @@ voz.vn/b/image.gif?p=$image
 ||gokinjolove.net^
 ||gokinjoscreen.com^
 ||gold-line.online^
+||gold.p2-time.com^
 ||goldbergcoins.com^
 ||goldendoghotel.com^
+||goldenft.com^
+||goldenlp.com^
 ||goldenluck.jp^
 ||goldporn.org/js/nc2nlpLCSuNoX5A.js
 ||goldsystem.com.br/amds/css/secure/dhlFR^
@@ -4097,6 +4119,7 @@ voz.vn/b/image.gif?p=$image
 ||heart-1ink.com^
 ||heartmatch.jp^
 ||heisei-g.pink^
+||helios-sols.com^
 ||help-back.info^
 ||help-for-work-*.pages.dev^
 ||helpers.publisherdesk.com/main.js
@@ -4417,6 +4440,10 @@ voz.vn/b/image.gif?p=$image
 ||inkscape.it^
 ||inmotiongmbh.com^
 ||inmotionhosting.com/~myapp/grass_air/
+||inoinoriris.com^
+||inoinoris.com^
+||inonoinorias.com^
+||inorinorinos.com^
 ||input-whatsapp.com^
 ||insolvency-development.co.uk^
 ||inspirationhistorical.com^
@@ -4476,6 +4503,7 @@ voz.vn/b/image.gif?p=$image
 ||izerokoi.jp^
 ||izmncdnboxuse*.b-cdn.net^
 ||jameeltips.us^$third-party
+||james-halo.com^
 ||jamjamjam.biz^
 ||japan-pairs.com^
 ||japanhotties.jp^
@@ -4530,6 +4558,7 @@ voz.vn/b/image.gif?p=$image
 ||joinhoney.com/evs
 ||joker-whatsapp.com^
 ||jorpetz.com/kahitano/banner.gif
+||joshdlkja4f.site^
 ||journey-of-truth.com^
 ||jp.rian-rian.com^
 ||jp24tv.live^
@@ -4586,6 +4615,7 @@ voz.vn/b/image.gif?p=$image
 ||kaiunraw.com^
 ||kakamanga.com/vendor/widget/loader.js
 ||kakarotfoot.ru/player/lib.js
+||kakuri2026.click^
 ||kalkulyator.com^
 ||kamiwatari.com^
 ||kanbbs.net^
@@ -4617,6 +4647,7 @@ voz.vn/b/image.gif?p=$image
 ||keiunkan.com^
 ||kemono.party/js/script.js
 ||kerapoxy.*/js/baf.js$script
+||kernelprevail.com^
 ||kexornero.co.in^
 ||keychron.in/wp-includes/certificates/home^
 ||kgms.top^
@@ -4884,12 +4915,14 @@ voz.vn/b/image.gif?p=$image
 ||lottery37-fct.com^
 ||love-letter-dm.com^
 ||love-letter.info^
+||love.pure-iron.net^
 ||love2-mail.com^
 ||love7date.info^
 ||loveaholics.com^
 ||lovecatcher2025.com^
 ||lovee-idol.tokyo^
 ||loveju.net^
+||lovelowi.com^
 ||loveri.net^
 ||lovers-line.com^
 ||loveru.jp^
@@ -4899,6 +4932,7 @@ voz.vn/b/image.gif?p=$image
 ||lovewish.jp^
 ||lovez.jp^
 ||low-house.com^
+||lowelovi.com^
 ||lowendbox.com/media/banner/$subdocument
 ||lpartner.jp^
 ||lpfweb-whatsapp.com^
@@ -5494,6 +5528,7 @@ voz.vn/b/image.gif?p=$image
 ||nosubapp.com/ad/push
 ||nosubapp.com/api/heartbeat
 ||notatnikonline.com^
+||notedlocate.net^
 ||notepad2.com^
 ||nothingtoxic.com/aff/chaturbate/
 ||notificationbyfacebook.
@@ -5580,6 +5615,7 @@ voz.vn/b/image.gif?p=$image
 ||okteve.com/xplay/ad-serve.php
 ||okteve.com/xplay/embed-beacon.php
 ||okx-whatsaop.com^
+||ol08-birthmoon.orakuru-letter-lp.com^
 ||olive-ft.jp^
 ||olive121407.studio.site^
 ||olt-nw.com^
@@ -5649,6 +5685,7 @@ voz.vn/b/image.gif?p=$image
 ||opsset-whatsapp.com^
 ||optable.co^$third-party
 ||optimizely.com^$domain=mindbodygreen.com
+||orakuru-letter.com^
 ||orange-connexion*.godaddysites.com^
 ||orange234.wixsite.com^
 ||orange53.yolasite.com^
@@ -5671,6 +5708,7 @@ voz.vn/b/image.gif?p=$image
 ||organic-package.com^
 ||orgasm.com/images/girl3.jpg
 ||ot2512.com^
+||ot2601.com^
 ||otakukan.com/sw.js$script,~third-party
 ||otakuplay.jp^
 ||otakurabu.jp^
@@ -5746,8 +5784,7 @@ voz.vn/b/image.gif?p=$image
 ||pages.dev/webs.mp4
 ||pages.dev/yaketsuku.mp3
 ||pages.dev^$script,domain=1shows.ru|enma.lol|rgshows.ru
-||pahe.plus/js/footer-touch.js$script,~third-party
-||pahe.plus/js/gallery-fields.js$script,~third-party
+||pahe.plus/cloud_theme/build/js/script-$xmlhttprequest,domain=pahe.plus
 ||painaltube.com/min/747b35c9/painaltube/p/
 ||painaltube.com/widget/chaturbate_cam.php?
 ||paintnet.es^
@@ -5802,9 +5839,11 @@ voz.vn/b/image.gif?p=$image
 ||paytrace-app.co.com^
 ||paywall.folha.uol.com.br/wall.jsonp?callback=paywall.inicio$domain=blogfolha.uol.com.br|educacao.uol.com.br|folha.uol.com.br
 ||pbc.nypost.com^
+||pc-he12.com^
 ||pc.mt3sys.com^
 ||pc1968.onrender.com^
 ||pc2512.com^
+||pc2601.com^
 ||pcapp.store^
 ||pccare-360.cn^
 ||pccdirect.site^
@@ -5845,6 +5884,7 @@ voz.vn/b/image.gif?p=$image
 ||pexelsx.net^
 ||pexls.net^
 ||pfj.anbilip4.com^
+||pg-kakuri26.click^
 ||pgk.te1p-a4ir.com^
 ||pharmaceutical-technology.com/wp-content/*skin.jpg$image
 ||phase-whatsapp.com^
@@ -6022,6 +6062,7 @@ voz.vn/b/image.gif?p=$image
 ||power-toys.com^
 ||poweredbyliquidfire.mobi^
 ||powertoys.app^
+||pp2612as.com^
 ||ppcent.org^
 ||ppcnqq.com^
 ||ppstatic.pl/*/reklama.js$script,domain=dziennikbaltycki.pl|dzienniklodzki.pl|dziennikpolski24.pl|dziennikzachodni.pl|echodnia.eu|expressbydgoski.pl|expressilustrowany.pl|gazetakrakowska.pl|gazetalubuska.pl|gazetawroclawska.pl|gk24.pl|gloswielkopolski.pl|gol24.pl|gp24.pl|gra.pl|gs24.pl|kurierlubelski.pl|motofakty.pl|naszemiasto.pl|nowiny24.pl|nowosci.com.pl|nto.pl|polskatimes.pl|pomorska.pl|poranny.pl|sportowy24.pl|strefaagro.pl|strefabiznesu.pl|stronakobiet.pl|telemagazyn.pl|to.com.pl|wspolczesna.pl
@@ -6126,6 +6167,7 @@ voz.vn/b/image.gif?p=$image
 ||punemirror.com/api/v1$xmlhttprequest,~third-party
 ||pupok.link^
 ||pure-ppre-r.com^
+||pure.mail-ash.com^
 ||purplex.app/js/gqad.js$script
 ||purring-wood-magnolia.glitch.me^
 ||push-me-once.com^
@@ -6307,6 +6349,7 @@ voz.vn/b/image.gif?p=$image
 ||restomp-excity.online^
 ||retdaz.fun^
 ||retraitedz.com^
+||retro-showacircle.net^
 ||revanced-extended.com^$domain=~revanced.app
 ||revancedapk.$domain=~revanced.app
 ||revancedapp.$domain=~revanced.app
@@ -6410,6 +6453,7 @@ voz.vn/b/image.gif?p=$image
 ||s.yimg.com/ss/analytics3.js$domain=~yahoo.com
 ||s0-greate.net^$third-party
 ||s0fast.net^
+||s1-shoshowa.org^
 ||s3.amazonaws.com/*_singlesigninh.html^
 ||s3.amazonaws.com/callloop/banners/$third-party,image
 ||s3.amazonaws.com/dmas-public/revcontent/bundle.js
@@ -6444,6 +6488,7 @@ voz.vn/b/image.gif?p=$image
 ||safety-profiles-fb-ads-*.vercel.app^
 ||sageattention.com^
 ||sagou.com.cn^
+||saint-gmn.com^
 ||sakura-fund.com^
 ||sale24-pills.com^
 ||salon1999.net^
@@ -6539,6 +6584,7 @@ voz.vn/b/image.gif?p=$image
 ||sentry.efabrica.sk^
 ||senuti.org^
 ||ser-*-host.store/v*/megamax-*-tag.js^
+||seraphia.site^
 ||sered.net^$third-party
 ||serev.net^
 ||serialsoft.org^
@@ -6847,6 +6893,8 @@ voz.vn/b/image.gif?p=$image
 ||stargate-spiritual.com^
 ||stargate-spiritual.net^
 ||starrgate.co.jp^
+||start-jeat.com^
+||start1123.com^
 ||startgaming.net/*&utm_source
 ||startgaming.net/*affil=Torrentgalaxy
 ||startpage.com/clev
@@ -7176,7 +7224,6 @@ voz.vn/b/image.gif?p=$image
 ||testra*-covid.weebly.com^
 ||testsieger.de/native-retail-media/pdp/brand-banner/
 ||testsieger.de/native-retail-media/pdp/brand-showcase/
-||tetra-cube.com/app-*.js?a=
 ||tetra-cube.com/bundle/dgxlu/
 ||textmatchcut.app/ad-gate.js
 ||texto.click^$third-party
@@ -7365,6 +7412,7 @@ voz.vn/b/image.gif?p=$image
 ||tronssan.github.io^
 ||trr59rrt.com^
 ||trripwire.com^
+||true-connection.jp^
 ||trueachievements.com/tgn/ana?*page_view
 ||truecrypt.fr^
 ||trustwallet-app.io^
@@ -7392,6 +7440,7 @@ voz.vn/b/image.gif?p=$image
 ||tucson.com/shared-content/art/tncms/api/access.*.js
 ||tugonoyoi.com^
 ||tumalabo.net^
+||tumble-wool.com^
 ||turboadblocker.com^
 ||turtleclient.xyz^
 ||tusfiles.com/sw.js$script,~third-party
@@ -7430,6 +7479,7 @@ voz.vn/b/image.gif?p=$image
 ||udc.yahoo.com^
 ||udp-whatsapp.com^
 ||udpip-whatsapp.com^
+||ueac-eafj.com^
 ||ugfdwmausxfy.net^
 ||uhdmovies.*/onewinpop.js
 ||ui-wp.dev^
@@ -7467,6 +7517,7 @@ voz.vn/b/image.gif?p=$image
 ||uniproject.substack.com^
 ||uniqlo-nz.com^
 ||united-infos.net^$domain=gmx.*|web.de
+||universe-tokyo.info^
 ||unlepre.jp^
 ||unmei-shinpi.jp^
 ||unnajd.com^
@@ -7640,6 +7691,7 @@ voz.vn/b/image.gif?p=$image
 ||vintagenudes.pro/js/aQCeo5xWBGKc6Uv0xe.js
 ||violation-*.surge.sh^
 ||vip-salon.net^
+||vip-user.com^
 ||viper.to/clientscript/popcode_
 ||viper.to/clientscript/poptrigger_
 ||vipsunglassesindia.in^
@@ -7717,6 +7769,7 @@ voz.vn/b/image.gif?p=$image
 ||washpost.nile.works^
 ||watch-my-gf.com/images/bear.png
 ||watch-series.*/sw.js$script,~third-party
+||watch-wordle.com^
 ||watchadsfree.com^
 ||watchanimeworld.in/wp-content/plugins/adblock
 ||watchfreejavonline.co/*.gif$image,~third-party
@@ -7952,6 +8005,7 @@ voz.vn/b/image.gif?p=$image
 ||www.spiritualheal.net^
 ||www.techpowerup.com/reviyuu/$image,~third-party
 ||www.urami.net^
+||www.wellmarry.com^
 ||www.whitemagic.jp^
 ||www.youtube.com/@melonitysoft/
 ||www.youtube.com/@pengwincheat/
@@ -10377,8 +10431,9 @@ insidemarketing.it##.homeBannerMax
 insider.com##.in-post-sticky:has(> .ad-wrapper)
 interactivemap.app###streamers
 interactivemap.app##.footer
+intercelestial.com##a
 intercelestial.com##a[target="_blank"][style*="position"][rel]
-intercelestial.com,pahe.plus##a[href^="about:"]
+intercelestial.com##body > *:not(#soledad_wrapper)
 intercelestial.com,pahe.plus##html > *:not(body)
 internetretailing.com.au##.textwidget:has(> div > div[id^="IRN_Homepage_300x250"])
 interracial.com##[src^="https://www.interracial.com/player/html.php"]
@@ -12055,6 +12110,7 @@ shemalez.*##.content > div > .wrapper + div[class]
 shemalez.*##.underplayer-review
 shemalez.*##.video-page__content > .left  + div[class]
 shemalez.*##.video-tube-friends + div[class]
+shikisai-test.pages.dev###adpair
 shineads.*##.entry-header
 shineads.*##[href="https://app.toolsmeen.com/signup/semrush"]
 shineads.*##[href="https://www.shineads.in/hostarmada"]
@@ -13091,8 +13147,6 @@ www.wp.pl##.max-w-mobile > div[class]:has(> div > div > iframe)
 www.wp.pl##div[data-bdc="section-celebrities"] > .wp-inner-content > div:has(> div:first-child > a[href^="https://www.wp.pl/"]:only-child > img:only-child)
 www.yahoo.com##.sticky[class*="top-"]:has(style)
 www.yahoo.com##div[id]:has(> div[id^="top_center-frontpage_"])
-www.youtube.com###toast:has(> #text-container > yt-formatted-string#text.yt-notification-action-renderer)
-x.com##[data-href^="/search"][data-href*="src=promoted_trend_click"]
 x.com##article[data-testid="tweet"] a[href^="https://linkneverdiel.com"]
 xanimu.com##.alrt-ver2
 xbabe.com##.bnnrs-bottom
