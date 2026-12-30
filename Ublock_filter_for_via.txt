@@ -1,17 +1,17 @@
 [Adblock Plus 2.0]
-! Checksum: wEdzY4rqMGLpSQFx5gb4Gw
-! Title: Ublock filter for Via(2026-12-30 05:57:54)
-! Version: 20261230055754
+! Checksum: 0+71iEvOI81axyYuaO7dqA
+! Title: Ublock filter for Via(2026-12-30 12:10:50)
+! Version: 20261230121050
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-30 05:57:54
+! Last modified: 2026-12-30 12:10:50
 ! Human Count: 1.5w
-! Blocked Filters: 15707
+! Blocked Filters: 15720
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
 
 
-! >>>>>> 通配符规则 · 1.3k (1329) <<<<<<
+! >>>>>> 通配符规则 · 1.3k (1327) <<<<<<
 $script,domain=zdnet.fr,third-party
 $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.com
 &adspot_id=*&cost=0.
@@ -1165,9 +1165,7 @@ $subdocument,~third-party,domain=pornhub-sexfilme.net|pornojenny.net|pornoleon.c
 /watchbutton11.png$image
 /watchnew?shu=$subdocument,third-party
 /wcm/?sh=$script,third-party
-/webroot/modern_theme/img/$image,~third-party,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 /webroot/modern_theme/img/dwndbnr*$image,~third-party
-/webroot/rvpaste728.png$image,~third-party,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 /webtracking.min.js
 /werrx01/^
 /werrx01/index.html
@@ -1343,7 +1341,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.9k (6903) <<<<<<
+! >>>>>> 域名规则 · 6.9k (6911) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1896,6 +1894,7 @@ voz.vn/b/image.gif?p=$image
 ||armour-inc-down.net^
 ||arrakis2.com^
 ||arrow-fortune.com^
+||arwf.org^
 ||arzaeterna.com^
 ||as-i4.com.cn^
 ||as25ap.com^
@@ -5784,6 +5783,11 @@ voz.vn/b/image.gif?p=$image
 ||pages.dev/webs.mp4
 ||pages.dev/yaketsuku.mp3
 ||pages.dev^$script,domain=1shows.ru|enma.lol|rgshows.ru
+||pahe.ink/wp-content/plugins/pt-content-views-pro/public/img/2016/03/d86f072ac6b0af2763e4b6a71e9cb918_jpg_75-165x253.jpg
+||pahe.ink/wp-content/plugins/pt-content-views-pro/public/img/2019/07/63e4b6a71e9cb918f8354216bbba819f_jpg_75-165x253.jpg
+||pahe.ink/wp-content/plugins/pt-content-views-pro/public/img/2020/07/0279bc17f93543a963e4b6a71e9cb918_webp_75-165x253.jpg
+||pahe.ink/wp-content/uploads/2016/11/0e61de10b720150d63e4b6a71e9cb918_webp_75-165x253.jpg
+||pahe.ink/wp-content/uploads/2020/10/2113ac007ea8c8c363e4b6a71e9cb918_jpg_75-165x253.jpg
 ||pahe.plus/cloud_theme/build/js/script-$xmlhttprequest,domain=pahe.plus
 ||painaltube.com/min/747b35c9/painaltube/p/
 ||painaltube.com/widget/chaturbate_cam.php?
@@ -6511,6 +6515,7 @@ voz.vn/b/image.gif?p=$image
 ||saving-guard.com^
 ||sb-z-uzou-fukunoturu.discover-news.tokyo^
 ||sbfw.work^
+||sbs-files.site^
 ||scandichotels.com/Static/js/tracking/tracking-data-init.js^$script,~third-party
 ||scanlonchiro.com^
 ||schema-whatsapp.com^
@@ -7262,6 +7267,7 @@ voz.vn/b/image.gif?p=$image
 ||thevidhd.*/sw.js$script,~third-party
 ||theweddingmahotsav.com^
 ||third-party.com^
+||thothd.com/ads/native/
 ||thread-whatsapp.com^
 ||threeneptuneboot.com^
 ||thrive-invest.jp^
@@ -8249,7 +8255,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5028) <<<<<<
+! >>>>>> 网站单独规则 · 5.0k (5033) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -10431,10 +10437,14 @@ insidemarketing.it##.homeBannerMax
 insider.com##.in-post-sticky:has(> .ad-wrapper)
 interactivemap.app###streamers
 interactivemap.app##.footer
-intercelestial.com##a
+intercelestial.com###main > .theiaStickySidebar > .post > .container-single
+intercelestial.com###penci-post-entry-inner > *:not(center)
+intercelestial.com###soledad_wrapper > :is(.penci-home-popular-posts, .container.penci_sidebar)
+intercelestial.com###xxc > div:has(a)
+intercelestial.com##.penci-header-wrap > div:has(a[target="_blank"])
+intercelestial.com##a[href^="https://ardance.org/"]
 intercelestial.com##a[target="_blank"][style*="position"][rel]
-intercelestial.com##body > *:not(#soledad_wrapper)
-intercelestial.com,pahe.plus##html > *:not(body)
+intercelestial.com##div:has(> a[href^="https://ardance.org/"]:only-child)
 internetretailing.com.au##.textwidget:has(> div > div[id^="IRN_Homepage_300x250"])
 interracial.com##[src^="https://www.interracial.com/player/html.php"]
 inverse.com##article .adWrapper
@@ -10738,7 +10748,7 @@ limerickleader.ie###abr_purchase_div
 limetorrents.*##[href^="/fast.php"]
 limetorrents.*##[href^="https://affiliate.rusvpn.com/"]
 limetorrents.*##div:has(> div > a[href^="/leet/?"])
-linegee.net,intercelestial.com,teknoasian.com##.right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*="s0-greate"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption
+linegee.net,teknoasian.com##.right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*="s0-greate"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption
 linfoweb.com##ins.adsbygoogle-wrapper
 link-to.net##.ad-block-1
 link.paid4link.com##.card
@@ -11371,7 +11381,6 @@ paginadanoticia.com.br##.banner-img
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="adfractal.com"]
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="admediacore.com"]
 pahe.plus##[href*=".js"]
-pahe.plus##footer, .text-left, #link-view > [href], .box-main > [href]
 painaltube.com##.widget > div.widget
 palcomix.com##table[width="800"]:has(img[src^="../ads/"])
 pallabmobile.in##a[class][href="#"] img
@@ -12521,6 +12530,8 @@ thevidhd.*##.video_batman
 thevidhd.*##h1
 thingiverse.com##[class*="ThingPage__topAd"]
 thingiverse.com##[class^="ItemCardContainer__itemCard"]:has(> [title="Advertisement"])
+thothd.com##.nt-ad
+thothd.com##.thd-nat1
 thotpacks.xyz###popconlkr
 thots.tv##[style="inset: 0px; overflow: hidden; background: transparent; position: absolute; display: block;"]
 threenow.co.nz##.EpisodeAdBlockerWarning
@@ -13608,7 +13619,7 @@ zshort.*###showContainer,.textfk
 ~www.wp.pl,wp.pl,pudelek.pl,kobietyhistorii.pl,przezwieki.pl,kobietypro.pl##[class]:has(> img[role="presentation"].absolute:first-child + div):has(> .h-0:empty + script:last-child)
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 2.1k (2122) <<<<<<
+! >>>>>> 放行白名单 · 2.1k (2124) <<<<<<
 #@##adContext
 #@##adContext:not(:empty)
 #@##adSpecial
@@ -13713,6 +13724,7 @@ zshort.*###showContainer,.textfk
 @@*$image,domain=a2zupload.com
 @@*$image,script,xmlhttprequest,domain=japscan.*|japscan.foo|japscan.lol|japscan.si|japscan.vip
 @@*$image,xmlhttprequest,domain=bg-gledai.*|gledaitv.*|cdn.gledaitv.*|bg-gledai.video|gledaitv.fan|gledaitv.live
+@@*$image,~third-party,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
 @@*$media,domain=camvideos.org|camwhores.tv
 @@*$script,domain=decompiler.com
 @@*$script,image,stylesheet,third-party,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
@@ -15605,6 +15617,7 @@ indiatimes.com#@#a[onclick*="/click.htm?"]
 indiatimes.com#@#div:has(> div[id^="div-gpt-ad-"])
 infogenyus.top,saboroso.blog#@#.ad-unit:not(.adsbox, .text-ad, .textads):not([style^="width: 1px; height: 1px; position: absolute;"])
 instapundit.com#@#.postad
+intercelestial.com#@#a[target="_blank"][style*="position"][rel]
 iphoneincanada.ca#@#a[href^="https://click.linksynergy.com/fs-bin/"]
 iwin.com#@##sponsorText
 japan-webike.*,webike.*,webike-china.cn#@#.ad_box
