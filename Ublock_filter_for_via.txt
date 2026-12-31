@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: ZCvqF19M/KmmWrIKIP/NNg
-! Title: Ublock filter for Via(2026-12-31 05:43:51)
-! Version: 20261231054351
+! Checksum: bk5Np/luMg7K52X+Pq8qPQ
+! Title: Ublock filter for Via(2026-12-31 12:21:28)
+! Version: 20261231122128
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-31 05:43:51
+! Last modified: 2026-12-31 12:21:28
 ! Human Count: 1.5w
 ! Blocked Filters: 15759
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
@@ -14230,7 +14230,7 @@ zshort.*###showContainer,.textfk
 @@||cds.connatix.com/*/player.renderer.$third-party,script
 @@||cds.connatix.com/p/*/connatix.playspace.dc.js^$script,third-party,domain=adweek.com
 @@||cds.connatix.com/p/*/elements.ui.$third-party,script
-@@||centratag.com^$xmlhttprequest,domain=cuttty.com|exeygo.com
+@@||centratag.com^$xmlhttprequest,script,domain=cuttty.com|exeygo.com
 @@||challenge.seyra.online/challenge.js?api_key=$script
 @@||challenges.cloudflare.com/cdn-cgi/$subdocument,domain=dropmms.*
 @@||challenges.cloudflare.com/turnstile/$third-party,script
