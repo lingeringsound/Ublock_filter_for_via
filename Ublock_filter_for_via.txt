@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: lwjz2V1h5k/puyihZUohWQ
-! Title: Ublock filter for Via(2027-01-01 12:39:57)
-! Version: 20270101123957
+! Checksum: j0Wo14F3+8ye74+IoNWVPg
+! Title: Ublock filter for Via(2027-01-02 05:53:07)
+! Version: 20270102055307
 ! Expires: 12 hours (update frequency)
-! Last modified: 2027-01-01 12:39:57
+! Last modified: 2027-01-02 05:53:07
 ! Human Count: 1.5w
-! Blocked Filters: 15769
+! Blocked Filters: 15776
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1342,7 +1342,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.9k (6927) <<<<<<
+! >>>>>> 域名规则 · 6.9k (6929) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -1570,7 +1570,6 @@ voz.vn/b/image.gif?p=$image
 ||advertising.civitai.com^$xmlhttprequest
 ||advertising.com^$third-party
 ||advidates.com^
-||adwell.app/sdk.js
 ||adxcel.com^
 ||aeru.tv^
 ||aeru365.jp^
@@ -2594,6 +2593,7 @@ voz.vn/b/image.gif?p=$image
 ||cdn77.org^$third-party,domain=pricebefore.com
 ||cdnandroadu.b-cdn.net/wp-content/uploads/*_720x480_$media
 ||cdnbot-whatsapp.com^
+||cdnbox8.com/renditions/v1/otakufans/embed-ads/
 ||cdnchat-whatsapp.com^
 ||cdncloud-whatsapp.com^
 ||cdnedge-whatsapp.com^
@@ -2758,6 +2758,7 @@ voz.vn/b/image.gif?p=$image
 ||cloudinaryy.net^
 ||cloudinery.net^
 ||cloudiniry.net^
+||cloudiva-zone.com^
 ||cloudlink-whatsapp.com^
 ||cloudmax.jp^
 ||cloudnaery.net^
@@ -2775,7 +2776,7 @@ voz.vn/b/image.gif?p=$image
 ||cluster.*^domain=xhamster$xmlhttprequest
 ||cluster.xhamster.$xmlhttprequest
 ||clustrmaps.com^$third-party
-||clvrads.com^$domain=exeygo.com
+||clvrads.com^$domain=cuttty.com|exeygo.com
 ||cm.bilibili.com/cm/api/$xmlhttprequest
 ||cmp.*.no^*/metrics/
 ||cmp.dmgprivacyint.co.uk/locationjson.html
@@ -4307,6 +4308,8 @@ voz.vn/b/image.gif?p=$image
 ||ide.it/wp-content/uploads/siteground-optimizer-assets/siteground-optimizer-combined-js-
 ||idhnochalter.wixsite.com^
 ||idlixku.com/*/ads/
+||idlixku.com/api/homepage/banner-selection$xmlhttprequest,~third-party
+||idlixku.com/api/web-observations$xmlhttprequest,~third-party
 ||ids-whatsapp.com^
 ||if.chrismtilbury.com^$script,xmlhttprequest,domain=intercelestial.com|pahe.plus|srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 ||iflirts.com^
@@ -5719,6 +5722,7 @@ voz.vn/b/image.gif?p=$image
 ||orgasm.com/images/girl3.jpg
 ||ot2512.com^
 ||ot2601.com^
+||otakufans.net/embed/ad/
 ||otakukan.com/sw.js$script,~third-party
 ||otakuplay.jp^
 ||otakurabu.jp^
@@ -5795,11 +5799,6 @@ voz.vn/b/image.gif?p=$image
 ||pages.dev/yaketsuku.mp3
 ||pages.dev^$script,domain=1shows.ru|enma.lol|rgshows.ru
 ||pahe.ink/wp-content/plugins/$stylesheet,~third-party,domain=pahe.ink
-||pahe.ink/wp-content/plugins/pt-content-views-pro/public/img/2016/03/d86f072ac6b0af2763e4b6a71e9cb918_jpg_75-165x253.jpg
-||pahe.ink/wp-content/plugins/pt-content-views-pro/public/img/2019/07/63e4b6a71e9cb918f8354216bbba819f_jpg_75-165x253.jpg
-||pahe.ink/wp-content/plugins/pt-content-views-pro/public/img/2020/07/0279bc17f93543a963e4b6a71e9cb918_webp_75-165x253.jpg
-||pahe.ink/wp-content/uploads/2016/11/0e61de10b720150d63e4b6a71e9cb918_webp_75-165x253.jpg
-||pahe.ink/wp-content/uploads/2020/10/2113ac007ea8c8c363e4b6a71e9cb918_jpg_75-165x253.jpg
 ||painaltube.com/min/747b35c9/painaltube/p/
 ||painaltube.com/widget/chaturbate_cam.php?
 ||paintnet.es^
@@ -5875,6 +5874,7 @@ voz.vn/b/image.gif?p=$image
 ||peacocktv.com/*/tracking/
 ||pearos.xyz/assets/adblock-detector.js
 ||peazip.com^
+||peeplayer.com/api/view/
 ||peetube.cc/*.php|$script
 ||pelispedia.*/*sw.js$script,~third-party
 ||pemesanan*.glowz.my.id^
@@ -6840,6 +6840,7 @@ voz.vn/b/image.gif?p=$image
 ||soundcloudapp.com^
 ||sources.network^
 ||sowgou.com.cn^
+||sowve.com^$domain=cuttty.com|exeygo.com
 ||sp.booking.com^$domain=thecrazytourist.com
 ||space-high.com^
 ||spacesniffer.app^
@@ -7966,6 +7967,7 @@ voz.vn/b/image.gif?p=$image
 ||windscompassdenial.com^
 ||winexp.app^
 ||winfr-wtc.com^
+||wingsmob.com^$xmlhttprequest,domain=cuttty.com|exeygo.com
 ||wingtalks.com^
 ||winsetupfromusb.org^
 ||wintoys.app^
@@ -8272,7 +8274,7 @@ voz.vn/b/image.gif?p=$image
 ||zzlocalsquared.com^
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 5.0k (5050) <<<<<<
+! >>>>>> 网站单独规则 · 5.1k (5053) <<<<<<
 %3C?php%20echo%20substr(md5(microtime()),0,rand(10,30));?%3E&
 *###target.pk-page-ready > #sales-banner
 *##.ads_all > .ads_w
@@ -8533,6 +8535,7 @@ amindi.info##.fb-popup
 amnews.com###div-gpt-ad-instory-bottom
 ampproject.net,ndtv.com##.trc-content-sponsored
 androidadult.com###slidevideo
+androidadult.com###vs-floating-ad
 androidadult.com##[alt="ads"]
 androidauthority.com##aside > div > div > div > div > div:has(> div:only-child:empty)
 androidauthority.com##aside > div > div:empty
@@ -8676,7 +8679,8 @@ assettoworld.com##.nitro-ads
 asyaanimeleri.pw,blsplayer.com,brbeast.com,flyplayer.xyz,godriveplayer.com,javplayers.com##.pppx
 atdhe.*###bannerInCenter
 atdhe.*##[href^="https://horti.brovada.eu/"]
-aternos.org###placement-takeover
+aternos.org##body > #placement-takeover
+aternos.org##body > .body .instream
 atglinks.com##.blog-item, .separator, .banner-inner, .box-main > [href], #footer
 atglinks.com##.row > .banner.banner-captcha:has(iframe)
 atglinks.com##body > div[style*="width:300px;height:250px"]:has(a[href][target="_blank"])
@@ -9225,6 +9229,8 @@ curvyfemales.com##.im-show
 cutearn.net##[src^="https://i.ibb.co/"]
 cutearn.net##section.short
 cuttty.com,exeygo.com##.steps-to-earn, .flex.share-icons-container, .register-banner, fieldset, .partners-container, .actions, .earning-steps, article:has(p), footer, header
+cuttty.com,exeygo.com##[style*="--rdata"]
+cuttty.com,exeygo.com##body > div[id^="clever-"]
 cybar.to##.hbu-banner,.ad-button-container
 cyberdefensemagazine.com###bsaIframe
 cyberdefensemagazine.com##[href^="https://www.coresecurity.com/"]
@@ -9569,7 +9575,6 @@ exactpay.online##iframe[src^="https://cryptocoinsad.com/"]
 excite.co.jp###exCollaboration
 exe.app##.banner-page > .short
 exeo.app##.actions, .earning-steps ~*, .earning-steps, header, footer, .ad-element
-exeygo.com##body > div[id^="clever-"]
 expres.cz###main > table[id][class*=" "]:has(td > div[class] > div[id] > script)
 expres.cz##div[id][class*=" "]:has(> div[class]:not([id]) > span:empty)
 expres.cz,idnes.cz,lidovky.cz##a[href^="https://servix.idnes.cz/data.aspx?"]
@@ -10464,6 +10469,7 @@ intercelestial.com###soledad_wrapper > :is(.penci-home-popular-posts, .container
 intercelestial.com###xxc > div:has(a > *)
 intercelestial.com##.penci-header-wrap > div:has(a[target="_blank"] > *)
 intercelestial.com##.penci-header-wrap:has(> center) ~ .penci-single-wrapper :is(#sidebar, .post-related, .post-comments, .post-pagination, .post-tags, .tags-share-box, .penci-breadcrumb)
+intercelestial.com##:is(center :is(img, picture, svg), :is(center, center > :is(h4, form)) > :not(form, .icx9, .myButton, :has(.myButton, input)) :is([style], [class]))
 intercelestial.com##:is(center, center > :is(h4, form)) > [style]:not(form, .icx9, :has(.myButton, input))
 intercelestial.com##a[href^="https://ardance.org/"]
 intercelestial.com##a[target="_blank"][style*="position"][rel]
@@ -11331,6 +11337,7 @@ ohentai.org##[class^="listleaderboardcontainer"]
 okanime.*###calque
 okazuch.site###custom_html-30
 okstream.*##[id^="click"]
+okteve.com,romsmania.games##.widget_block
 okutta.net##.article__footer > div[style="height:500px; overflow-y:scroll;"]
 olx.in###main_content div[class]:has(> .baxter-style-dfp-default-default)
 omegascans.org##.ai-top-bar
@@ -11408,6 +11415,7 @@ pahe.ink##:is(.inner-wrapper, #main-content, .content, .cat-box, .cat-box-conten
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="adfractal.com"]
 pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="admediacore.com"]
 pahe.plus##:is(#link-view, .box-main) > [style]:not(p, :has(.btn, input))
+pahe.plus##:is(:is(#link-view, .box-main) :is(img, picture, svg), :is(#link-view, .box-main) > :not(p, #countdown, .btn, :has(.btn, input, .get-link, #captchaShortlink)) :is([style], [class]))
 pahe.plus##[href*=".js"]
 painaltube.com##.widget > div.widget
 palcomix.com##table[width="800"]:has(img[src^="../ads/"])
@@ -11950,7 +11958,6 @@ rockit.it##.articolo-body-text-banner
 rockmods.net##.download-btn-group > a[href*="/4/"].simple-btn
 romhustler.org##.tower_ad_desktop
 romsdl.net##a[rel="nofollow noreferrer noopener"][target="_blank"]
-romsmania.games##.widget_block
 romsmania.games##span[data-ez-ph-id]
 romspedia.com###ad2
 rookieroad.com###right-col
@@ -12258,9 +12265,6 @@ sms24.*##.ado-header
 sms24.*##body > div[style^="position: fixed; z-index: 1000"]
 snapinsta.to###dlModal
 so1.asia##.pietimer
-socialxup.com##[data-track] a
-socialxup.com##div[role="complementary"] > div > div > div:not(:has(> a[data-track-context]))
-socialxup.com##p:has(a[href*="xdepot.link"])
 socigames.com##.socig-target
 socks24.org##[href^="http://www.linkev.com/"]
 sofaflix.icu##[aria-label*="Quảng cáo"]
@@ -12310,6 +12314,7 @@ spaste.com##h5:has(> a[href^="javascript:"])
 spaziogames.it##div[id^="widgetbay-placeholder"]
 speedof.me##.api-ad-footer
 speedof.me##.background-container > [class*="-"]:not([id]):not([aria-label]):not([style]):not([role]):not([class*=" "],[class*="menu"],[class*="content"],[class*="progress"])
+speedporn.net##.spt-eov
 speedtest.net###modal-overlay
 speedtest.net##.eot-dd-content
 speedtest.net##div[data-view-name="mobile"] div.mobile-pretest
@@ -13653,7 +13658,7 @@ zshort.*###showContainer,.textfk
 ~www.wp.pl,wp.pl,pudelek.pl,kobietyhistorii.pl,przezwieki.pl,kobietypro.pl##[class]:has(> img[role="presentation"].absolute:first-child + div):has(> .h-0:empty + script:last-child)
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 2.1k (2139) <<<<<<
+! >>>>>> 放行白名单 · 2.1k (2141) <<<<<<
 #@##adContext
 #@##adContext:not(:empty)
 #@##adSpecial
@@ -14253,7 +14258,7 @@ zshort.*###showContainer,.textfk
 @@||cimanow.cc^$script,~third-party
 @@||cinemaclock.com^$script,~third-party
 @@||citi.com/cards/*/tracking.js$script
-@@||cleverwebserver.com^$script,image,domain=exeygo.com
+@@||cleverwebserver.com^$script,image,domain=cuttty.com|exeygo.com
 @@||click.allkeyshop.com/*&source=allkeyshop.com
 @@||click.redditmail.com^*ref_source=email
 @@||client.perimeterx.net/PXzYvFOXaC/main.min.js$script,domain=chegg.com
@@ -15463,6 +15468,8 @@ zshort.*###showContainer,.textfk
 @@||widgets.trustedshops.com/reviews/tsSticker/$domain=sportnahrung-engel.de
 @@||wikia.nocookie.net/*/abtesting,$script,domain=fandom.com
 @@||wikipedia.org/api/rest*$xmlhttprequest,~third-party
+@@||wingsmob.com/1/$script,domain=cuttty.com|exeygo.com
+@@||wingsmob.com/20|$script,domain=cuttty.com|exeygo.com
 @@||witchhut.com^$script,~third-party
 @@||wlne.images.worldnow.com/ads/*.jpg?auto=web$image,domain=abc6.com
 @@||wlne.images.worldnow.com/ads/*.png$image,domain=abc6.com
