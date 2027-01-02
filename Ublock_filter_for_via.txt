@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: j0Wo14F3+8ye74+IoNWVPg
-! Title: Ublock filter for Via(2027-01-02 05:53:07)
-! Version: 20270102055307
+! Checksum: Tt4rGnhdt3kcvOBUuk0QGw
+! Title: Ublock filter for Via(2027-01-02 12:04:15)
+! Version: 20270102120415
 ! Expires: 12 hours (update frequency)
-! Last modified: 2027-01-02 05:53:07
+! Last modified: 2027-01-02 12:04:15
 ! Human Count: 1.5w
-! Blocked Filters: 15776
+! Blocked Filters: 15777
 ! Description: 合并Ublock自带的5个主规则，适用于移动端轻量的浏览器，例如 VIA
 ! Homepage: https://github.com/lingeringsound/Ublock_filter_for_via
 ! Github Raw Link: https://raw.githubusercontent.com/lingeringsound/Ublock_filter_for_via/main/Ublock_filter_for_via.txt
@@ -1342,7 +1342,7 @@ voz.vn/b/image.gif?p=$image
 |about:blank$domain=satoshi-win.xyz
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 6.9k (6929) <<<<<<
+! >>>>>> 域名规则 · 6.9k (6930) <<<<<<
 |http://playing.io/?inviteCode=1000631|
 |http://playing.io/?inviteCode=1000632|
 |https://*.favoripirlanta.com^
@@ -6695,6 +6695,7 @@ voz.vn/b/image.gif?p=$image
 ||showmore.app^
 ||shredgadzooks-428.com^
 ||shrinkearn.com/sw.js$script,~third-party
+||shrinkearn.com^$script,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
 ||shroomers.app/static/modules/base/js/shr-ads-enforcer.js
 ||shrtweb.site^
 ||shuru-baidu.com.cn^
